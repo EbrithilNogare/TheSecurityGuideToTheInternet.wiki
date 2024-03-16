@@ -1,5 +1,5 @@
 # LINKS
-Git repository: https://github.com/EbrithilNogare/TheUltimateSecurityGuideToTheInternet/
+Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
 
 # Security thread topics
 - Virus
