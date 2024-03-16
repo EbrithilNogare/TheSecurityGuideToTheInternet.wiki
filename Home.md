@@ -23,3 +23,6 @@ Git repository: https://github.com/EbrithilNogare/TheUltimateSecurityGuideToTheI
   - Weak passwords
   - Safe Online Communication
   - Two-Factor Authentication
+
+# Mindmap
+![image](https://github.com/EbrithilNogare/TheUltimateSecurityGuideToTheInternet/assets/22661032/a3f1f268-67c9-47b6-a85c-acc4f53913c2)
