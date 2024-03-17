@@ -2,11 +2,16 @@
 Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
 
 # Security thread topics
-- Virus
-  - Malware
+- Malware
+  - Virus
+    - What it can do:
+      - spyware - leak private files
+      - keylogger - gain access to online accounts (bank, social network ...)
+      - adware - show ads and earn money from it
+    - Made a distinction between a virus and a hacker
+    - Describe viruses in depth
+    - How it spreads (trojan horses, worms)
   - Software and BIOS updates (+ zero-day attacks)
-  - Made a distinction between a virus and a hacker
-  - Describe viruses in depth
   - Admin rights
   - Antivirus is a good thing, but it doesn't do everything
 - Social engineering
