@@ -29,6 +29,11 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
   - Safe Online Communication
   - Two-Factor Authentication
 
+# Gameplay concepts
+The player will switch between the good guy and the bad one.
+Because it will be easier to understand the principle as the bad actor.
+Just the manual on how the bad thing is made, must be non-reproducible.
+
 # Mindmaps
 ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/ff70053f-845c-42c2-8d3f-deeeb03d298b)
 ![image](https://github.com/EbrithilNogare/TheUltimateSecurityGuideToTheInternet/assets/22661032/a3f1f268-67c9-47b6-a85c-acc4f53913c2)
