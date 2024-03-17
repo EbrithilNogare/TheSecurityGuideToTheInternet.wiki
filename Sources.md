@@ -1,7 +1,7 @@
 # Online resources
-|Name|Source|Info|
-|:--|:--|:--:|
-|Wikipedia Malware|https://en.wikipedia.org/wiki/Malware|Definitions of maware|
+|Name|Source|
+|:--|:--|
+|Wikipedia definition|https://en.wikipedia.org/wiki/Malware|
 
 # Pictures
 |Name|Source|Preview|
