@@ -3,11 +3,11 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
 
 # Security thread topics
 - Malware
+  - Types:
+    - spyware - leak private files
+    - keylogger - gain access to online accounts (bank, social network ...)
+    - adware - show ads and earn money from it
   - Virus
-    - What it can do:
-      - spyware - leak private files
-      - keylogger - gain access to online accounts (bank, social network ...)
-      - adware - show ads and earn money from it
     - Made a distinction between a virus and a hacker
     - Describe viruses in depth
     - How it spreads (trojan horses, worms)
