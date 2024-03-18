@@ -7,32 +7,42 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
     - spyware - leak private files
     - keylogger - gain access to online accounts (bank, social network ...)
     - adware - show ads and earn money from it
+    - ransomware - stealing data and selling them back
   - Virus
     - Made a distinction between a virus and a hacker
-    - Describe viruses in depth
+    - Describe viruses in depth (how they work)
     - How it spreads (trojan horses, worms)
   - Software and BIOS updates (+ zero-day attacks)
   - Admin rights
+  - Firewall
   - Antivirus is a good thing, but it doesn't do everything
-- Social engineering
-  - Malicious wi-fi
-  - Phishing
-  - Privacy Protection (sharing sensitive content to social media)
+  - Fake file extension names
+- Privacy
+  - Malicious wi-fi (Man in the middle)
+  - Phishing (the price of a given email) - eg. fake website link in the mail
+  - Privacy Protection (sharing sensitive content to social media) (Digital footprint)
+    - eg. stealing from the previous job and flaunting it on Facebook
+    - eg. "Work is so boring"
+    - eg. Prove he does athletics (positive content)
+  - Social engineering
+  - Identity theft
+  - Cookies (what they collect) 
   - Leaving the device unlocked
   - Digital Footprint Management (impact on job applications)
 - Phone
   - permission to take photos, contacts, etc.
   - Children think that there is no antivirus on the mobile phone
-  - Internet of Things
+  - Internet of Things (IoT)
 - Encryption
   - Weak passwords
+  - Cookies (stealing session ID) 
   - Safe Online Communication
   - Two-Factor Authentication
 
 # Gameplay concepts
 The player will switch between the good guy and the bad one.
 Because it will be easier to understand the principle as the bad actor.
-Just the manual on how the bad thing is made, must be non-reproducible.
+Just the manual on how the bad thing is made must be non-reproducible.
 
 # Mindmaps
 ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/ff70053f-845c-42c2-8d3f-deeeb03d298b)
