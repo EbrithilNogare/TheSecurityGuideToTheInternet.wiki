@@ -38,6 +38,14 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
   - Cookies (stealing session ID) 
   - Safe Online Communication
   - Two-Factor Authentication
+  - Algorithms
+    - Beginners friendly
+      - Vernam cipher
+      - Atbash (alphabet backwards)
+      - Caesar
+    - Advance
+      - Symmetric encoding
+      - Asymmetric encoding (private and public key)
 
 # Gameplay concepts
 The player will switch between the good guy and the bad one.
