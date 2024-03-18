@@ -7,6 +7,7 @@
 |Name|Reference|Info|Picture|
 |:--|:--|:--|:--:|
 |Computing Teacher's guide 7-9|ISBN 978-1-382-00747-4|Pages 39-42, 155|![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/3cf7f2e8-5d5b-4e02-bfe5-4e5acb5c7c9c)|
+|Informatika 6 v pohode|ISBN 978-80-7563-488-7|Pages 8-12|![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/811dd19d-8adc-408f-931c-5bfa439d1a41)|
 
 # Pictures
 |Name|Source|Preview|
