@@ -1,4 +1,30 @@
 ## 19.3.2024
+Add more details for the topic "permission to take photos, contacts, etc."  
+We can't assume the kids know much. Eg. they don't know the term IP address.  
+- So don't use them
+- Or teach them about them
+
+There is a need to set the style and genre of the game.
+
+There are so many topics, shape it and remove some of them.  
+Some topics are more important, some less (these less important remove first).  
+Important are:  
+- Firewall
+- Phone
+- Privacy
+Important isn't:  
+- Advanced encryption
+
+Write into the thesis the solution of problems from minigames.  
+The solutions must be from some institutions, not from my head.
+
+Check if Creative Commons 4.0 is the correct license.  
+Check with Petra H.
+
+Presentation for the seminar.
+- settle with a topic
+- How the game will look.
+- Create GDD and presentation
 
 
 ## 1.3.2024
