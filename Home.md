@@ -48,9 +48,12 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
       - Asymmetric encoding (private and public key)
 
 # Gameplay concepts
-The player will switch between the good guy and the bad one.
-Because it will be easier to understand the principle as the bad actor.
+The player will switch between the good guy and the bad one.  
+Because it will be easier to understand the principle as the bad actor.  
 Just the manual on how the bad thing is made must be non-reproducible.
+Inspiration from google  
+![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/f2252d1d-bfb4-4ddd-9202-52534d830b5f)
+
 
 # Mindmaps
 ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/ff70053f-845c-42c2-8d3f-deeeb03d298b)
