@@ -2,6 +2,7 @@
 Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
 
 # Security thread topics
+
 ### Malware
 - Defend
   - Antivirus is a good thing, but it doesn't do everything
@@ -12,8 +13,10 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
   - Made a distinction between a virus and a hacker
   - Fake file extension names
     - Downloading .exe thinking it is mp3
-    - Downloading game with malware hidden inside
     - Scripts in pdf, word ...
+  - Downloading a game with malware hidden inside
+  - Pages with fake "free stuff" that are harmful]
+ 
 ### Privacy
 - Stealing credentials
   - Phishing (the price of a given email) - eg. fake website link in the mail
@@ -32,9 +35,11 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
 - Bad practices
   - Malicious wi-fi (Man in the middle)
   - Leaving the device unlocked
+
 ### Phone
   - permission to take photos, contacts, etc.
   - Children think that there is no antivirus for mobile phone
+
 ### Encryption
   - Weak passwords
     - Same password for multiple accounts
@@ -46,6 +51,7 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
 The player will switch between the good guy and the bad one.  
 Because it will be easier to understand the principle as the bad actor.  
 Just the manual on how the bad thing is made must be non-reproducible.  
+Tell the message that adults can solve many of this thing, when caught early.  
 Inspiration from google:  
 ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/f2252d1d-bfb4-4ddd-9202-52534d830b5f)
 
