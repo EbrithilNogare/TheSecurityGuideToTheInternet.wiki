@@ -40,3 +40,6 @@ Just the manual on how the bad thing is made must be non-reproducible.
 Inspiration from google:  
 ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/f2252d1d-bfb4-4ddd-9202-52534d830b5f)
 
+# Visuals
+![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/c6272b29-caf2-4a0f-841f-bac8f7a9676e)
+
