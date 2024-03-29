@@ -11,6 +11,7 @@
 |Cybersecurity Training for Kids|https://www.youtube.com/watch?v=XiU72Vzs5Is|![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/9df933f1-20eb-4174-9c7f-d8311785df40)|
 |How to teach your kids about cybersecurity|https://www.kaspersky.com/resource-center/preemptive-safety/cybersecurity-for-kids|![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/a7a51204-a4fe-4f44-b73f-306ccb92383e)|
 |Kasper, Sky and the Green Bear|https://media.kaspersky.com/en/Kasper,%20Sky%20and%20Green%20Bear.pdf|![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/6935b7fa-209d-4cb6-925c-8926b8d086b9)|
+|How do hackers target children on video games?|https://www.youtube.com/watch?v=Xai3MB6wdhg|![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/b6290b0f-1d07-4e3b-888b-9f93a26298a0)|
 
 # Books
 |Name|Reference|Info|Picture|
