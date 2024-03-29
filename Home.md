@@ -25,6 +25,8 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
   - Identity theft
   - Social engineering
     - pretending to be someone else
+  - Stealing in virtual space
+    - eg. the kid has a Roblox account, where it buys costumes for real money and then gets hacked in-game and loses everything.
 - Digital footprint
   - Privacy Protection (sharing sensitive content to social media)
     - eg. stealing from the previous job and flaunting it on Facebook
@@ -37,7 +39,9 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
   - Leaving the device unlocked
 
 ### Phone
-  - permission to take photos, contacts, etc.
+  - Permission to take photos, contacts, etc.
+    - Research the game developers as well as the vendor or marketplace
+    - Pay attention to recent reviews and news stories
   - Children think that there is no antivirus for mobile phone
 
 ### Encryption
