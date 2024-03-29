@@ -11,6 +11,7 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
   - ❓ Software and BIOS updates (+ zero-day attacks)
 - Offend
   - Made a distinction between a virus and a hacker
+    - Must be visually distinguishable and the player will meet it often, so he will remember.
   - Fake file extension names
     - Downloading .exe thinking it is mp3
     - Scripts in pdf, word ...
