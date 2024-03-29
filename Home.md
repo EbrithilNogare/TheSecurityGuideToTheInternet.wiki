@@ -2,36 +2,44 @@
 Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
 
 # Security thread topics
-- Malware
-  - ✅ Made a distinction between a virus and a hacker
-  - ❓ Software and BIOS updates (+ zero-day attacks)
-  - ✅ Admin rights
-  - ✅ Firewall
+### Malware
+- Defend
+  - Antivirus is a good thing, but it doesn't do everything
+  - Firewall
     - Shield blocking connection into the home network from the internet
-  - ✅ Antivirus is a good thing, but it doesn't do everything
-  - ✅ Fake file extension names
+  - ❓ Software and BIOS updates (+ zero-day attacks)
+- Offend
+  - Made a distinction between a virus and a hacker
+  - Fake file extension names
     - Downloading .exe
     - Scripts in pdf, word ...
-- Privacy
-  - ✅ Malicious wi-fi (Man in the middle)
-  - ✅ Phishing (the price of a given email) - eg. fake website link in the mail
-  - ✅ Privacy Protection (sharing sensitive content to social media) (Digital footprint)
+- Admin rights
+### Privacy
+- Stealing credentials
+  - Phishing (the price of a given email) - eg. fake website link in the mail
+    - Links that look correct, but aren't (lnstagram.com != instagram.com)
+      - When the hack is done, it spreads via contacts, so you know who failed before you
+  - Identity theft
+  - Social engineering
+    - pretending to be someone else
+- Digital footprint
+  - Privacy Protection (sharing sensitive content to social media)
     - eg. stealing from the previous job and flaunting it on Facebook
     - eg. "Work is so boring"
     - eg. Prove he does athletics (positive content)
-  - ✅ Social engineering
-  - ✅ Identity theft
-  - ✅ Cookies (what they collect) 
-  - ✅ Leaving the device unlocked
-  - ❓ Digital Footprint Management (impact on job applications)
-- Phone
-  - ✅ permission to take photos, contacts, etc.
-  - ✅ Children think that there is no antivirus for mobile phone
-- Encryption
-  - ✅ Weak passwords
-  - ✅ Cookies (stealing session ID) 
+    - ❓ Digital Footprint Management (impact on job applications)
+  - Cookies (what they collect)
+- Bad practices
+  - Malicious wi-fi (Man in the middle)
+  - Leaving the device unlocked
+### Phone
+  - permission to take photos, contacts, etc.
+  - Children think that there is no antivirus for mobile phone
+### Encryption
+  - Weak passwords
+  - Cookies (stealing session ID) 
+  - Two-Factor Authentication
   - ❓ Safe Online Communication
-  - ✅ Two-Factor Authentication
 
 # Gameplay concepts
 The player will switch between the good guy and the bad one.  
