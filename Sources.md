@@ -7,6 +7,7 @@
 |Datová Lhota — Pán internetu|https://decko.ceskatelevize.cz/video/e220553112110009|![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/d2bba81c-1b4d-41bf-a289-46b8cfb7a718)|
 |Datová Lhota — Kubova talkshow: Co o nás vědí na internetu|https://decko.ceskatelevize.cz/video/b39003|![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/033a5fc2-e4d5-4fa8-b306-20aad7139d07)|
 |Datová Lhota — Kubova talkshow: O bezpečnosti na internetu|https://decko.ceskatelevize.cz/video/b38632|![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/0ce1185d-11cf-4911-baae-02d4d79b3ed9)|
+|Text-Message Scams|https://www.wizer-training.com/text-message-scam-stories?utm_content=family_edition_page|![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/ad9e8a8e-8995-475a-8422-9646b6d7be78)|
 
 # Books
 |Name|Reference|Info|Picture|
