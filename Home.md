@@ -11,7 +11,8 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
 - Offend
   - Made a distinction between a virus and a hacker
   - Fake file extension names
-    - Downloading .exe
+    - Downloading .exe thinking it is mp3
+    - Downloading game with malware hidden inside
     - Scripts in pdf, word ...
 ### Privacy
 - Stealing credentials
@@ -36,6 +37,7 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
   - Children think that there is no antivirus for mobile phone
 ### Encryption
   - Weak passwords
+    - Same password for multiple accounts
   - Cookies (stealing session ID) 
   - Two-Factor Authentication
   - ❓ Safe Online Communication
