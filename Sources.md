@@ -9,6 +9,7 @@
 |Datová Lhota — Kubova talkshow: O bezpečnosti na internetu|https://decko.ceskatelevize.cz/video/b38632|![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/0ce1185d-11cf-4911-baae-02d4d79b3ed9)|
 |Text-Message Scams|https://www.wizer-training.com/text-message-scam-stories?utm_content=family_edition_page|![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/ad9e8a8e-8995-475a-8422-9646b6d7be78)|
 |Cybersecurity Training for Kids|https://www.youtube.com/watch?v=XiU72Vzs5Is|![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/9df933f1-20eb-4174-9c7f-d8311785df40)|
+|How to teach your kids about cybersecurity|https://www.kaspersky.com/resource-center/preemptive-safety/cybersecurity-for-kids|![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/a7a51204-a4fe-4f44-b73f-306ccb92383e)|
 
 # Books
 |Name|Reference|Info|Picture|
