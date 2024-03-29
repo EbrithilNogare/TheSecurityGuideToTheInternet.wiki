@@ -13,7 +13,6 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
   - Fake file extension names
     - Downloading .exe
     - Scripts in pdf, word ...
-- Admin rights
 ### Privacy
 - Stealing credentials
   - Phishing (the price of a given email) - eg. fake website link in the mail
