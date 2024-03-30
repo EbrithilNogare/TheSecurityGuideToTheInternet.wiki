@@ -10,7 +10,7 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
   - Antivirus is a good thing, but it doesn't do everything
   - Firewall
     - Shield blocking connection into the home network from the internet
-  - ❓ Software and BIOS updates (+ zero-day attacks)
+  - Software and BIOS updates (+ zero-day attacks)
 - Offend
   - Made a distinction between a virus and a hacker
     - Must be visually distinguishable and the player will meet it often, so he will remember.
