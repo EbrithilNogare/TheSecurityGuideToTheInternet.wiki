@@ -23,8 +23,6 @@
 # Pictures
 |Name|Source|Preview|
 |:--|:--|:--:|
-|Mind map v3.1|https://media.licdn.com/dms/image/C4E12AQFEgFdbEtEl3Q/article-inline_image-shrink_1500_2232/0/1619282900607?e=1715817600&v=beta&t=1I_LJFkrAC4U3gP8ySpGjo0S0klEpr0p-BQQP2_Cq9M|![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/c3e5f6ca-556c-4920-94a5-8d1090c48a26)|
-|Mind map for beginners|https://cybergeeks.cloud/wp-content/uploads/2023/03/image-768x542.png|![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/2eae4ee9-728d-41d3-b1f1-8892c2506ebd)|
 |Low poly hacker room|https://www.artstation.com/artwork/gJQXyE|![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/4b05ee8c-c009-45aa-9c77-cae54f87e53a)|
 
 # Assets
