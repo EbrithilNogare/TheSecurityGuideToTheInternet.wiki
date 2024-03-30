@@ -3,6 +3,8 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
 
 # Security thread topics
 
+**consequences, solutions, and prevention**
+
 ### Malware
 - Defend
   - Antivirus is a good thing, but it doesn't do everything
