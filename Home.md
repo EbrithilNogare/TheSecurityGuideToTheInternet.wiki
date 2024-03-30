@@ -51,7 +51,7 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
   - Weak passwords
     - Same password for multiple accounts
   - Cookies (stealing session ID) 
-  - Two-Factor Authentication
+  - Two-Factor Authentication / Multi-Factor
   - ❓ Safe Online Communication
 
 # Gameplay concepts
