@@ -55,12 +55,15 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
   - ❓ Safe Online Communication
 
 # Gameplay concepts
-The player will switch between the good guy and the bad one.  
-Because it will be easier to understand the principle as the bad actor.  
-Just the manual on how the bad thing is made must be non-reproducible.  
-Tell the message that adults can solve many of this thing, when caught early.  
-Inspiration from google:  
-![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/f2252d1d-bfb4-4ddd-9202-52534d830b5f)
+- Many smaller levels.
+- The player can travel back in time.
+  - So he will make a mistake.
+  - Then will see horrible consequences.
+  - After that, he will save what has left.
+  - And in the end will travel back in time, to make precautions.
+- Tell the message that adults can solve many of these things when caught early.  
+- Inspiration from google:
+  ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/f2252d1d-bfb4-4ddd-9202-52534d830b5f)
 
 # Visuals
 ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/c6272b29-caf2-4a0f-841f-bac8f7a9676e)
