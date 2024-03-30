@@ -1,7 +1,7 @@
 # Online resources
 |Name|Source|Picture|
 |:--|:--|:--:|
-|Wikipedia malware definition|https://en.wikipedia.org/wiki/Malware||
+|Wikipedia malware definition|https://en.wikipedia.org/wiki/Malware|![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/854696bd-597f-4133-ae57-1816bd4f64f0)|
 |Datová Lhota — Kubova talkshow: O virech|https://decko.ceskatelevize.cz/video/b38404|![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/e009d5d8-6ab7-4300-9b95-cbb15b3e2213)|
 |Datová Lhota — Špion nebo kamarád?|https://decko.ceskatelevize.cz/video/e220553112110007|![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/b3fcf3ed-36c8-437d-90f0-e59c5dffa420)|
 |Datová Lhota — Pán internetu|https://decko.ceskatelevize.cz/video/e220553112110009|![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/d2bba81c-1b4d-41bf-a289-46b8cfb7a718)|
