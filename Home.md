@@ -11,6 +11,7 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
   - Firewall
     - Shield blocking connection into the home network from the internet
   - Software and BIOS updates (+ zero-day attacks)
+  - Backup your data
 - Offend
   - Made a distinction between a virus and a hacker
     - Must be visually distinguishable and the player will meet it often, so he will remember.
