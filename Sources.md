@@ -24,6 +24,7 @@
 |Name|Source|Preview|
 |:--|:--|:--:|
 |Low poly hacker room|https://www.artstation.com/artwork/gJQXyE|![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/4b05ee8c-c009-45aa-9c77-cae54f87e53a)|
+|Game Mechanics|https://polydin.com/game-mechanics/|![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/4b75602b-c02c-43b7-9f20-16da8160785e)|
 
 # Assets
 |Name|Source|Preview|
