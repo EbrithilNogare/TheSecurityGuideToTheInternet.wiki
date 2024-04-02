@@ -62,7 +62,7 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
   - Then will see horrible consequences.
   - After that, he will save what has left.
   - In the end, the player will travel back in time, to take precautions.
-- Tell the message that adults can solve many of these things when caught early.  
+- **Tell the message that adults can solve many of these things when caught early.**  
 - Inspiration from google:
   ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/f2252d1d-bfb4-4ddd-9202-52534d830b5f)
 
