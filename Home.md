@@ -71,7 +71,7 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
 - RGP
 - Action - adventure
 - puzzle
-- match-3
+- ~match-3~
 
 ## Minigames:
 - Pacman-like maze, where the player as an antivirus is looking for viruses.
