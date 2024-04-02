@@ -1,3 +1,6 @@
+## 2.4.2024
+
+
 ## 19.3.2024
 Add more details for the topic "permission to take photos, contacts, etc."  
 We can't assume the kids know much. Eg. they don't know the term IP address.  
