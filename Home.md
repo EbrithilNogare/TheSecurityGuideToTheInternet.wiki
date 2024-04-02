@@ -68,13 +68,13 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
 
 ## Gendre:
 - Hypercasual game
-- action-adventure
-- role-playing games
-- puzzle/match-3 games
+- RGP
+- Action - adventure
+- puzzle
+- match-3
 
 ## Minigames:
 - Pacman-like maze, where the player as an antivirus is looking for viruses.
-
 
 # Visuals
 ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/c6272b29-caf2-4a0f-841f-bac8f7a9676e)
