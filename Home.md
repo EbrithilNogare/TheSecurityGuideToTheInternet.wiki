@@ -78,4 +78,4 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
 
 # Visuals
 ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/c6272b29-caf2-4a0f-841f-bac8f7a9676e)
-
+![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/3e4683d5-fffb-4fb1-bd15-f4ad975e64f4)
