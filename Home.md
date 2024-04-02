@@ -73,8 +73,8 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
 - Hypercasual game
 - RGP
 - Action - adventure
-- puzzle
-- ~match-3~
+- Puzzle
+- ~Match-3~
 
 ## Minigames:
 - Pacman-like maze, where the player as an antivirus is looking for viruses.
