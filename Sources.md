@@ -14,6 +14,7 @@
 |How do hackers target children on video games?|https://www.youtube.com/watch?v=Xai3MB6wdhg|![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/b6290b0f-1d07-4e3b-888b-9f93a26298a0)|
 |Level up your security|https://start.paloaltonetworks.com/rs/531-OCS-018/images/cyber_security_poster_-_for_kids%20-%20palo%20alto%20networks.pdf|![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/a247f196-b512-4761-b693-508052ee4b5e)|
 |Computer Science Unplugged|https://classic.csunplugged.org/|![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/df87b145-04b4-4819-ade1-4c906ef0ccd6)|
+|General Stats on Mobile Gamer Demographics|https://playtoday.co/blog/stats/mobile-gaming-demographics/#Around%2086%%20of%20Gen%20Z-ers|![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/c997d314-d141-4ad5-9f45-1949c6fe1321)|
 
 # Books
 |Name|Reference|Info|Picture|
