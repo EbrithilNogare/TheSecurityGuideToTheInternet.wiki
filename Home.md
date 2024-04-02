@@ -66,6 +66,11 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
 - Inspiration from google:
   ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/f2252d1d-bfb4-4ddd-9202-52534d830b5f)
 
+## Gendre:
+- action-adventure
+- role-playing games
+- puzzle/match-3 games
+
 ## Minigames:
 - Pacman-like maze, where the player as an antivirus is looking for viruses.
 
