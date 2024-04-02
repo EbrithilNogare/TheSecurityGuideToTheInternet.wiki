@@ -66,6 +66,9 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
 - Inspiration from google:
   ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/f2252d1d-bfb4-4ddd-9202-52534d830b5f)
 
+## Key features
+![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/bb757f57-68e4-428b-8830-77e76e24daef)
+
 ## Gendre:
 - Hypercasual game
 - RGP
