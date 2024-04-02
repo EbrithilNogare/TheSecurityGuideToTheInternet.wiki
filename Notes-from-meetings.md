@@ -3,15 +3,19 @@ Extend the main idea of a kid asking the parent to help.
 Do not apply stereotypes. Eg:
 - only the man can be a programmer
 - the hacker is a man with an anonymous mask in the hoodie
+
 Make it more diversified.
 - Woman / Man ...
+
 Define hacker correctly
 - hacker is not the bad guy always
 - differentiate black/white hat hacker
   - For eg. make a minigame about a white hat hacker helping the player to defend against a black hat hacker
 - the hacker is just a smart guy, not a magician, that can do anything easily
+
 There must be an immersion into the situations
 - the player must see self in the situations presented
+
 Make cleaner differences in file extensions
 - .exe .pfd .png .mp3 ...
 
