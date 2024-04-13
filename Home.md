@@ -71,7 +71,7 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
 
 ## Gendre:
 - Hyper casual game
-- RGP
+- RPG
 - Action - adventure
 - Puzzle
 - ~Match-3~
