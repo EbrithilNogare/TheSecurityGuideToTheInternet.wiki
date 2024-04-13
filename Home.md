@@ -70,7 +70,7 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
 ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/bb757f57-68e4-428b-8830-77e76e24daef)
 
 ## Gendre:
-- Hypercasual game
+- Hyper casual game
 - RGP
 - Action - adventure
 - Puzzle
