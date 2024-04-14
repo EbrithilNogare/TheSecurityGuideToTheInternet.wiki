@@ -69,7 +69,7 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
 ## Key features
 ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/bb757f57-68e4-428b-8830-77e76e24daef)
 
-## Gendre:
+## Genre:
 - Hyper casual game
 - RPG
 - Action - adventure
