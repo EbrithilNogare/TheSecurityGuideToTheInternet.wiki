@@ -7,6 +7,7 @@ Responses:
 - Use both sides (black and white hat hacker)
   - Without teaching the kids how to attack
 - There is a need to improve RPG genre description
+- **read czech RVP**
 
 ## 2.4.2024
 Extend the main idea of a kid asking the parent to help.
