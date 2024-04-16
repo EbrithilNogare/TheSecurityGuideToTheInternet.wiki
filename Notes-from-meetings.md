@@ -1,8 +1,18 @@
+## 16.4.2024
+The presentation was presented in the Didactic Seminar on MFF.
+Responses:
+- Testing will be better at the beginning of December, or even better in November
+  - Also testing smaller groups is possible at almost any time, so prefer this variant
+- Instead of coins get bits or bytes, to gather kilobytes ...
+- Use both sides (black and white hat hacker)
+  - Without teaching the kids how to attack
+- There is a need to improve RPG genre description
+
 ## 2.4.2024
 Extend the main idea of a kid asking the parent to help.
 Do not apply stereotypes. Eg:
 - only the man can be a programmer
-- the hacker is a man with an anonymous mask in the hoodie
+- the hacker is a man with an anonymous mask in a hoodie
 
 Make it more diversified.
 - Woman / Man ...
