@@ -8,6 +8,8 @@ Responses:
   - Without teaching the kids how to attack
 - There is a need to improve RPG genre description
 - **read czech RVP**
+- check this [resource](https://www.twinkl.cz/resource/computer-input-and-output-interactive-sorting-game-tg-au-di) and research gameplay mechanics
+
 
 ## 2.4.2024
 Extend the main idea of a kid asking the parent to help.
