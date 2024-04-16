@@ -41,8 +41,7 @@
 |Lofi generator|https://lofigirl.com/generator/|![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/a6fa8359-48ef-4a21-829c-0946c35e6c69)|
 |Levels showcase|https://img.itch.zone/aW1nLzI1OTQ4OTQucG5n/original/863Q0t.png|![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/ff22db50-4bd1-4137-b986-887851f239c5)|
 |Interland menu|https://beinternetawesome.withgoogle.com/en_us/interland|![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/7a1076c1-2462-439c-aca7-b69d919cc4cd)|
-|Kids on mobile phone|https://freedomfone.org/|![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/e4f000e0-87ea-453c-ab93-15707a882ddc)
-|
+|Kids on mobile phone|https://freedomfone.org/|![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/e4f000e0-87ea-453c-ab93-15707a882ddc)|
 
 
 
