@@ -30,7 +30,7 @@ Players will launch the game into the menu, which will contain 4 category button
 
 The game will have 4 categories, each having multiple levels with common game mechanics.
 
-## Malware
+## Malware category
 ### Antivirus emulator
 The player gets a set of some files, with an extension, and in the role of antivirus he needs to decide, if the file is safe to use, or not.  
 Some files are easy to decide as `.txt`, `.png`, or `.mp3`. But some as `.exe` or `.pdf` need to be put into the emulator, to get proper results.  
@@ -52,6 +52,6 @@ The player will have to compare the "footprints" of programs with the footprints
 #### Sketch
 TODO 
 
-## Privacy
-## Phone
-## Access 
+## Privacy category
+## Phone category
+## Access category
