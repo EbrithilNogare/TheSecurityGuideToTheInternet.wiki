@@ -53,5 +53,8 @@ The player will have to compare the "footprints" of programs with the footprints
 TODO 
 
 ## Privacy category
+TODO 
 ## Phone category
+TODO 
 ## Access category
+TODO 
