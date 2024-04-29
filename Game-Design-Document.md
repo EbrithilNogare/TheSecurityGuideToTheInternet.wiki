@@ -18,6 +18,14 @@ The Security Guide To The Internet is an educational game split into 4 categorie
 |Phone | Permission to take photos, contacts, etc|
 |Access | Weak passwords, Cookies, Two-factor Authentication|
 
+# User interface
+Players will launch the game into the menu, which will contain 4 category buttons and a button for the settings page.
+
+### Settings
+- Audio settings 
+- Remove progress
+- Show history / export history / send history
+
 # Gameplay
 
 The game will have 4 categories, each having multiple levels with common game mechanics.
