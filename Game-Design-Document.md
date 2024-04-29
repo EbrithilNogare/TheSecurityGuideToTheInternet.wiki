@@ -1,35 +1,22 @@
 # Marketing
-### Delivery date
-07/2025
+|Delivery date|07/2025|
+|:--|:--|
+|Genre|Educational hypercasual|
+|Audience|Kids at secondary school (years 12-15)|
+|Similar titles|Interland <br/> Datova Lhota|
+|Setting|Virtual space of computer / mobile phone|
+|Technology|Engine: Unity v2022.3.9f1|
+|Supported platforms| x64: Windows <br/> WebGL: Android, iPhone, MacOS, Windows, Linux|
 
-### Genre
-Educational hypercasual
-
-### Audience
-Kids at secondary school (years 12-15)
-
-### Similar titles
-- Interland
-- Datova Lhota
-
-### Setting
-Virtual space of computer / mobile phone
-
-### Technology
-- Engine: Unity v2022.3.9f1
-
-### Supported platforms
-- x64: Windows
-- WebGL: Android, iPhone, MacOS, Windows, Linux
-
-### High concept
+### Concept
 The Security Guide To The Internet is an educational game split into 4 categories, each teaching kids about some cyber security topic.
 
-#### Topics
-- Malware: Virus, Antivirus, Firewall, Software updates, Data backup
-- Privacy: Stealing credentials, Phishing, Identity theft, Social engineering
-- Phone: Permission to take photos, contacts, etc
-- Access: Weak passwords, Cookies, Two-factor Authentication
+|Topic|Subtopics|
+|:--|:--|
+|Malware | Virus, Antivirus, Firewall, Software updates, Data backup|
+|Privacy | Stealing credentials, Phishing, Identity theft, Social engineering|
+|Phone | Permission to take photos, contacts, etc|
+|Access | Weak passwords, Cookies, Two-factor Authentication|
 
 # Gameplay
 
