@@ -1,13 +1,21 @@
+## 30.4.2024
+- Think more about the theme of the game, and how to connect all the games under a single theme.
+- Maybe change location from kid's bedroom to IT worker that fixes issues.
+  - It can be the president's IT men no. uno.
+  - Every day he needs to fix some things to defend the user.
+    - Later in the game more and more principles are added.
+
+
 ## 16.4.2024
 The presentation was presented in the Didactic Seminar on MFF.
 Responses:
 - Testing will be better at the beginning of December, or even better in November
-  - Also testing smaller groups is possible at almost any time, so prefer this variant
+  - Also testing smaller groups is possible at almost any time, so do prefer this variant
 - Instead of coins get bits or bytes, to gather kilobytes ...
 - Use both sides (black and white hat hacker)
   - Without teaching the kids how to attack
-- There is a need to improve RPG genre description
-- **read czech RVP**
+- There is a need to improve the RPG genre description
+- **read Czech RVP**
 - check [this resource](https://www.twinkl.cz/resource/computer-input-and-output-interactive-sorting-game-tg-au-di) and research gameplay mechanics
 
 
