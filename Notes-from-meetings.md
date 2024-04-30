@@ -4,7 +4,9 @@
   - It can be the president's IT men no. uno.
   - Every day he needs to fix some things to defend the user.
     - Later in the game more and more principles are added.
-
+- AI is acceptable if it only corrects or improves text.
+  - eg. Grammarly is OK
+  - maybe event GPT-4 is ok, if it only makes corectures, not generating. 
 
 ## 16.4.2024
 The presentation was presented in the Didactic Seminar on MFF.
