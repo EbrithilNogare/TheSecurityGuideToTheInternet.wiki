@@ -16,6 +16,7 @@
 |Computer Science Unplugged|https://classic.csunplugged.org/|![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/df87b145-04b4-4819-ade1-4c906ef0ccd6)|
 |General Stats on Mobile Gamer Demographics|https://playtoday.co/blog/stats/mobile-gaming-demographics/#Around%2086%%20of%20Gen%20Z-ers|![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/c997d314-d141-4ad5-9f45-1949c6fe1321)|
 |Top Mobile Game Genres by Downloads|https://www.blog.udonis.co/mobile-marketing/mobile-games/mobile-gaming-statistics#h2-0|![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/0c709619-a6c8-4a3d-8623-83ec37f22bd7)|
+|Educational Game Development: Types and Cost|https://themindstudios.com/post/educational-game-development/|![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/d2c22876-d19f-4133-b03e-407faf28f318)|
 
 
 # Books
