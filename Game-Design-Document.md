@@ -54,7 +54,10 @@ TODO
 
 ## Privacy category
 TODO 
+
 ## Phone category
 TODO 
+
 ## Access category
 TODO 
+
