@@ -1,63 +1,86 @@
 # Marketing
-|Delivery date|07/2025|
-|:--|:--|
-|Genre|Educational hypercasual|
-|Audience|Kids at secondary school (years 12-15)|
-|Similar titles|Interland <br/> Datova Lhota|
-|Setting|Virtual space of computer / mobile phone|
-|Technology|Engine: Unity v2022.3.9f1|
-|Supported platforms| x64: Windows <br/> WebGL: Android, iPhone, MacOS, Windows, Linux|
+
+| Delivery date       | 07/2025                                                          |
+| :------------------ | :--------------------------------------------------------------- |
+| Genre               | Educational hypercasual                                          |
+| Audience            | Kids at secondary school (years 12-15)                           |
+| Similar titles      | Interland <br/> Datova Lhota                                     |
+| Setting             | Virtual space of computer / mobile phone                         |
+| Technology          | Engine: Unity v2022.3.9f1                                        |
+| Supported platforms | x64: Windows <br/> WebGL: Android, iPhone, MacOS, Windows, Linux |
 
 ### Concept
+
 The Security Guide To The Internet is an educational game split into 4 categories, each teaching kids about some cyber security topic.
 
-|Topic|Subtopics|
-|:--|:--|
-|Malware | Virus, Antivirus, Firewall, Software updates, Data backup|
-|Privacy | Stealing credentials, Phishing, Identity theft, Social engineering|
-|Phone | Permission to take photos, contacts, etc|
-|Access | Weak passwords, Cookies, Two-factor Authentication|
+| Topic   | Subtopics                                                          |
+| :------ | :----------------------------------------------------------------- |
+| Malware | Virus, Antivirus, Firewall, Software updates, Data backup          |
+| Privacy | Stealing credentials, Phishing, Identity theft, Social engineering |
+| Phone   | Permission to take photos, contacts, etc                           |
+| Access  | Weak passwords, Cookies, Two-factor Authentication                 |
 
 # User interface
+
 Players will launch the game into the menu, which will contain 4 category buttons and a button for the settings page.
 
 ### Settings
-- Audio settings 
+
+- Audio settings
 - Remove progress
 - Show history / export history / send history
 
 # Gameplay
 
-The game will have 4 categories, each having multiple levels with common game mechanics.
+## Story / background
 
-## Malware category
+The player get into position, when he meets Billy Rain (brain in jar) that will explain him he can travel in time and needs help from the player to save people from getting hacked (todo make word not only about hacking).
+
+Player will took missins to save some person and because the Billy knows future and knows what happendes, we know about which thread we are fighting.
+
+So player will need to take some astions / tasks to prevent that scenario to happen.
+
+## Levels
+
+- Multiple levels (around 20)
+- Every level adds one gameplay mechanic
+- When mechanic is introduced large amount of text and information will show about that thread topic / solution.
+- Secon enocunter with mechanic will be faster as no information is given and only solution is needed to apply.
+- Known mechanis will randomly pop in some levels to remind self to the player.
+
+## Game loop
+
+To complete level, the player must complete tasks given (they may be revealed or hidden).
+
+Tasks will be about solving some security issues.
+
+## Minigames
+
+To introduce some security topic text information is give, for some even animation and for some even minigame to solve and to try it.
+
 ### Antivirus emulator
+
 The player gets a set of some files, with an extension, and in the role of antivirus he needs to decide, if the file is safe to use, or not.  
 Some files are easy to decide as `.txt`, `.png`, or `.mp3`. But some as `.exe` or `.pdf` need to be put into the emulator, to get proper results.  
 If the result from the emulator says it is a virus, then the file needs to be moved into quarantine, in another case it is allowed by dragging it into a safe space.
 
-#### Education part
-- Kids will learn how antivirus decides if a file is harmful by emulating it.
-- Kids will learn about file extensions, which are good and which aren't.
-
-#### Sketch
 ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/cf0fe4a8-dc89-41df-9c48-b2bc03b54bd4)
 
 ### Virus footsteps
+
 The player will have to compare the "footprints" of programs with the footprints of viruses to decide about the virus even faster.
 
-#### Educational part
-- Kids will learn how antivirus compares a file's hash with a hazard database an quickly decide if it is a virus.
+## Tasks
 
-#### Sketch
-TODO 
+Tasks have steps to complete and hazards when not applied.
 
-## Privacy category
-TODO 
+Some tasks can pop up as disruption (eg. phone ringing).
 
-## Phone category
-TODO 
+Some tasks are optional and player gets more points / money when completed.
 
-## Access category
-TODO 
-
+| Task                 | Solution                                 | Hazard                                 | Type     |
+| :------------------- | :--------------------------------------- | :------------------------------------- | :------- |
+| Antivirus is missing | Download and install                     | Virus is free to spread                | Main     |
+| Dangerous apps in PC | Open folder and remove potential hazards | User opens virus                       | Main     |
+| Lock PC              | When finishing lock pc                   | In public place somebody can take over | Main     |
+| Backup data          | set online / offline backup service      | data are removed and can't be restored | Optional |
