@@ -1,4 +1,5 @@
 ## 30.4.2024
+
 - Think more about the theme of the game, and how to connect all the games under a single theme.
 - Maybe change location from kid's bedroom to IT worker that fixes issues.
   - It can be the president's IT men no. uno.
@@ -6,11 +7,13 @@
     - Later in the game more and more principles are added.
 - AI is acceptable if it only corrects or improves text.
   - eg. Grammarly is OK
-  - maybe event GPT-4 is ok, if it only makes corectures, not generating. 
+  - maybe event GPT-4 is ok, if it only makes corectures, not generating.
 
 ## 16.4.2024
+
 The presentation was presented in the Didactic Seminar on MFF.
 Responses:
+
 - Testing will be better at the beginning of December, or even better in November
   - Also testing smaller groups is possible at almost any time, so do prefer this variant
 - Instead of coins get bits or bytes, to gather kilobytes ...
@@ -20,32 +23,38 @@ Responses:
 - **read Czech RVP**
 - check [this resource](https://www.twinkl.cz/resource/computer-input-and-output-interactive-sorting-game-tg-au-di) and research gameplay mechanics
 
-
 ## 2.4.2024
+
 Extend the main idea of a kid asking the parent to help.
 Do not apply stereotypes. Eg:
+
 - only the man can be a programmer
 - the hacker is a man with an anonymous mask in a hoodie
 
 Make it more diversified.
+
 - Woman / Man ...
 
 Define hacker correctly
+
 - hacker is not the bad guy always
 - differentiate black/white hat hacker
   - For eg. make a minigame about a white hat hacker helping the player to defend against a black hat hacker
 - the hacker is just a smart guy, not a magician, that can do anything easily
 
 There must be an immersion into the situations
+
 - the player must see self in the situations presented
 
 Make cleaner differences in file extensions
+
 - .exe .pfd .png .mp3 ...
 
-
 ## 19.3.2024
+
 Add more details for the topic "permission to take photos, contacts, etc."  
-We can't assume the kids know much. Eg. they don't know the term IP address.  
+We can't assume the kids know much. Eg. they don't know the term IP address.
+
 - So don't use them
 - Or teach them about them
 
@@ -53,11 +62,12 @@ There is a need to set the style and genre of the game.
 
 There are so many topics, shape it and remove some of them.  
 Some topics are more important, some less (these less important remove first).  
-Important are:  
+Important are:
+
 - Firewall
 - Phone
 - Privacy
-Important isn't:  
+  Important isn't:
 - Advanced encryption
 
 Write into the thesis the solution of problems from minigames.  
@@ -67,10 +77,10 @@ Check if Creative Commons 4.0 is the correct license.
 Check with Petra H.
 
 Presentation for the seminar.
+
 - settle with a topic
 - How the game will look.
 - Create GDD and presentation
-
 
 ## 1.3.2024
 
@@ -83,13 +93,16 @@ Balanced achievement and fun gameplay
 Track asset licenses including AI generation and their prompt.
 
 Classic scams on the Internet for children.
+
 - Fortnite free money
 - Free Minecraft
 
 Papers please minigames.
+
 - that the user can try it out in a simulation
 
 Write down the categories of security threats
+
 - weak passwords
 - made a distinction between a virus and a hacker
 - describe viruses in depth
