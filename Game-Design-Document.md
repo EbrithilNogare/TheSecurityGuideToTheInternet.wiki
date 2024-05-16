@@ -48,6 +48,16 @@ So player will need to take some astions / tasks to prevent that scenario to hap
 - Secon enocunter with mechanic will be faster as no information is given and only solution is needed to apply.
 - Known mechanis will randomly pop in some levels to remind self to the player.
 
+### Sketches
+
+|                                                              Room                                                              |                                                            Library                                                             |
+| :----------------------------------------------------------------------------------------------------------------------------: | :----------------------------------------------------------------------------------------------------------------------------: |
+| ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/d8129fcc-909d-4d25-ae9a-3fd63eaaf3b9) | ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/02adf740-7298-475c-b5e4-5a2cf1d12c9b) |
+
+|                                                         Zoom to phone                                                          |                                                        Zoom to network                                                         |                                                        Zoom to monitor                                                         |
+| :----------------------------------------------------------------------------------------------------------------------------: | :----------------------------------------------------------------------------------------------------------------------------: | :----------------------------------------------------------------------------------------------------------------------------: |
+| ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/1cd76b0e-b41d-4147-b543-4e8462b3474c) | ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/1750d5a9-6b1b-4168-ae7a-75ac27241881) | ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/7a58a5b6-5810-435d-b423-6335a927c19d) |
+
 ## Game loop
 
 To complete level, the player must complete tasks given (they may be revealed or hidden).
