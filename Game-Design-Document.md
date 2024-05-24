@@ -41,18 +41,18 @@ This game will have mechanics that simulate real security workflow.
 
 ## Story & background
 
-The player gets into position, where he meets Billy Rain (brain in a jar) who will explain him he can travel in time and needs help from the player to save people from getting hacked (todo make word not only about hacking).
+The player gets into position, where he meets Billy Rain (brain in a jar) who will explain to him he can travel in time and needs help from the player to save people from getting hacked (todo make word not only about hacking).
 
 The player will take missions to save some person and because the Billy knows future and knows what happens, we know about which thread we are fighting.
 
-So player will need to take some actions/tasks to prevent that scenario to happen.
+So the player will need to take some actions/tasks to prevent that scenario from happening.
 
 ## Levels
 
 - Multiple levels (around 20)
 - Every level adds one gameplay mechanic
 - When a mechanic is introduced a large amount of text and information will show about that thread topic/solution.
-- Second encounter with the mechanic will be faster as no information is given and only a solution is needed to apply.
+The second encounter with the mechanic will be faster as no information is given and only a solution is needed to apply.
 - Known mechanics will randomly pop in some levels to remind self to the player.
 
 ### Sketches
@@ -67,13 +67,13 @@ So player will need to take some actions/tasks to prevent that scenario to happe
 
 ## Game loop
 
-To complete level, the player must complete tasks given (they may be revealed or hidden).
+To complete a level, the player must complete tasks given (they may be revealed or hidden).
 
 Tasks will be about solving some security issues.
 
 ## Minigames
 
-To introduce some security topic text information is give, for some even animation and for some even minigame to solve and to try it.
+To introduce some security topics text information is given, for some even animation and for some even minigame to solve and to try it.
 
 ### Antivirus emulator
 
@@ -93,11 +93,28 @@ Tasks have steps to complete and hazards when not applied.
 
 Some tasks can pop up as disruption (eg. phone ringing).
 
-Some tasks are optional and player gets more points / money when completed.
+Some tasks are optional and the player gets more points/money when completed.
 
 | Task                 | Solution                                 | Hazard                                 | Type     |
 | :------------------- | :--------------------------------------- | :------------------------------------- | :------- |
+|  |  |  |  |
 | Antivirus is missing | Download and install                     | Virus is free to spread                | Main     |
-| Dangerous apps in PC | Open folder and remove potential hazards | User opens virus                       | Main     |
-| Lock PC              | When finishing lock pc                   | In public place somebody can take over | Main     |
+| Firewall |  |  |  |
+| Software Update + BIOS |  |  |  |
 | Backup data          | set online / offline backup service      | data are removed and can't be restored | Optional |
+| Dangerous apps in PC | Open folder and remove potential hazards | User opens virus                       | Main     |
+| Fake Game |  |  |  |
+| Free stuff webpage |  |  |  |
+| Page that steals credentials |  |  |  |
+| Fake page |  |  |  |
+| Identity theft |  |  |  |
+| Social engineering |  |  |  |
+| Sharing credentials |  |  |  |
+| Digital footprint |  |  |  |
+| Malicious wifi |  |  |  |
+| Lock PC              | When finishing lock pc                   | In public place somebody can take over | Main     |
+| Phone permissions |  |  |  |
+| Phone antivirus |  |  |  |
+| Strong password |  |  |  |
+| Cookies |  |  |  |
+| Two-Factor auth |  |  |  |
