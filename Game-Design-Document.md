@@ -20,33 +20,40 @@ The Security Guide To The Internet is an educational game split into 4 categorie
 | Phone   | Permission to take photos, contacts, etc                           |
 | Access  | Weak passwords, Cookies, Two-factor Authentication                 |
 
+### Uniqueness
+
+There are not many games that teach security and often they use standard gameplay mechanics that have nothing in common with the subject.  
+This game will have mechanics that simulate real security workflow.
+
 # User interface
 
-Players will launch the game into the menu, which will contain 4 category buttons and a button for the settings page.
+|![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/f4ee8643-80c6-42dd-b6ed-ee6e805a010a)|![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/8af297f4-78e4-447e-9ad5-8f9aac90a9b8)|
+|:--:|:--:|
+|Main menu|Ingame UI|
 
 ### Settings
 
 - Audio settings
 - Remove progress
-- Show history / export history / send history
+- Show history, export history or send history
 
 # Gameplay
 
-## Story / background
+## Story & background
 
-The player get into position, when he meets Billy Rain (brain in jar) that will explain him he can travel in time and needs help from the player to save people from getting hacked (todo make word not only about hacking).
+The player gets into position, where he meets Billy Rain (brain in a jar) who will explain him he can travel in time and needs help from the player to save people from getting hacked (todo make word not only about hacking).
 
-Player will took missins to save some person and because the Billy knows future and knows what happendes, we know about which thread we are fighting.
+The player will take missions to save some person and because the Billy knows future and knows what happens, we know about which thread we are fighting.
 
-So player will need to take some astions / tasks to prevent that scenario to happen.
+So player will need to take some actions/tasks to prevent that scenario to happen.
 
 ## Levels
 
 - Multiple levels (around 20)
 - Every level adds one gameplay mechanic
-- When mechanic is introduced large amount of text and information will show about that thread topic / solution.
-- Secon enocunter with mechanic will be faster as no information is given and only solution is needed to apply.
-- Known mechanis will randomly pop in some levels to remind self to the player.
+- When a mechanic is introduced a large amount of text and information will show about that thread topic/solution.
+- Second encounter with the mechanic will be faster as no information is given and only a solution is needed to apply.
+- Known mechanics will randomly pop in some levels to remind self to the player.
 
 ### Sketches
 
