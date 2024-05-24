@@ -5,7 +5,7 @@
 | Genre               | Educational hypercasual                                          |
 | Audience            | Kids at secondary school (years 12-15)                           |
 | Similar titles      | Interland <br/> Datova Lhota                                     |
-| Setting             | Virtual space of computer / mobile phone                         |
+| Setting             | Real-world indoor spaces with computer and mobile phone          |
 | Technology          | Engine: Unity v2022.3.9f1                                        |
 | Supported platforms | x64: Windows <br/> WebGL: Android, iPhone, MacOS, Windows, Linux |
 
