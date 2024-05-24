@@ -27,9 +27,9 @@ This game will have mechanics that simulate real security workflow.
 
 # User interface
 
-|![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/f4ee8643-80c6-42dd-b6ed-ee6e805a010a)|![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/8af297f4-78e4-447e-9ad5-8f9aac90a9b8)|
-|:--:|:--:|
-|Main menu|Ingame UI|
+| ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/f4ee8643-80c6-42dd-b6ed-ee6e805a010a) | ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/8af297f4-78e4-447e-9ad5-8f9aac90a9b8) |
+| :----------------------------------------------------------------------------------------------------------------------------: | :----------------------------------------------------------------------------------------------------------------------------: |
+|                                                           Main menu                                                            |                                                           Ingame UI                                                            |
 
 ### Settings
 
@@ -95,26 +95,26 @@ Some tasks can pop up as disruption (eg. phone ringing).
 
 Some tasks are optional and the player gets more points/money when completed.
 
-| Task                 | Solution                                 | Hazard                                 | Type     |
-| :------------------- | :--------------------------------------- | :------------------------------------- | :------- |
-|  |  |  |  |
-| Antivirus is missing | Download and install                     | Virus is free to spread                | Main     |
-| Firewall |  |  |  |
-| Software Update + BIOS |  |  |  |
-| Backup data          | set online / offline backup service      | data are removed and can't be restored | Optional |
-| Dangerous apps in PC | Open folder and remove potential hazards | User opens virus                       | Main     |
-| Fake Game |  |  |  |
-| Free stuff webpage |  |  |  |
-| Page that steals credentials |  |  |  |
-| Fake page |  |  |  |
-| Identity theft |  |  |  |
-| Social engineering |  |  |  |
-| Sharing credentials |  |  |  |
-| Digital footprint |  |  |  |
-| Malicious wifi |  |  |  |
-| Lock PC              | When finishing lock pc                   | In public place somebody can take over | Main     |
-| Phone permissions |  |  |  |
-| Phone antivirus |  |  |  |
-| Strong password |  |  |  |
-| Cookies |  |  |  |
-| Two-Factor auth |  |  |  |
+| Task                         | Solution                                 | Hazard                                 | Type     |
+| :--------------------------- | :--------------------------------------- | :------------------------------------- | :------- |
+|                              |                                          |                                        |          |
+| Antivirus is missing         | Download and install                     | Virus is free to spread                | Main     |
+| Firewall                     |                                          |                                        |          |
+| Software Update + BIOS       |                                          |                                        |          |
+| Backup data                  | set online / offline backup service      | data are removed and can't be restored | Optional |
+| Dangerous apps in PC         | Open folder and remove potential hazards | User opens virus                       | Main     |
+| Fake Game                    |                                          |                                        |          |
+| Free stuff webpage           |                                          |                                        |          |
+| Page that steals credentials |                                          |                                        |          |
+| Fake page                    |                                          |                                        |          |
+| Identity theft               |                                          |                                        |          |
+| Social engineering           |                                          |                                        |          |
+| Sharing credentials          |                                          |                                        |          |
+| Digital footprint            |                                          |                                        |          |
+| Malicious wifi               |                                          |                                        |          |
+| Lock PC                      | When finishing lock pc                   | In public place somebody can take over | Main     |
+| Phone permissions            |                                          |                                        |          |
+| Phone antivirus              |                                          |                                        |          |
+| Strong password              |                                          |                                        |          |
+| Cookies                      |                                          |                                        |          |
+| Two-Factor auth              |                                          |                                        |          |
