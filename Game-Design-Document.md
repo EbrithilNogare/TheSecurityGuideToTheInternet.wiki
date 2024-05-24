@@ -7,7 +7,7 @@
 | Similar titles      | Interland <br/> Datova Lhota                                     |
 | Setting             | Real-world indoor spaces with computer and mobile phone          |
 | Technology          | Engine: Unity v2022.3.9f1                                        |
-| Supported platforms | x64: Windows <br/> WebGL: Android, iPhone, MacOS, Windows, Linux |
+| Supported platforms | x64: Windows <br/> WebGL: Android, iPhone, MacOS, Windows, Linux <br/> Android .apk <br/> possible: Iphone .ipa |
 
 ### Concept
 
