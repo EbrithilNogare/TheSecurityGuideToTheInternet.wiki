@@ -71,6 +71,12 @@ To complete a level, the player must complete tasks given (they may be revealed 
 
 Tasks will be about solving some security issues.
 
+The task will be 1 minigame 3 actions and 1 optional thing.  
+The minigame should last for 30 seconds.  
+The action should be done in 10 seconds.
+
+For completing all tasks will player gets 5 stars out of 5.
+
 ## Minigames
 
 To introduce some security topics text information is given, for some even animation and for some even minigame to solve and to try it.
@@ -95,26 +101,25 @@ Some tasks can pop up as disruption (eg. phone ringing).
 
 Some tasks are optional and the player gets more points/money when completed.
 
-| Task                         | Solution                                 | Hazard                                 | Type     |
-| :--------------------------- | :--------------------------------------- | :------------------------------------- | :------- |
-|                              |                                          |                                        |          |
-| Antivirus is missing         | Download and install                     | Virus is free to spread                | Main     |
-| Firewall                     |                                          |                                        |          |
-| Software Update + BIOS       |                                          |                                        |          |
-| Backup data                  | set online / offline backup service      | data are removed and can't be restored | Optional |
-| Dangerous apps in PC         | Open folder and remove potential hazards | User opens virus                       | Main     |
-| Fake Game                    |                                          |                                        |          |
-| Free stuff webpage           |                                          |                                        |          |
-| Page that steals credentials |                                          |                                        |          |
-| Fake page                    |                                          |                                        |          |
-| Identity theft               |                                          |                                        |          |
-| Social engineering           |                                          |                                        |          |
-| Sharing credentials          |                                          |                                        |          |
-| Digital footprint            |                                          |                                        |          |
-| Malicious wifi               |                                          |                                        |          |
-| Lock PC                      | When finishing lock pc                   | In public place somebody can take over | Main     |
-| Phone permissions            |                                          |                                        |          |
-| Phone antivirus              |                                          |                                        |          |
-| Strong password              |                                          |                                        |          |
-| Cookies                      |                                          |                                        |          |
-| Two-Factor auth              |                                          |                                        |          |
+| Task                         | Solution                                   | Hazard                                 | Type     |
+| :--------------------------- | :----------------------------------------- | :------------------------------------- | :------- |
+| Antivirus is missing         | Download and install                       | Virus is free to spread                | Minigame |
+| Firewall                     |                                            |                                        | Action   |
+| Software Update + BIOS       |                                            |                                        | Action   |
+| Backup data                  | set online / offline backup service        | data are removed and can't be restored | Action   |
+| Dangerous apps in PC         | Open folder and remove potential hazards   | User opens virus                       | Minigame |
+| Fake Game                    |                                            |                                        | Action   |
+| Free stuff webpage           |                                            |                                        | Action   |
+| Page that steals credentials |                                            |                                        | Action   |
+| Fake page                    |                                            |                                        | Action   |
+| Identity theft               |                                            |                                        | Action   |
+| Social engineering           |                                            |                                        | Action   |
+| Sharing credentials          |                                            |                                        | Action   |
+| Digital footprint            |                                            |                                        | Action   |
+| Malicious wifi               | Disconect from unprotected wifi or use VPN |                                        | Action   |
+| Lock PC                      | When finishing lock pc                     | In public place somebody can take over | Action   |
+| Phone permissions            |                                            |                                        | Action   |
+| Phone antivirus              |                                            |                                        | Action   |
+| Strong password              |                                            |                                        | Minigame |
+| Cookies                      |                                            |                                        | Action   |
+| Two-Factor auth              |                                            |                                        | Action   |
