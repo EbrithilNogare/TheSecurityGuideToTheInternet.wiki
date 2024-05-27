@@ -1,13 +1,13 @@
 # Marketing
 
-| Delivery date       | 07/2025                                                          |
-| :------------------ | :--------------------------------------------------------------- |
-| Genre               | Educational hypercasual                                          |
-| Audience            | Kids at secondary school (years 12-15)                           |
-| Similar titles      | Interland <br/> Datova Lhota                                     |
-| Setting             | Real-world indoor spaces with computer and mobile phone          |
-| Technology          | Engine: Unity v2022.3.9f1                                        |
-| Supported platforms | x64: Windows <br/> WebGL: Android, iPhone, MacOS, Windows, Linux <br/> Android .apk <br/> maybe iPhone .ipa |
+| Delivery date       | 07/2025                                                                                                 |
+| :------------------ | :------------------------------------------------------------------------------------------------------ |
+| Genre               | Educational hypercasual                                                                                 |
+| Audience            | Kids at secondary school (years 12-15)                                                                  |
+| Similar titles      | Interland <br/> Datova Lhota                                                                            |
+| Setting             | Real-world indoor spaces with computer and mobile phone                                                 |
+| Technology          | Engine: Unity v2022.3.9f1                                                                               |
+| Supported platforms | x64: Windows <br/> WebGL: Android, iPhone, MacOS, Windows, Linux <br/> Phones: Android and maybe iPhone |
 
 ### Concept
 
@@ -41,7 +41,7 @@ This game will have mechanics that simulate real security workflow.
 
 ## Story & background
 
-The player gets into position, where he meets Billy Rain (brain in a jar) who will explain to him he can travel in time and needs help from the player to save people from getting hacked (todo make word not only about hacking).
+The player gets into position, where he meets Billy Rain (brain in a jar) who will explain to him he can travel in time and needs help from the player to save people from getting cyber harmed.
 
 The player will take missions to save some person and because the Billy knows future and knows what happens, we know about which thread we are fighting.
 
@@ -52,18 +52,8 @@ So the player will need to take some actions/tasks to prevent that scenario from
 - Multiple levels (around 20)
 - Every level adds one gameplay mechanic
 - When a mechanic is introduced a large amount of text and information will show about that thread topic/solution.
-The second encounter with the mechanic will be faster as no information is given and only a solution is needed to apply.
+  The second encounter with the mechanic will be faster as no information is given and only a solution is needed to apply.
 - Known mechanics will randomly pop in some levels to remind self to the player.
-
-### Sketches
-
-|                                                              Room                                                              |                                                            Library                                                             |
-| :----------------------------------------------------------------------------------------------------------------------------: | :----------------------------------------------------------------------------------------------------------------------------: |
-| ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/d8129fcc-909d-4d25-ae9a-3fd63eaaf3b9) | ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/02adf740-7298-475c-b5e4-5a2cf1d12c9b) |
-
-|                                                         Zoom to phone                                                          |                                                        Zoom to network                                                         |                                                        Zoom to monitor                                                         |
-| :----------------------------------------------------------------------------------------------------------------------------: | :----------------------------------------------------------------------------------------------------------------------------: | :----------------------------------------------------------------------------------------------------------------------------: |
-| ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/1cd76b0e-b41d-4147-b543-4e8462b3474c) | ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/1750d5a9-6b1b-4168-ae7a-75ac27241881) | ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/7a58a5b6-5810-435d-b423-6335a927c19d) |
 
 ## Game loop
 
@@ -101,25 +91,57 @@ Some tasks can pop up as disruption (eg. phone ringing).
 
 Some tasks are optional and the player gets more points/money when completed.
 
-| Task                         | Solution                                   | Hazard                                 | Type     |
-| :--------------------------- | :----------------------------------------- | :------------------------------------- | :------- |
-| Antivirus is missing         | Download and install                       | Virus is free to spread                | Minigame |
-| Firewall                     |                                            |                                        | Action   |
-| Software Update + BIOS       |                                            |                                        | Action   |
-| Backup data                  | set online / offline backup service        | data are removed and can't be restored | Action   |
-| Dangerous apps in PC         | Open folder and remove potential hazards   | User opens virus                       | Minigame |
-| Fake Game                    |                                            |                                        | Action   |
-| Free stuff webpage           |                                            |                                        | Action   |
-| Page that steals credentials |                                            |                                        | Action   |
-| Fake page                    |                                            |                                        | Action   |
-| Identity theft               |                                            |                                        | Action   |
-| Social engineering           |                                            |                                        | Action   |
-| Sharing credentials          |                                            |                                        | Action   |
-| Digital footprint            |                                            |                                        | Action   |
-| Malicious wifi               | Disconect from unprotected wifi or use VPN |                                        | Action   |
-| Lock PC                      | When finishing lock pc                     | In public place somebody can take over | Action   |
-| Phone permissions            |                                            |                                        | Action   |
-| Phone antivirus              |                                            |                                        | Action   |
-| Strong password              |                                            |                                        | Minigame |
-| Cookies                      |                                            |                                        | Action   |
-| Two-Factor auth              |                                            |                                        | Action   |
+| Task                         | Solution                                   | Hazard                                 | Mechanic | Type       |
+| :--------------------------- | :----------------------------------------- | :------------------------------------- | :------- | :--------- |
+| Antivirus is missing         | Download and install                       | Virus is free to spread                | Action   | Main       |
+| Firewall                     |                                            |                                        | Minigame | Main       |
+| Software Update + BIOS       |                                            |                                        | Action   | Optional   |
+| Backup data                  | set online / offline backup service        | data are removed and can't be restored | Action   | Optional   |
+| Dangerous apps in PC         | Open folder and remove potential hazards   | User opens virus                       | Minigame | Main       |
+| Fake Game                    |                                            |                                        | Action   | Main       |
+| Free stuff webpage           |                                            |                                        | Action   | Optional   |
+| Page that steals credentials |                                            |                                        | Action   | Main       |
+| Fake page                    |                                            |                                        | Action   | Main       |
+| Identity theft               |                                            |                                        | Action   | Additional |
+| Social engineering           |                                            |                                        | Action   | Additional |
+| Sharing credentials          |                                            |                                        | Action   | Additional |
+| Digital footprint            |                                            |                                        | Action   | Main       |
+| Malicious wifi               | Disconect from unprotected wifi or use VPN |                                        | Action   | Main       |
+| Lock PC                      | When finishing lock pc                     | In public place somebody can take over | Action   | Main       |
+| Phone permissions            |                                            |                                        | Minigame | Main       |
+| Phone antivirus              |                                            |                                        | Action   | Optional   |
+| Strong password              |                                            |                                        | Minigame | Main       |
+| Cookies                      |                                            |                                        | Action   | ???        |
+| Two-Factor auth              |                                            |                                        | Action   | Optional   |
+
+## In-game currency
+
+To motivate player to continue playing new levels and improving star count in already played levels, he can collect binnary currency.
+
+This currency will be based on binary system, so label "100" will mean 4 coins.
+
+Binnary currence will be used to purchase cosmetics for player, Billy, computer or room.
+
+## Completionist
+
+Players progress is measured by levels completed (at least 3 stars), proficency is measured by stars (5 is best) and overal knowledge of topic is by achievements (achievement for completing some milestone topic).
+
+# Visuals
+
+|                                                          Room sketch                                                           |                                                         Library sketch                                                         |                                                           Room model                                                           |
+| :----------------------------------------------------------------------------------------------------------------------------: | :----------------------------------------------------------------------------------------------------------------------------: | :----------------------------------------------------------------------------------------------------------------------------: |
+| ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/d8129fcc-909d-4d25-ae9a-3fd63eaaf3b9) | ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/02adf740-7298-475c-b5e4-5a2cf1d12c9b) | ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/d888591d-13f1-42c9-97fd-e1826a51dccf) |
+
+|                                                         Zoom to phone                                                          |                                                        Zoom to network                                                         |                                                        Zoom to monitor                                                         |
+| :----------------------------------------------------------------------------------------------------------------------------: | :----------------------------------------------------------------------------------------------------------------------------: | :----------------------------------------------------------------------------------------------------------------------------: |
+| ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/1cd76b0e-b41d-4147-b543-4e8462b3474c) | ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/1750d5a9-6b1b-4168-ae7a-75ac27241881) | ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/7a58a5b6-5810-435d-b423-6335a927c19d) |
+
+# Sounds
+
+**Music** on the background will be some standard non disturbing melody, that will have separate volume controll.
+
+**Sounds** of players actions will also have own colume controll and will send user the feedback of his action.
+Sound of success, sound of failure, ringing phone and more.
+
+**Voice** messages would be great. Haveing all texts recorded as voice to support audio learners.
+But time will show, it is duable and if there is a budget for that.
