@@ -91,28 +91,28 @@ Some tasks can pop up as disruption (eg. phone ringing).
 
 Some tasks are optional and the player gets more points/money when completed.
 
-| Task                         | Solution                                   | Hazard                                 | Mechanic | Type       |
-| :--------------------------- | :----------------------------------------- | :------------------------------------- | :------- | :--------- |
-| Antivirus is missing         | Download and install                       | Virus is free to spread                | Action   | Main       |
-| Firewall                     |                                            |                                        | Minigame | Main       |
-| Software Update + BIOS       |                                            |                                        | Action   | Optional   |
-| Backup data                  | set online / offline backup service        | data are removed and can't be restored | Action   | Optional   |
-| Dangerous apps in PC         | Open folder and remove potential hazards   | User opens virus                       | Minigame | Main       |
-| Fake Game                    |                                            |                                        | Action   | Main       |
-| Free stuff webpage           |                                            |                                        | Action   | Optional   |
-| Page that steals credentials |                                            |                                        | Action   | Main       |
-| Fake page                    |                                            |                                        | Action   | Main       |
-| Identity theft               |                                            |                                        | Action   | Additional |
-| Social engineering           |                                            |                                        | Action   | Additional |
-| Sharing credentials          |                                            |                                        | Action   | Additional |
-| Digital footprint            |                                            |                                        | Action   | Main       |
-| Malicious wifi               | Disconect from unprotected wifi or use VPN |                                        | Action   | Main       |
-| Lock PC                      | When finishing lock pc                     | In public place somebody can take over | Action   | Main       |
-| Phone permissions            |                                            |                                        | Minigame | Main       |
-| Phone antivirus              |                                            |                                        | Action   | Optional   |
-| Strong password              |                                            |                                        | Minigame | Main       |
-| Cookies                      |                                            |                                        | Action   | ???        |
-| Two-Factor auth              |                                            |                                        | Action   | Optional   |
+| Task                         | Solution                                                                       | Hazard                                 | Mechanic | Type       |
+| :--------------------------- | :----------------------------------------------------------------------------- | :------------------------------------- | :------- | :--------- |
+| Antivirus is missing         | Download and install                                                           | Virus is free to spread                | Action   | Main       |
+| Firewall                     | ???                                                                            |                                        | Minigame | Main       |
+| Software Update + BIOS       | "Windows" update                                                               |                                        | Action   | Optional   |
+| Backup data                  | set online / offline backup service                                            | data are removed and can't be restored | Action   | Optional   |
+| Dangerous apps in PC         | Open folder and remove potential hazards                                       | User opens virus                       | Minigame | Main       |
+| Fake Game                    | ?                                                                              |                                        | Action   | Main       |
+| Free stuff webpage           | ?                                                                              |                                        | Action   | Optional   |
+| Page that steals credentials | ?                                                                              |                                        | Action   | Main       |
+| Fake page                    | Dont open link that come (or do if it is valid)                                |                                        | Action   | Additional |
+| Identity theft               | ?                                                                              |                                        | Action   | Additional |
+| Social engineering           | Response the call and decide if it valid (requesting password, or birth date)  |                                        | Action   | Additional |
+| Sharing credentials          | ?                                                                              |                                        | Action   | Additional |
+| Digital footprint            | ?                                                                              |                                        | Action   | Main       |
+| Malicious wifi               | Disconect from unprotected wifi or use VPN                                     |                                        | Action   | Main       |
+| Lock PC                      | When finishing lock pc                                                         | In public place somebody can take over | Action   | Main       |
+| Phone permissions            | Select valid ppermissions for new app                                          |                                        | Minigame | Main       |
+| Phone antivirus              | ???                                                                            |                                        | Action   | Optional   |
+| Strong password              | Change password with minigame that test strength and how memorable password is |                                        | Minigame | Main       |
+| Cookies                      | ???                                                                            |                                        | Action   | ???        |
+| Two-Factor auth              | Setup 2 fact via mobile phone app                                              |                                        | Action   | Optional   |
 
 ## In-game currency
 
