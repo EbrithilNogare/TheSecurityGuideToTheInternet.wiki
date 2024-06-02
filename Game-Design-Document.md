@@ -65,14 +65,15 @@ The task will be 1 minigame 3 actions and 1 optional thing.
 The minigame should last for 30 seconds.  
 The action should be done in 10 seconds.
 
-For completing all tasks will player gets 5 stars out of 5.
+For completing all tasks will player gets 3 stars out of 3.
+
+![Game flow](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/bf41e73b-6a54-4448-af0c-a533ad8345b9)
 
 ## Minigames
 
 To introduce some security topics text information is given, for some even animation and for some even minigame to solve and to try it.
 
 ### Antivirus emulator
-
 The player gets a set of some files, with an extension, and in the role of antivirus he needs to decide, if the file is safe to use, or not.  
 Some files are easy to decide as `.txt`, `.png`, or `.mp3`. But some as `.exe` or `.pdf` need to be put into the emulator, to get proper results.  
 If the result from the emulator says it is a virus, then the file needs to be moved into quarantine, in another case it is allowed by dragging it into a safe space.
