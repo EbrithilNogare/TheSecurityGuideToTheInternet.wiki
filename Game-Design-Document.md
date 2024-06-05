@@ -22,7 +22,7 @@ The Security Guide To The Internet is an educational game split into 4 categorie
 
 ### Uniqueness
 
-There are not many games that teach security and often they use standard gameplay mechanics that have nothing in common with the subject.  
+There are not many games that teach security, and they often use standard gameplay mechanics that have nothing in common with the subject.  
 This game will have mechanics that simulate real security workflow.
 
 # User interface
@@ -35,13 +35,13 @@ This game will have mechanics that simulate real security workflow.
 
 - Audio settings
 - Remove progress
-- Show history, export history or send history
+- Show history, export history, or send history
 
 # Gameplay
 
 ## Story & background
 
-The player gets into position, where he meets Billy Rain (brain in a jar) who will explain to him he can travel in time and needs help from the player to save people from getting cyber harmed.
+The player gets into position, where he meets Billy Rain (brain in a jar), who explains to him that he can travel in time and that he needs the player's help to save people from being cyber-harmed.
 
 The player will take missions to save some person and because the Billy knows future and knows what happens, we know about which thread we are fighting.
 
@@ -101,31 +101,31 @@ Some tasks are optional and the player gets more points/money when completed.
 | Dangerous apps in PC         | Open folder and remove potential hazards                                       | User opens virus                       | Minigame | Main       |
 | Fake Game                    | Find valid installation of game                                                                              |Game from unknown source may be virus                                         | Action   | Main       |
 | Free stuff webpage           | Explain there is no free stuff out there                                                                              |                                        | Action   | Optional   |
-| Page that steals credentials | Verify website's url                                                                              |                                        | Action   | Main       |
-| Fake page                    | Dont open link that come (or do if it is valid)                                |                                        | Action   | Additional |
+| Page that steals credentials | Verify website's URL                                                                              |                                        | Action   | Main       |
+| Fake page                    | Dont open the link that comes (or do if it is valid)                                |                                        | Action   | Additional |
 | Identity theft               | Report to the police my fake clone on social page                                                                              |                                        | Action   | Additional |
-| Social engineering           | Response the call and decide if it valid (requesting password, or birth date)  |                                        | Action   | Additional |
-| Sharing credentials          | Just do not share them, resolve problem else how                                                                              |                                        | Action   | Additional |
-| Digital footprint            | Do not sent private photos and other set to friends only                                                                              |                                        | Action   | Main       |
+| Social engineering           | Response the call and decide if it is valid (requesting password or birth date)  |                                        | Action   | Additional |
+| Sharing credentials          | Just do not share them. Resolve problem else how                                                                              |                                        | Action   | Additional |
+| Digital footprint            | Do not send private photos and other sets to friends only                                                                              |                                        | Action   | Main       |
 | Malicious wifi               | Disconnect from unprotected wifi or use VPN                                     |                                        | Action   | Main       |
 | Lock PC                      | When finishing lock pc                                                         | In public place somebody can take over | Action   | Main       |
 | Phone permissions            | Select valid permissions for new app                                          |                                        | Minigame | Main       |
-| Phone antivirus              | Precautiona and tool: Install it when something is not right, or there is potential issue                                                                            |                                        | Action   | Optional   |
-| Strong password              | Change password with minigame that test strength and how memorable password is |                                        | Minigame | Main       |
-| Cookies                      | Just introduce them, so there is informed agreement of them on webpage                                                                            |                                        | Action   | ???        |
+| Phone antivirus              | Precautions and tool: Install it when something is not right, or there is a potential issue                                                                            |                                        | Action   | Optional   |
+| Strong password              | Change password with a minigame that tests strength and how memorable the password is |                                        | Minigame | Main       |
+| Cookies                      | Just introduce them, so there is informed agreement of them on the webpage                                                                            |                                        | Action   | Main        |
 | Two-Factor auth              | Setup 2 fact via mobile phone app                                              |                                        | Action   | Optional   |
 
 ## In-game currency
 
-To motivate player to continue playing new levels and improving star count in already played levels, he can collect binnary currency.
+To motivate the players to continue playing new levels and improve their star count in already played levels, they can collect binary currency.
 
-This currency will be based on binary system, so label "100" will mean 4 coins.
+This currency will be based on a binary system, so the label "100" will mean 4 coins.
 
-Binnary currence will be used to purchase cosmetics for player, Billy, computer or room.
+Binary currency will be used to purchase cosmetics for the player, Billy, computer, or room.
 
 ## Completionist
 
-Players progress is measured by levels completed (at least 3 stars), proficency is measured by stars (5 is best) and overal knowledge of topic is by achievements (achievement for completing some milestone topic).
+Players' progress is measured by levels completed (at least 3 stars), proficiency is measured by stars (5 is best), and overall knowledge of the topic is by achievements (achievement for completing some milestone topic).
 
 # Visuals
 
