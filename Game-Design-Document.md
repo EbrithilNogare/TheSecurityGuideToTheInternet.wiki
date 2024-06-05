@@ -95,24 +95,24 @@ Some tasks are optional and the player gets more points/money when completed.
 | Task                         | Solution                                                                       | Hazard                                 | Mechanic | Type       |
 | :--------------------------- | :----------------------------------------------------------------------------- | :------------------------------------- | :------- | :--------- |
 | Antivirus is missing         | Download and install                                                           | Virus is free to spread                | Action   | Main       |
-| Firewall                     | ???                                                                            |                                        | Minigame | Main       |
+| Firewall                     | Do not turn it off while fulfilling another task |                                        | Minigame | Main       |
 | Software Update + BIOS       | "Windows" update                                                               |                                        | Action   | Optional   |
 | Backup data                  | set online / offline backup service                                            | data are removed and can't be restored | Action   | Optional   |
 | Dangerous apps in PC         | Open folder and remove potential hazards                                       | User opens virus                       | Minigame | Main       |
-| Fake Game                    | ?                                                                              |                                        | Action   | Main       |
-| Free stuff webpage           | ?                                                                              |                                        | Action   | Optional   |
-| Page that steals credentials | ?                                                                              |                                        | Action   | Main       |
+| Fake Game                    | Find valid installation of game                                                                              |Game from unknown source may be virus                                         | Action   | Main       |
+| Free stuff webpage           | Explain there is no free stuff out there                                                                              |                                        | Action   | Optional   |
+| Page that steals credentials | Verify website's url                                                                              |                                        | Action   | Main       |
 | Fake page                    | Dont open link that come (or do if it is valid)                                |                                        | Action   | Additional |
-| Identity theft               | ?                                                                              |                                        | Action   | Additional |
+| Identity theft               | Report to the police my fake clone on social page                                                                              |                                        | Action   | Additional |
 | Social engineering           | Response the call and decide if it valid (requesting password, or birth date)  |                                        | Action   | Additional |
-| Sharing credentials          | ?                                                                              |                                        | Action   | Additional |
-| Digital footprint            | ?                                                                              |                                        | Action   | Main       |
-| Malicious wifi               | Disconect from unprotected wifi or use VPN                                     |                                        | Action   | Main       |
+| Sharing credentials          | Just do not share them, resolve problem else how                                                                              |                                        | Action   | Additional |
+| Digital footprint            | Do not sent private photos and other set to friends only                                                                              |                                        | Action   | Main       |
+| Malicious wifi               | Disconnect from unprotected wifi or use VPN                                     |                                        | Action   | Main       |
 | Lock PC                      | When finishing lock pc                                                         | In public place somebody can take over | Action   | Main       |
-| Phone permissions            | Select valid ppermissions for new app                                          |                                        | Minigame | Main       |
-| Phone antivirus              | ???                                                                            |                                        | Action   | Optional   |
+| Phone permissions            | Select valid permissions for new app                                          |                                        | Minigame | Main       |
+| Phone antivirus              | Precautiona and tool: Install it when something is not right, or there is potential issue                                                                            |                                        | Action   | Optional   |
 | Strong password              | Change password with minigame that test strength and how memorable password is |                                        | Minigame | Main       |
-| Cookies                      | ???                                                                            |                                        | Action   | ???        |
+| Cookies                      | Just introduce them, so there is informed agreement of them on webpage                                                                            |                                        | Action   | ???        |
 | Two-Factor auth              | Setup 2 fact via mobile phone app                                              |                                        | Action   | Optional   |
 
 ## In-game currency
