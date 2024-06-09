@@ -11,19 +11,19 @@
 
 ### Concept
 
-The Security Guide To The Internet is an educational game split into 4 categories, each teaching kids about some cyber security topic.
+The Security Guide To The Internet is an educational game split into four categories, each teaching kids about some cyber security topic.
 
 | Topic   | Subtopics                                                          |
 | :------ | :----------------------------------------------------------------- |
 | Malware | Virus, Antivirus, Firewall, Software updates, Data backup          |
 | Privacy | Stealing credentials, Phishing, Identity theft, Social engineering |
-| Phone   | Permission to take photos, contacts, etc                           |
+| Phone   | Permission to take photos, contacts, etc. |
 | Access  | Weak passwords, Cookies, Two-factor Authentication                 |
 
 ### Uniqueness
 
 There are not many games out that teach security, and they often use standard gameplay mechanics that have nothing in common with the subject.  
-This game will have mechanics that simulate real security workflow.
+This game will have mechanics that simulate actual security workflow.
 
 # User interface
 
@@ -42,17 +42,17 @@ This game will have mechanics that simulate real security workflow.
 
 ## Story & background
 
-The player gets into position, where he meets Billy Rain (brain in a jar), who explains that he can travel in time and needs the player's help to save people from being cyber-harmed.
+The player meets Billy Rain (brain in a jar), who explains that he can travel in time and needs the player's help to save people from being cyber-harmed.
 
-The player will take missions to save someone, and because Billy knows the future and knows what will happen, we know which thread we are fighting.
+The player will take missions to save someone, and because Billy knows the future and what will happen, we know which thread we are fighting.
 
-So the player must take some actions/tasks to prevent that scenario.
+So, the player must take some actions/tasks to prevent that scenario.
 
 ## Levels
 
 - Multiple levels (around 20)
 - Every level adds one gameplay mechanic
-When a mechanic is introduced, a large amount of text and information will appear about that thread topic/solution.
+When a mechanic is introduced, much text and information will appear about that thread topic/solution.
   - The second encounter with the mechanic will be faster as no information is given, and only a solution needs to be applied.
 - Known mechanics will randomly pop in some levels to remind self to the player.
 
@@ -62,11 +62,11 @@ To complete a level, the player must complete tasks given (they may be revealed 
 
 Tasks will be about solving some security issues.
 
-The task will be 1 minigame 3 actions and 1 optional thing.  
+The task will be one minigame, three actions, and one optional thing.  
 The minigame should last for 30 seconds.  
-The action should be done in 10 seconds.
+The player should be able to do action in around 10 seconds.
 
-For completing all tasks, the player gets 3 stars out of 3.
+For completing all tasks, the player gets three stars out of 3.
 
 ![Game flow](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/bf41e73b-6a54-4448-af0c-a533ad8345b9)
 
@@ -77,9 +77,9 @@ To introduce some security topics text information is given, for some even anima
 For each new minigame, a tutorial will open and inform the player about hazards, solutions, and steps to follow.
 
 ### Antivirus emulator
-The player gets a set of some files with an extension, and in the role of antivirus, he needs to decide if the file is safe to use or not.  
-Some files are easy to identify as `.txt`, `.png`, or `.mp3`. But others, such as `.exe` or `.pdf`, need to be put into the emulator to get proper results.  
-If the emulator's result says the file is a virus, it needs to be moved into quarantine. In other cases, it can be allowed by dragging it into a safe space.
+The player gets a set of some files with an extension, and in the role of antivirus, he needs to decide if the file is safe to use.  
+Some files are easy to identify as `.txt`, `.png`, or `.mp3`. However, others, such as `.exe` or `.pdf`, need to be put into the emulator to get proper results.  
+If the emulator's result says the file is a virus, it must be moved into quarantine. In other cases, it can be allowed by dragging it into a safe space.
 
 ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/cf0fe4a8-dc89-41df-9c48-b2bc03b54bd4)
 
@@ -91,9 +91,9 @@ The player will have to compare the "footprints" of programs with the footprints
 
 Tasks have steps to complete and hazards when not applied.
 
-Some tasks can pop up as disruption (eg. phone ringing).
+Some tasks can pop up as disruption (e.g. the phone ringing).
 
-Some tasks are optional, and the player gets more points/money when they are completed.
+Some tasks are optional, and the player gets more stars/money when they complete them.
 
 | Task                         | Solution                                                                       | Hazard                                 | Mechanic | Type       |
 | :--------------------------- | :----------------------------------------------------------------------------- | :------------------------------------- | :------- | :--------- |
@@ -122,13 +122,13 @@ Some tasks are optional, and the player gets more points/money when they are com
 
 To motivate the players to continue playing new levels and improve their star count in already played levels, they can collect binary currency.
 
-This currency will be based on a binary system, so the label "100" will mean 4 coins.
+This currency will be based on a binary system, so the label "100" will mean four coins.
 
 Binary currency will be used to purchase cosmetics for the player, Billy, computer, or room.
 
 ## Completionist
 
-Players' progress is measured by levels completed (at least 3 stars), proficiency is measured by stars (5 is best), and overall knowledge of the topic is by achievements (achievement for completing some milestone topic).
+Players' progress is measured by levels completed (at least three stars), proficiency is measured by stars (5 is best), and overall knowledge of the topic is by achievements (achievement for completing some milestone topic).
 
 The progress can also be shared with parents, teachers, or friends.
 
@@ -146,7 +146,7 @@ The progress can also be shared with parents, teachers, or friends.
 
 **Music** will be some standard, nondisturbing melody in the background, with a separate volume control.
 
-**Sounds** of players' actions will also have their own column control and will send the user feedback on his action.
+**Sounds** of players' actions will also have their control and will send the user feedback on his action.
 Sound of success, failure, ringing phones, and more.
 
 **Voice** messages would be great. All texts should be recorded as a voice to support audio learners.
@@ -155,7 +155,7 @@ However, time will show if it is doable and if there is a budget.
 # Fine-tuning
 ## Playtesting
 
-Both Alpha and Beta versions will be tested on adults and targeted audiences.  
+The targeted audience and adults will test both Alpha and Beta versions.
 The feedback will be evaluated and implemented to ensure fine-tuned gameplay and educational content.
 
 ## Accesibility
@@ -166,4 +166,4 @@ After playtesting, need A11y will be applied.
 
 Inside the app would be a button to contact the developer to message requests.
 
-All app crashing bugs will be reported to the developer via Unity's tool "Crash and Exception Reporting".
+Unity's tool "Crash and Exception Reporting" will report app crashing bugs to the developer.
