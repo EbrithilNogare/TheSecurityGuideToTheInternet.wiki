@@ -156,6 +156,8 @@ However, time will show if it is doable and if there is a budget.
 ## Playtesting
 
 The targeted audience and adults will test both Alpha and Beta versions.
+Alpha testing will only be on a small random sample, and beta testing will be larger and more organized.
+
 The feedback will be evaluated and implemented to ensure fine-tuned gameplay and educational content.
 
 ## Accesibility
@@ -164,6 +166,6 @@ After playtesting, need A11y will be applied.
 
 ## Feedback and bug reporting
 
-The app will have a feedback button to contact the developer and report bugs/request features.
+The app will have a feedback button to contact developers and report bugs/request features.
 
 Unity's tool "Crash and Exception Reporting" will report app crashing bugs to the developer.
