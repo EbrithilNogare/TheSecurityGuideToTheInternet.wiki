@@ -1,10 +1,10 @@
 # Marketing
 
-| Delivery date       | 07/2025                                                                                                 |
+| Delivery date       | Alpha 07/2024 <br/>Beta: 01/2025 <br/>Final: 07/2025           |
 | :------------------ | :------------------------------------------------------------------------------------------------------ |
 | Genre               | Educational hypercasual                                                                                 |
 | Audience            | Kids at secondary school (years 12-15)                                                                  |
-| Similar titles      | Interland <br/> Datova Lhota                                                                            |
+| Similar titles      | Interland: Google's educational game with multiple minigame mechanics<br/> Datova Lhota: Czech educational project about IT   <br/> Papers Please: Daily missions with actions player needs follow                                                                       |
 | Setting             | Real-world indoor spaces with computer and mobile phone                                                 |
 | Technology          | Engine: Unity v2022.3.9f1                                                                               |
 | Supported platforms | x64: Windows <br/> WebGL: Android, iPhone, MacOS, Windows, Linux <br/> Phones: Android and maybe iPhone |
@@ -22,7 +22,7 @@ The Security Guide To The Internet is an educational game split into 4 categorie
 
 ### Uniqueness
 
-There are not many games that teach security, and they often use standard gameplay mechanics that have nothing in common with the subject.  
+There are not many games out that teach security, and they often use standard gameplay mechanics that have nothing in common with the subject.  
 This game will have mechanics that simulate real security workflow.
 
 # User interface
@@ -36,23 +36,24 @@ This game will have mechanics that simulate real security workflow.
 - Audio settings
 - Remove progress
 - Show history, export history, or send history
+  - Parental control or progress prover for teacher
 
 # Gameplay
 
 ## Story & background
 
-The player gets into position, where he meets Billy Rain (brain in a jar), who explains to him that he can travel in time and that he needs the player's help to save people from being cyber-harmed.
+The player gets into position, where he meets Billy Rain (brain in a jar), who explains that he can travel in time and needs the player's help to save people from being cyber-harmed.
 
-The player will take missions to save some person and because the Billy knows future and knows what happens, we know about which thread we are fighting.
+The player will take missions to save someone, and because Billy knows the future and knows what will happen, we know which thread we are fighting.
 
-So the player will need to take some actions/tasks to prevent that scenario from happening.
+So the player must take some actions/tasks to prevent that scenario.
 
 ## Levels
 
 - Multiple levels (around 20)
 - Every level adds one gameplay mechanic
-- When a mechanic is introduced a large amount of text and information will show about that thread topic/solution.
-  The second encounter with the mechanic will be faster as no information is given and only a solution is needed to apply.
+When a mechanic is introduced, a large amount of text and information will appear about that thread topic/solution.
+  - The second encounter with the mechanic will be faster as no information is given, and only a solution needs to be applied.
 - Known mechanics will randomly pop in some levels to remind self to the player.
 
 ## Game loop
@@ -65,7 +66,7 @@ The task will be 1 minigame 3 actions and 1 optional thing.
 The minigame should last for 30 seconds.  
 The action should be done in 10 seconds.
 
-For completing all tasks will player gets 3 stars out of 3.
+For completing all tasks, the player gets 3 stars out of 3.
 
 ![Game flow](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/bf41e73b-6a54-4448-af0c-a533ad8345b9)
 
@@ -73,10 +74,12 @@ For completing all tasks will player gets 3 stars out of 3.
 
 To introduce some security topics text information is given, for some even animation and for some even minigame to solve and to try it.
 
+For each new minigame, a tutorial will open and inform the player about hazards, solutions, and steps to follow.
+
 ### Antivirus emulator
-The player gets a set of some files, with an extension, and in the role of antivirus he needs to decide, if the file is safe to use, or not.  
-Some files are easy to decide as `.txt`, `.png`, or `.mp3`. But some as `.exe` or `.pdf` need to be put into the emulator, to get proper results.  
-If the result from the emulator says it is a virus, then the file needs to be moved into quarantine, in another case it is allowed by dragging it into a safe space.
+The player gets a set of some files with an extension, and in the role of antivirus, he needs to decide if the file is safe to use or not.  
+Some files are easy to identify as `.txt`, `.png`, or `.mp3`. But others, such as `.exe` or `.pdf`, need to be put into the emulator to get proper results.  
+If the emulator's result says the file is a virus, it needs to be moved into quarantine. In other cases, it can be allowed by dragging it into a safe space.
 
 ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/cf0fe4a8-dc89-41df-9c48-b2bc03b54bd4)
 
@@ -90,7 +93,7 @@ Tasks have steps to complete and hazards when not applied.
 
 Some tasks can pop up as disruption (eg. phone ringing).
 
-Some tasks are optional and the player gets more points/money when completed.
+Some tasks are optional, and the player gets more points/money when they are completed.
 
 | Task                         | Solution                                                                       | Hazard                                 | Mechanic | Type       |
 | :--------------------------- | :----------------------------------------------------------------------------- | :------------------------------------- | :------- | :--------- |
@@ -127,6 +130,8 @@ Binary currency will be used to purchase cosmetics for the player, Billy, comput
 
 Players' progress is measured by levels completed (at least 3 stars), proficiency is measured by stars (5 is best), and overall knowledge of the topic is by achievements (achievement for completing some milestone topic).
 
+The progress can also be shared with parents, teachers, or friends.
+
 # Visuals
 
 |                                                          Room sketch                                                           |                                                         Library sketch                                                         |                                                           Room model                                                           |
@@ -139,10 +144,26 @@ Players' progress is measured by levels completed (at least 3 stars), proficienc
 
 # Sounds
 
-**Music** on the background will be some standard non disturbing melody, that will have separate volume controll.
+**Music** will be some standard, nondisturbing melody in the background, with a separate volume control.
 
-**Sounds** of players actions will also have own colume controll and will send user the feedback of his action.
-Sound of success, sound of failure, ringing phone and more.
+**Sounds** of players' actions will also have their own column control and will send the user feedback on his action.
+Sound of success, failure, ringing phones, and more.
 
-**Voice** messages would be great. Haveing all texts recorded as voice to support audio learners.
-But time will show, it is duable and if there is a budget for that.
+**Voice** messages would be great. All texts should be recorded as a voice to support audio learners.
+However, time will show if it is doable and if there is a budget.
+
+# Fine-tuning
+## Playtesting
+
+Both Alpha and Beta versions will be tested on adults and targeted audiences.  
+The feedback will be evaluated and implemented to ensure fine-tuned gameplay and educational content.
+
+## Accesibility
+
+After playtesting, need A11y will be applied.
+
+## Feedback and bug reporting
+
+Inside the app would be a button to contact the developer to message requests.
+
+All app crashing bugs will be reported to the developer via Unity's tool "Crash and Exception Reporting".
