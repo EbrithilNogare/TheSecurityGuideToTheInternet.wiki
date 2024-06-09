@@ -164,6 +164,6 @@ After playtesting, need A11y will be applied.
 
 ## Feedback and bug reporting
 
-Inside the app would be a button to contact the developer to message requests.
+The app will have a feedback button to contact the developer and report bugs/request features.
 
 Unity's tool "Crash and Exception Reporting" will report app crashing bugs to the developer.
