@@ -1,13 +1,13 @@
 # Marketing
 
-| Delivery date       | Alpha 07/2024 <br/>Beta: 01/2025 <br/>Final: 07/2025           |
-| :------------------ | :------------------------------------------------------------------------------------------------------ |
-| Genre               | Educational hypercasual                                                                                 |
-| Audience            | Kids at secondary school (years 12-15)                                                                  |
-| Similar titles      | Interland: Google's educational game with multiple minigame mechanics<br/> Datova Lhota: Czech educational project about IT   <br/> Papers Please: Daily missions with actions player needs follow                                                                       |
-| Setting             | Real-world indoor spaces with computer and mobile phone                                                 |
-| Technology          | Engine: Unity v2022.3.9f1                                                                               |
-| Supported platforms | x64: Windows <br/> WebGL: Android, iPhone, MacOS, Windows, Linux <br/> Phones: Android and maybe iPhone |
+| Delivery date       | Alpha 07/2024 <br/>Beta: 01/2025 <br/>Final: 07/2025                                                                                                                                               |
+| :------------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Genre               | Educational hypercasual                                                                                                                                                                            |
+| Audience            | Kids at secondary school (years 12-15)                                                                                                                                                             |
+| Similar titles      | Interland: Google's educational game with multiple minigame mechanics<br/> Datova Lhota: Czech educational project about IT   <br/> Papers Please: Daily missions with actions player needs follow |
+| Setting             | Real-world indoor spaces with computer and mobile phone                                                                                                                                            |
+| Technology          | Engine: Unity v2022.3.9f1                                                                                                                                                                          |
+| Supported platforms | x64: Windows <br/> WebGL: Android, iPhone, MacOS, Windows, Linux <br/> Phones: Android and maybe iPhone                                                                                            |
 
 ### Concept
 
@@ -17,7 +17,7 @@ The Security Guide To The Internet is an educational game split into four catego
 | :------ | :----------------------------------------------------------------- |
 | Malware | Virus, Antivirus, Firewall, Software updates, Data backup          |
 | Privacy | Stealing credentials, Phishing, Identity theft, Social engineering |
-| Phone   | Permission to take photos, contacts, etc. |
+| Phone   | Permission to take photos, contacts, etc.                          |
 | Access  | Weak passwords, Cookies, Two-factor Authentication                 |
 
 ### Uniqueness
@@ -95,28 +95,28 @@ Some tasks can pop up as disruption (e.g. the phone ringing).
 
 Some tasks are optional, and the player gets more stars/money when they complete them.
 
-| Task                         | Solution                                                                       | Hazard                                 | Mechanic | Type       |
-| :--------------------------- | :----------------------------------------------------------------------------- | :------------------------------------- | :------- | :--------- |
-| Antivirus is missing         | Download and install                                                           | Virus is free to spread                | Action   | Main       |
-| Firewall                     | Do not turn it off while fulfilling another task |                                        | Minigame | Main       |
-| Software Update + BIOS       | "Windows" update                                                               |                                        | Action   | Optional   |
-| Backup data                  | set online / offline backup service                                            | data are removed and can't be restored | Action   | Optional   |
-| Dangerous apps in PC         | Open folder and remove potential hazards                                       | User opens virus                       | Minigame | Main       |
-| Fake Game                    | Find valid installation of game                                                                              |Game from unknown source may be virus                                         | Action   | Main       |
-| Free stuff webpage           | Explain there is no free stuff out there                                                                              |                                        | Action   | Optional   |
-| Page that steals credentials | Verify website's URL                                                                              |                                        | Action   | Main       |
-| Fake page                    | Dont open the link that comes (or do if it is valid)                                |                                        | Action   | Additional |
-| Identity theft               | Report to the police my fake clone on social page                                                                              |                                        | Action   | Additional |
-| Social engineering           | Response the call and decide if it is valid (requesting password or birth date)  |                                        | Action   | Additional |
-| Sharing credentials          | Just do not share them. Resolve problem else how                                                                              |                                        | Action   | Additional |
-| Digital footprint            | Do not send private photos and other sets to friends only                                                                              |                                        | Action   | Main       |
-| Malicious wifi               | Disconnect from unprotected wifi or use VPN                                     |                                        | Action   | Main       |
-| Lock PC                      | When finishing lock pc                                                         | In public place somebody can take over | Action   | Main       |
-| Phone permissions            | Select valid permissions for new app                                          |                                        | Minigame | Main       |
-| Phone antivirus              | Precautions and tool: Install it when something is not right, or there is a potential issue                                                                            |                                        | Action   | Optional   |
-| Strong password              | Change password with a minigame that tests strength and how memorable the password is |                                        | Minigame | Main       |
-| Cookies                      | Just introduce them, so there is informed agreement of them on the webpage                                                                            |                                        | Action   | Main        |
-| Two-Factor auth              | Setup 2 fact via mobile phone app                                              |                                        | Action   | Optional   |
+| Task                         | Solution                                                                                    | Hazard                                 | Mechanic | Type       |
+| :--------------------------- | :------------------------------------------------------------------------------------------ | :------------------------------------- | :------- | :--------- |
+| Antivirus is missing         | Download and install                                                                        | Virus is free to spread                | Action   | Main       |
+| Firewall                     | Do not turn it off while fulfilling another task                                            |                                        | Minigame | Main       |
+| Software Update + BIOS       | "Windows" update                                                                            |                                        | Action   | Optional   |
+| Backup data                  | set online / offline backup service                                                         | data are removed and can't be restored | Action   | Optional   |
+| Dangerous apps in PC         | Open folder and remove potential hazards                                                    | User opens virus                       | Minigame | Main       |
+| Fake Game                    | Find valid installation of game                                                             | Game from unknown source may be virus  | Action   | Main       |
+| Free stuff webpage           | Explain there is no free stuff out there                                                    |                                        | Action   | Optional   |
+| Page that steals credentials | Verify website's URL                                                                        |                                        | Action   | Main       |
+| Fake page                    | Dont open the link that comes (or do if it is valid)                                        |                                        | Action   | Additional |
+| Identity theft               | Report to the police my fake clone on social page                                           |                                        | Action   | Additional |
+| Social engineering           | Response the call and decide if it is valid (requesting password or birth date)             |                                        | Action   | Additional |
+| Sharing credentials          | Just do not share them. Resolve problem else how                                            |                                        | Action   | Additional |
+| Digital footprint            | Do not send private photos and other sets to friends only                                   |                                        | Action   | Main       |
+| Malicious wifi               | Disconnect from unprotected wifi or use VPN                                                 |                                        | Action   | Main       |
+| Lock PC                      | When finishing lock pc                                                                      | In public place somebody can take over | Action   | Main       |
+| Phone permissions            | Select valid permissions for new app                                                        |                                        | Minigame | Main       |
+| Phone antivirus              | Precautions and tool: Install it when something is not right, or there is a potential issue |                                        | Action   | Optional   |
+| Strong password              | Change password with a minigame that tests strength and how memorable the password is       |                                        | Minigame | Main       |
+| Cookies                      | Just introduce them, so there is informed agreement of them on the webpage                  |                                        | Action   | Main       |
+| Two-Factor auth              | Setup 2 fact via mobile phone app                                                           |                                        | Action   | Optional   |
 
 ## In-game currency
 
