@@ -48,6 +48,10 @@ The player will take missions to save someone, and because Billy knows the futur
 
 So, the player must take some actions/tasks to prevent that scenario.
 
+|![0001-0080-ezgif com-optimize](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/8d09ec0b-060b-48e9-996c-b56fd99ab05b)|
+|:--:|
+|Billy Rain|
+
 ## Levels
 
 - Multiple levels (around 20)
