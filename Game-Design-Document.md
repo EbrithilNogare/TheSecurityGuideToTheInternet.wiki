@@ -11,7 +11,7 @@
 
 ### Concept
 
-The Security Guide To The Internet is an educational game split into four categories, each teaching kids about some cyber security topic.
+The Security Guide To The Internet is an educational game divided into four categories, each teaching kids about a specific cybersecurity topic.
 
 | Topic   | Subtopics                                                          |
 | :------ | :----------------------------------------------------------------- |
@@ -76,7 +76,7 @@ For completing all tasks, the player gets three stars out of 3.
 
 ## Minigames
 
-To introduce some security topics text information is given, for some even animation and for some even minigame to solve and to try it.
+To introduce some security topics text information is given, for some even animation, and for some even a minigame to solve and try.
 
 For each new minigame, a tutorial will open and inform the player about hazards, solutions, and steps to follow.
 
