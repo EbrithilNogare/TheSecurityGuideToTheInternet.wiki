@@ -22,6 +22,7 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
     - Scripts in pdf, word ...
   - Downloading a game with malware hidden inside
   - Pages with fake "free stuff" that are harmful]
+  - USB flash disk on parking lot (autorun virus)
 
 ### Privacy
 
@@ -51,6 +52,7 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
   - Research the game developers as well as the vendor or marketplace
   - Pay attention to recent reviews and news stories
 - Children think that there is no antivirus for mobile phone
+- Juice jacking (charging phone in public places)
 
 ### Encryption
 
