@@ -19,7 +19,8 @@
 | Top Mobile Game Genres by Downloads                        | https://www.blog.udonis.co/mobile-marketing/mobile-games/mobile-gaming-statistics#h2-0                                     | ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/0c709619-a6c8-4a3d-8623-83ec37f22bd7) |
 | Educational Game Development: Types and Cost               | https://themindstudios.com/post/educational-game-development/                                                              | ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/d2c22876-d19f-4133-b03e-407faf28f318) |
 | Man in the middle attack                                   | https://www.imperva.com/learn/application-security/man-in-the-middle-attack-mitm/                                          | ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/7cd04276-8499-40dc-bb86-ce39a1d77e5e) |
-|is windows defender enough?|https://www.pcworld.com/article/2379676/is-windows-11s-built-in-antivirus-enough-for-normal-everyday-users.html||
+|Is windows defender enough?|https://www.pcworld.com/article/2379676/is-windows-11s-built-in-antivirus-enough-for-normal-everyday-users.html|![image](https://github.com/user-attachments/assets/af4f6ecf-1ad1-4233-a0a3-79c38e9bb3c4)|
+|Juice jacking|https://www.androidauthority.com/what-is-juice-jacking-3460519/|![image](https://github.com/user-attachments/assets/8b0ab0f2-5444-43d1-b9b1-37e08dbc98a8)|
 
 # Books
 
