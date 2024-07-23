@@ -72,7 +72,7 @@ The player should be able to do action in around 10 seconds.
 
 For completing all tasks, the player gets three stars out of 3.
 
-![Game flow](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/bf41e73b-6a54-4448-af0c-a533ad8345b9)
+![](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/bf41e73b-6a54-4448-af0c-a533ad8345b9)
 
 ## Minigames
 
