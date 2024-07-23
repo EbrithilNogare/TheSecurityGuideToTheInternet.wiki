@@ -2,8 +2,6 @@
 - Progress
 - Brom's requirements for SIS
 
-![](https://github.com/user-attachments/assets/9776304a-6112-4cb8-8778-5e3cc84c9ef0)
-
 ## 30.4.2024
 
 - Think more about the theme of the game, and how to connect all the games under a single theme.
