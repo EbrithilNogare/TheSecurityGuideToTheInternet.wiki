@@ -21,6 +21,7 @@
 | Man in the middle attack                                   | https://www.imperva.com/learn/application-security/man-in-the-middle-attack-mitm/                                          | ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/7cd04276-8499-40dc-bb86-ce39a1d77e5e) |
 |Is windows defender enough?|https://www.pcworld.com/article/2379676/is-windows-11s-built-in-antivirus-enough-for-normal-everyday-users.html|![image](https://github.com/user-attachments/assets/af4f6ecf-1ad1-4233-a0a3-79c38e9bb3c4)|
 |Juice jacking|https://www.androidauthority.com/what-is-juice-jacking-3460519/|![image](https://github.com/user-attachments/assets/8b0ab0f2-5444-43d1-b9b1-37e08dbc98a8)|
+|Incorrect Referrer Policy|https://knowledge-base.secureflag.com/vulnerabilities/security_misconfiguration/incorrect_referrer_policy_vulnerability.html|![image](https://github.com/user-attachments/assets/e1ec4768-9a6d-4463-8cd8-8abc6218fb74)|
 
 # Books
 
