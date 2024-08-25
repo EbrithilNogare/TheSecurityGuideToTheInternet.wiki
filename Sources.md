@@ -23,6 +23,7 @@
 |Juice jacking|https://www.androidauthority.com/what-is-juice-jacking-3460519/|![image](https://github.com/user-attachments/assets/8b0ab0f2-5444-43d1-b9b1-37e08dbc98a8)|
 |Incorrect Referrer Policy|https://knowledge-base.secureflag.com/vulnerabilities/security_misconfiguration/incorrect_referrer_policy_vulnerability.html|![image](https://github.com/user-attachments/assets/e1ec4768-9a6d-4463-8cd8-8abc6218fb74)|
 |Back to school from 1Password|https://blog.1password.com/password-checklist-students-parents/|![image](https://github.com/user-attachments/assets/06686f31-2ee9-4fe5-a4c5-b333869f0083)|
+|free Wi-Fi hazards|https://www.aura.com/learn/dangers-of-public-wi-fi||
 
 # Books
 
