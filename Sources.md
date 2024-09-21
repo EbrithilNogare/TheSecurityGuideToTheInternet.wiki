@@ -24,6 +24,7 @@
 |Incorrect Referrer Policy|https://knowledge-base.secureflag.com/vulnerabilities/security_misconfiguration/incorrect_referrer_policy_vulnerability.html|![image](https://github.com/user-attachments/assets/e1ec4768-9a6d-4463-8cd8-8abc6218fb74)|
 |Back to school from 1Password|https://blog.1password.com/password-checklist-students-parents/|![image](https://github.com/user-attachments/assets/06686f31-2ee9-4fe5-a4c5-b333869f0083)|
 |free Wi-Fi hazards|https://www.aura.com/learn/dangers-of-public-wi-fi||
+|QR Code Security|https://www.kaspersky.com/resource-center/definitions/what-is-a-qr-code-how-to-scan|![image](https://github.com/user-attachments/assets/7585ca73-c7ee-4925-9926-a1c7c1f9698e)|
 
 # Books
 
