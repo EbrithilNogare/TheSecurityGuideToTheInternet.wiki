@@ -118,7 +118,7 @@ But just after hour of playing his computer locks and demand payment to unblock 
 
 - Download and install antivirus (action)
 - Run antivirus (minigame)
-- Optionally: make backup (action)
+- Optionally: remove programs identified as virus (action)
 
 ## Phishing
 
