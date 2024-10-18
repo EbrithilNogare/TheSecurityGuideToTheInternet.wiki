@@ -143,3 +143,7 @@ And somebody used credit card you saved there.
 - Detect what is wrong with a page (wrong url, minigame)
 - Advice the friend to change password
 - Optionally: Check if nobody logs into your account
+
+## Passwords
+
+- minigame idea: user will have to type password but cant type, when others are looking
