@@ -96,20 +96,3 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
 ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/c6272b29-caf2-4a0f-841f-bac8f7a9676e)
 ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/3e4683d5-fffb-4fb1-bd15-f4ad975e64f4)
 
-# Stories
-
-## Malware
-
-![](https://github.com/user-attachments/assets/795e1a29-f66b-4b54-bf77-1004c42d18d1)
-
-#### Description
-
-A **Computer virus** is a type of malicious program that can infect your computer or phone.  
-Causing computer to behave strangely, steal your information or destroy your device.  
-It's like a digital disease that spreads by hiding in files you might download.
-
-#### Story
-
-Gamer want's to play game, but instead of downloading the game from official page he uses some unknown website.  
-After downloading the game, the game is just OK and he is happy to play it.  
-But just after hour of playing his computer locks and demand payment to unblock and if not everybody will know what you are playing.
