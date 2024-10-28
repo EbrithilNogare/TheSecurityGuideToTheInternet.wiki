@@ -1,6 +1,6 @@
 # Malware
 
-![malware](https://github.com/user-attachments/assets/b24086bd-db50-499e-a482-be2317942ce4)
+![](https://github.com/user-attachments/assets/b24086bd-db50-499e-a482-be2317942ce4)
 
 ### Description
 
