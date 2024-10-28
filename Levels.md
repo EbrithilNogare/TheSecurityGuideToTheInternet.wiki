@@ -1,6 +1,6 @@
 # Malware
 
-![](https://github.com/user-attachments/assets/795e1a29-f66b-4b54-bf77-1004c42d18d1)
+![malware](https://github.com/user-attachments/assets/b24086bd-db50-499e-a482-be2317942ce4)
 
 ### Description
 
@@ -21,6 +21,8 @@ But just after hour of playing his computer locks and demand payment to unblock 
 - Optionally: remove programs identified as virus (action)
 
 # Firewall
+
+![firewall](https://github.com/user-attachments/assets/795e1a29-f66b-4b54-bf77-1004c42d18d1)
 
 # Phishing
 
