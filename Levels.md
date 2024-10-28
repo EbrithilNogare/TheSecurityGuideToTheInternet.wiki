@@ -22,7 +22,7 @@ But just after hour of playing his computer locks and demand payment to unblock 
 
 # Firewall
 
-![firewall](https://github.com/user-attachments/assets/795e1a29-f66b-4b54-bf77-1004c42d18d1)
+![](https://github.com/user-attachments/assets/795e1a29-f66b-4b54-bf77-1004c42d18d1)
 
 # Phishing
 
