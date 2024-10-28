@@ -50,12 +50,22 @@ And somebody used the credit card you saved there.
 
 # Digital footprint
 
+![](https://github.com/user-attachments/assets/a492db48-5629-432b-a26f-38f8204f8107)
+
 # App permissions
+
+![](https://github.com/user-attachments/assets/ab157c5c-c28a-4cc5-89a2-de7e0d33fedc)
 
 # Cable data transfer
 
+![](https://github.com/user-attachments/assets/3d8d82ae-a630-4623-979e-ee156489612a)
+
 # Passwords
+
+![](https://github.com/user-attachments/assets/8403605b-a283-4167-9e07-d5ef13c15137)
 
 - minigame idea: The user will have to type the password but can't type, when others are looking
 
 # T2A
+
+![](https://github.com/user-attachments/assets/0a9fc4df-8aef-4a8b-9992-f48d068542e1)
