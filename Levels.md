@@ -52,9 +52,8 @@ And somebody used the credit card you saved there.
 
 # Cable data transfer
 
-# Passwords and T2A
+# Passwords
 
 - minigame idea: The user will have to type the password but can't type, when others are looking
 
-# Cookies
-
+# T2A
