@@ -7,4 +7,3 @@ The user must use the simulator to decide on nontrivial files, which tells him i
 
 # Firewall
 
-
