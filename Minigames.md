@@ -7,3 +7,8 @@ The user must use the simulator to decide on nontrivial files, which tells him i
 
 # Firewall
 
+![image](https://github.com/user-attachments/assets/dbb59bab-571a-4769-a5f0-a8779e4bbb30)
+
+
+
+
