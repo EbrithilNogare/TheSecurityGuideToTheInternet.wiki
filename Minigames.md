@@ -11,7 +11,8 @@ The user must use the simulator to decide on nontrivial files, which tells him i
 
 # Phishing
 
-![](https://github.com/user-attachments/assets/be18fad3-296f-405d-a5dd-38c5035e96bb)
+![](https://github.com/user-attachments/assets/c116e48e-458c-4775-9acb-cc4c16c9e74b)
+
 
 
 
