@@ -59,6 +59,8 @@ And somebody used the credit card you saved there.
 ![](https://github.com/user-attachments/assets/a492db48-5629-432b-a26f-38f8204f8107)
 
 ### Description
+Cookies and their categories ().
+Personal information and where not to share them.
 
 ### Story
 
