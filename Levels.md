@@ -101,7 +101,7 @@ Personal information and where not to share it.
 
 - minigame idea: The user will have to type the password but can't type, when others are looking
 
-# 🔵 T2A
+# 🔵 2FA
 
 ![](https://github.com/user-attachments/assets/0a9fc4df-8aef-4a8b-9992-f48d068542e1)
 
