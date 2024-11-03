@@ -13,6 +13,10 @@ The user must use the simulator to decide on nontrivial files, which tells him i
 
 ![](https://github.com/user-attachments/assets/c116e48e-458c-4775-9acb-cc4c16c9e74b)
 
+# Cookies
+
+![](https://github.com/user-attachments/assets/8641a8e0-6388-4d5b-8c20-889bc0f162cf)
+
 
 
 
