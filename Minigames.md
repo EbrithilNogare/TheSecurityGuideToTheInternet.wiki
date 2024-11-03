@@ -28,4 +28,6 @@ WIP
 ![](https://github.com/user-attachments/assets/6c4afd72-3ebb-418d-bec0-a6f138d9e45d)
 
 # 2FA
-WIP
+
+![](https://github.com/user-attachments/assets/3d5b0b93-8e3a-4516-ab57-d21927a92da8)
+
