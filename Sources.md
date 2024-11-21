@@ -51,7 +51,8 @@
 | Levels showcase      | https://img.itch.zone/aW1nLzI1OTQ4OTQucG5n/original/863Q0t.png                                                                                                                                                                             | ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/ff22db50-4bd1-4137-b986-887851f239c5) |
 | Interland menu       | https://beinternetawesome.withgoogle.com/en_us/interland                                                                                                                                                                                   | ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/7a1076c1-2462-439c-aca7-b69d919cc4cd) |
 | Kids on mobile phone | https://freedomfone.org/                                                                                                                                                                                                                   | ![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/e4f000e0-87ea-453c-ab93-15707a882ddc) |
-|Material UI icons| https://fonts.google.com/icons?selected=Material+Symbols+Outlined|![image](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/dff58722-ff82-4968-baf6-014091bd0357)|
+|Material UI icons| https://fonts.google.com/icons?selected=Material+Symbols+Outlined|![](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/assets/22661032/dff58722-ff82-4968-baf6-014091bd0357)|
+|Freepik gallery|www.freepik.com|![](https://github.com/user-attachments/assets/b656b25c-d1c2-45cc-87bd-47f33dc20047)|
 
 # Assets
 
