@@ -183,7 +183,7 @@ Personal information and where not to share it.
 
 # 🟣 AI
 
-![round button](https://github.com/user-attachments/assets/bd497e6a-10b6-4296-a2d3-1ff6688af031)
+![round button](https://github.com/user-attachments/assets/fae788fa-ff2d-4ed9-808a-50b0c359cbaf)
 
 ### Description
 
