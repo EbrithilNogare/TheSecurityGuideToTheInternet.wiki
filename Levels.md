@@ -30,6 +30,33 @@ But just after hour of playing his computer locks and demand payment to unblock 
 
 ### Tasks
 
+### Quiz
+
+- What is the primary purpose of a firewall?
+  - To speed up internet browsing
+  - To monitor and control incoming and outgoing network traffic
+  - To increase the storage capacity of your device
+
+- Which type of firewall inspects data packets and allows or blocks them based on rules?
+  - Physical firewall
+  - Packet filtering firewall
+  - Network extender
+
+- What does a firewall protect your system from?
+  - Unauthorized access or cyber threats
+  - Overheating and physical damage
+  - Low Wi-Fi signal strength
+
+- Which of the following is a limitation of a firewall?
+  - It cannot prevent malware from being downloaded
+  - It can only work during office hours
+  - It decreases the speed of your computer
+
+- Which image shows a firewall in action?
+  - IMG Wall between computer and internet
+  - IMG Rentgen scanning the packets for viruses
+
+
 # 🟢 Phishing
 
 ![](https://github.com/user-attachments/assets/52604f0a-b6b3-4d7a-9cee-df25ae168085)
@@ -73,8 +100,8 @@ And somebody used the credit card you saved there.
   - General feedback about a product
   - Your favorite movies and music preferences
 - Which image below shows an example of a phishing website?
-  - IMG with normal url
-  - IMG with URL that looks suspicious and is longer
+  - IMG with normal Url
+  - IMG with Url that looks suspicious and is longer
 
 
 # 🟢 Digital footprint
