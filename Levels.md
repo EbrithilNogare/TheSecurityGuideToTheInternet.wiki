@@ -54,6 +54,28 @@ And somebody used the credit card you saved there.
 - Advice the friend to change the password
 - Optionally: Check if nobody logs into your account
 
+### Quiz
+
+- What is Phishing?
+  - A cyberattack using fake websites or emails to steal personal information
+  - A sport involving catching fish
+  - A method to clean computer systems
+- Which of these is a common sign of a phishing email?
+  - It asks for urgent action or personal information
+  - It comes from a trusted organization with proper formatting
+  - It has no spelling or grammatical errors
+- What should you do if you suspect an email is a phishing attempt?
+  - Reply to the sender asking for clarification
+  - Click on the link to verify its content
+  - Do not click on any links and report the email
+- What type of information do phishing attacks commonly try to steal?
+  - Banking details, passwords, or social security numbers
+  - General feedback about a product
+  - Your favorite movies and music preferences
+- Which image below shows an example of a phishing website?
+  - IMG with normal url
+  - IMG with URL that looks suspicious and is longer
+
 # 🟢 Digital footprint
 
 ![](https://github.com/user-attachments/assets/a492db48-5629-432b-a26f-38f8204f8107)
