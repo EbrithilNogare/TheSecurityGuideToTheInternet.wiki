@@ -76,6 +76,7 @@ And somebody used the credit card you saved there.
   - IMG with normal url
   - IMG with URL that looks suspicious and is longer
 
+
 # 🟢 Digital footprint
 
 ![](https://github.com/user-attachments/assets/a492db48-5629-432b-a26f-38f8204f8107)
@@ -91,6 +92,30 @@ Personal information and where not to share it.
 
 ### Tasks
 
+### Quiz
+
+- What is a cookie in the context of the internet?
+  - A delicious snack you eat while browsing
+  - A small file stored on your device that tracks website activity
+  - A program that protects your device from malware
+- Which of the following is a common use of cookies?
+  - Enhancing website functionality and saving user preferences
+  - Removing viruses from your computer
+  - Displaying offline advertisements
+- What type of cookies are used to remember login details across sessions?
+  - Temporary cookies
+  - Persistent cookies
+  - Advertising cookies
+- Which of these is a potential risk of cookies?
+  - They can overload your internet speed
+  - They may track your online activity and share it with third parties
+  - They cause websites to crash frequently
+- How can you manage cookies on your device?
+  - Disable them in your browser settings or delete stored cookies
+  - Clear your device's cache memory
+  - Restart your computer regularly
+
+
 # 🟡 App permissions
 
 ![](https://github.com/user-attachments/assets/ab157c5c-c28a-4cc5-89a2-de7e0d33fedc)
@@ -101,7 +126,35 @@ Personal information and where not to share it.
 
 ### Tasks
 
-# 🟡 Cable data transfer
+### Quiz
+
+- Which permission is reasonable for a flashlight app to request?
+  - Camera access
+  - Microphone access
+  - Contact list access
+
+- What should you do if an app asks for permissions unrelated to its function?
+  - Grant the permissions immediately
+  - Deny the permissions and uninstall the app if permissions are too suspicious
+  - Ignore the request and keep using the app
+
+- Why might a social media app request access to your location?
+  - To enhance ad targeting or provide location-based features
+  - To enhance internet signal and speed up browsing
+  - To access your browsing history
+
+- Which permission is NOT appropriate for a weather app?
+  - Location access
+  - Contact list access
+  - Internet access
+
+- What should you check before granting app permissions?
+  - The app's developer, reviews, and the necessity of the permission
+  - The app’s color scheme and design
+  - Whether your friends also use the app
+
+
+# 🟣 AI
 
 ![](https://github.com/user-attachments/assets/3d8d82ae-a630-4623-979e-ee156489612a)
 
@@ -110,6 +163,9 @@ Personal information and where not to share it.
 ### Story
 
 ### Tasks
+
+### Quiz
+
 
 # 🔵 Passwords
 
@@ -122,6 +178,7 @@ Personal information and where not to share it.
 ### Tasks
 
 - minigame idea: The user will have to type the password but can't type, when others are looking
+
 
 # 🔵 2FA
 
