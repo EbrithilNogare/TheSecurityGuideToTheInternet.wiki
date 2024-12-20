@@ -36,22 +36,18 @@ But just after hour of playing his computer locks and demand payment to unblock 
   - To speed up internet browsing
   - To monitor and control incoming and outgoing network traffic
   - To increase the storage capacity of your device
-
 - Which type of firewall inspects data packets and allows or blocks them based on rules?
   - Physical firewall
   - Packet filtering firewall
   - Network extender
-
 - What does a firewall protect your system from?
   - Unauthorized access or cyber threats
   - Overheating and physical damage
   - Low Wi-Fi signal strength
-
 - Which of the following is a limitation of a firewall?
   - It cannot prevent malware from being downloaded
   - It can only work during office hours
   - It decreases the speed of your computer
-
 - Which image shows a firewall in action?
   - IMG Wall between computer and internet
   - IMG Rentgen scanning the packets for viruses
@@ -159,23 +155,19 @@ Personal information and where not to share it.
   - Camera access
   - Microphone access
   - Contact list access
-
 - What should you do if an app asks for permissions unrelated to its function?
   - Grant the permissions immediately
   - Deny the permissions and uninstall the app if permissions are too suspicious
   - Ignore the request and keep using the app
-
 - Why might a social media app request access to your location?
   - To enhance ad targeting or provide location-based features
   - To enhance internet signal and speed up browsing
   - To access your browsing history
-
 - Which permission is NOT appropriate for a weather app?
   - Location access
   - Contact list access
   - Internet access
-
-- What should you check before granting app permissions?
+- What do you think you should check before granting app permissions?
   - The app's developer, reviews, and the necessity of the permission
   - The app’s color scheme and design
   - Whether your friends also use the app
@@ -193,6 +185,27 @@ Personal information and where not to share it.
 
 ### Quiz
 
+- What should you do if you suspect the information provided by an AI is incorrect?
+  - Trust the AI since it is always accurate
+  - Verify the information using trusted sources
+  - Ask Ai again, and if it verifies it is correct, then trust it
+- Why is it important not to share personal or sensitive information with AI systems?
+  - Because the AI might use it for future responses
+  - Because it slows down the AI's performance
+  - Because the AI will forget the information immediately
+- Which of the following is an example of inappropriate information to share with an AI?
+  - Your favorite hobby
+  - Your full credit card number
+  - A question about history
+- What should you do if an AI gives you financial or medical advice?
+  - Follow it without any hesitation
+  - Cross-check the advice with a qualified professional
+  - Share the advice with others as reliable
+- Why should you avoid trusting AI-generated information blindly?
+  - AI systems can sometimes hallucinate or provide inaccurate data
+  - AI systems are always biased against users
+  - AI systems cannot generate any useful information
+
 
 # 🔵 Passwords
 
@@ -206,6 +219,29 @@ Personal information and where not to share it.
 
 - minigame idea: The user will have to type the password but can't type, when others are looking
 
+### Quiz
+
+- What is the primary purpose of a password manager?
+  - To create and store strong, unique passwords securely
+  - To guess passwords for forgotten accounts
+  - To share passwords with other users easily
+- Which of the following is an example of a weak password?
+  - ilovepizza
+  - Z7#dG$k2!P
+  - feral-replied-lucille-gringo-ash
+- What should you do if you suspect your password has been compromised?
+  - Change it immediately to a strong, unique password
+  - Ignore it if the account seems fine
+  - Change it to the same password with slight modifications
+- How are passwords typically stored by secure systems?
+  - As plain text in a database
+  - Encrypted or hashed with secure algorithms
+  - In a locked file on the user’s device
+- What is one major risk of reusing the same password for multiple accounts?
+  - It makes it easier to remember a password
+  - A breach of one account could expose all other accounts
+  - It makes your accounts harder to access from different devices
+
 
 # 🔵 2FA
 
@@ -216,3 +252,25 @@ Personal information and where not to share it.
 ### Story
 
 ### Tasks
+
+### Quiz
+
+- What is the primary purpose of two-factor authentication (2FA)?
+  - To provide an additional layer of security beyond just a password
+  - To replace the need for passwords altogether
+  - To share login credentials across multiple devices
+- Which of the following is an example of a second factor in 2FA?
+  - A security question answer
+  - A one-time code sent to your phone
+  - Remembering the second password aside from the first
+- What happens if you lose access to your second factor (e.g., your phone)?
+  - You are permanently locked out of your account
+  - You can use backup codes or alternative recovery options
+  - You can log in without any verification
+- Which of the following is NOT true about phishing websites and 2FA?
+  - SSO is more secure because it does not use text code that can be reposted
+  - Users must verify the location to ensure the authenticity of the website
+  - Authentication apps only work when connected to the internet
+- Which image below represents a proper implementation of 2FA?
+  - IMG with the field for password only
+  - IMG with the field for password and the field for single-use code
