@@ -1,14 +1,14 @@
-Canvas: Canvas Scaler
+- Canvas: Canvas Scaler
   - 1920 x 1080
   - Expand (exceptions may happen)
   - Check different aspect ratios in every scene
-Background
+- Background
   - sync colors
   - stretch with 0 0 0 0
-Camera
+- Camera
   - Background Type: Solid Color
   - Background color: sync [4B4B4B]
-Every Image / sprite in scene
+- Every Image / sprite in scene
   - Raycast Target: False (except buttons)
-Every Text in scene:
+- Every Text in scene:
   - Must have translation
