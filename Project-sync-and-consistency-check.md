@@ -10,5 +10,8 @@
   - Background color: sync [4B4B4B]
 - Every Image / sprite in scene
   - Raycast Target: False (except buttons)
+- Every Image in assets:
+  - Pixel Per unit [256]
+  - Use Crunch compression
 - Every Text in scene:
   - Must have translation
