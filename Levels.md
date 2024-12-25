@@ -95,9 +95,10 @@ And somebody used the credit card you saved there.
   - Banking details, passwords, or social security numbers
   - General feedback about a product
   - Your favorite movies and music preferences
-- Which image below shows an example of a phishing website?
-  - IMG with normal Url
-  - IMG with Url that looks suspicious and is longer
+- Which web address below shows an example of a phishing website?
+  - www.facebook.com/add-credit-card
+  - www.faceb00k.com/login
+  - www.app.en.facebook.com/pay
 
 
 # 🟢 Digital footprint
