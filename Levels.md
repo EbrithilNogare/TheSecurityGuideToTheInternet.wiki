@@ -47,11 +47,6 @@ But just after hour of playing his computer locks and demand payment to unblock 
   - It makes your computer immune to all viruses permanently  
   - It automatically blocks all websites to keep you safe  
 
-- Which of these actions reduces your risk of malware infection?  
-  - Clicking on links in emails that seem urgent or important  
-  - Regularly updating your software and avoiding untrusted downloads  
-  - Opening email attachments to verify their safety  
-
 
 # 🔴 Firewall
 
