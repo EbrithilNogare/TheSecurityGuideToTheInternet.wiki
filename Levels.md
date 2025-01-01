@@ -20,6 +20,39 @@ But just after hour of playing his computer locks and demand payment to unblock 
 - Run antivirus (minigame)
 - Optionally: remove programs identified as virus (action)
 
+### Quiz
+
+- What is malware?
+  - Software designed to protect your computer
+  - Malicious software intended to harm or exploit systems
+  - An antivirus program
+
+- Which of these behaviors might indicate a malware infection?  
+  - Your computer automatically updates without permission  
+  - Unusual pop-ups, slower performance, or unauthorized changes  
+  - Your internet connection becomes faster than usual
+
+- How can malware typically enter your system?  
+  - Through legitimate updates from trusted sources  
+  - By downloading attachments or software from unverified sources  
+  - By using a strong password for your device  
+
+- Which of the following is an effective way to defend against malware?  
+  - Ignoring pop-ups and antivirus notifications  
+  - Using strong passwords and avoiding unverified downloads  
+  - Frequently sharing files to ensure security  
+
+- What does antivirus software do to protect your system?  
+  - It scans, detects, and removes harmful software  
+  - It makes your computer immune to all viruses permanently  
+  - It automatically blocks all websites to keep you safe  
+
+- Which of these actions reduces your risk of malware infection?  
+  - Clicking on links in emails that seem urgent or important  
+  - Regularly updating your software and avoiding untrusted downloads  
+  - Opening email attachments to verify their safety  
+
+
 # 🔴 Firewall
 
 ![](https://github.com/user-attachments/assets/795e1a29-f66b-4b54-bf77-1004c42d18d1)
