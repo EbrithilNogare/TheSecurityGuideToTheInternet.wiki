@@ -26,22 +26,18 @@ But just after hour of playing his computer locks and demand payment to unblock 
   - Software designed to protect your computer
   - Malicious software intended to harm or exploit systems
   - An antivirus program
-
 - Which of these behaviors might indicate a malware infection?  
   - Your computer automatically updates without permission  
   - Unusual pop-ups, slower performance, or unauthorized changes  
   - Your internet connection becomes faster than usual
-
 - How can malware typically enter your system?  
+  - By using a strong password for your device
+  - By downloading attachments or software from unverified sources    
   - Through legitimate updates from trusted sources  
-  - By downloading attachments or software from unverified sources  
-  - By using a strong password for your device  
-
 - Which of the following is an effective way to defend against malware?  
   - Ignoring pop-ups and antivirus notifications  
   - Using strong passwords and avoiding unverified downloads  
   - Frequently sharing files to ensure security  
-
 - What does antivirus software do to protect your system?  
   - It scans, detects, and removes harmful software  
   - It makes your computer immune to all viruses permanently  
