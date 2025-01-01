@@ -31,9 +31,9 @@ But just after hour of playing his computer locks and demand payment to unblock 
   - Unusual pop-ups, slower performance, or unauthorized changes  
   - Your internet connection becomes faster than usual
 - How can malware typically enter your system?  
-  - By using a strong password for your device
-  - By downloading attachments or software from unverified sources    
-  - Through legitimate updates from trusted sources  
+  - Through legitimate updates from trusted sources
+  - By using a strong password for your device    
+  - By downloading attachments or software from unverified sources  
 - Which of the following is an effective way to defend against malware?  
   - Ignoring pop-ups and antivirus notifications  
   - Using strong passwords and avoiding unverified downloads  
