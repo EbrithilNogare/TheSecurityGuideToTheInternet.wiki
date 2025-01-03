@@ -168,11 +168,14 @@ Personal information and where not to share it.
 
 ![](https://github.com/user-attachments/assets/ab157c5c-c28a-4cc5-89a2-de7e0d33fedc)
 
-### Description
+### Presentation
 
-### Story
+- Free Wi-Fi and HTTP combination can lead to attackers seeing your browsing
+- Dont accept Bluetooth requests that you did not initialize as they may lead to attackers control your phone 
+- Spyware and Stalkerware, the apps that are watching you by permissions they get, but don't need
+- App Store Integrity as a warning, that even on the Store may be seen viruses masked as free games, and user may get hacked even without granting permissions, so read reviews and validate that the game has some reputation (download count, company developer or suspicious free price on standard non-free game or clone of it)
 
-### Tasks
+### Minigame
 
 ### Quiz
 
