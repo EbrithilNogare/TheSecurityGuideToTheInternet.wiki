@@ -164,7 +164,7 @@ Personal information and where not to share it.
   - Restart your computer regularly
 
 
-# 🟡 App permissions
+# 🟡 Phone security
 
 ![](https://github.com/user-attachments/assets/ab157c5c-c28a-4cc5-89a2-de7e0d33fedc)
 
