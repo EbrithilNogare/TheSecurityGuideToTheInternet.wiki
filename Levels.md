@@ -125,7 +125,7 @@ And somebody used the credit card you saved there.
   - www.app.en.facebook.com/pay
 
 
-# 🟢 Digital footprint
+# 🟢 Cookies
 
 ![](https://github.com/user-attachments/assets/a492db48-5629-432b-a26f-38f8204f8107)
 
