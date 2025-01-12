@@ -139,10 +139,10 @@ And somebody used the credit card you saved there.
 ### Presentation
 
 - Cookies (title screen, only with images and animations)
-- What is a Cookie (Where to find one, it is a file and pop-ups to accept them)
-- Cookie categories part 1 (good, necessary and preferences e.g. login details, language preferences, shopping cart)
-- Cookies categories part 2 (neutral, performance analytics)
-- Cookie categories part 3 (evil, third part,y and ads)
+- What is a Cookie (Where to find one? It is a file and pop-ups to accept them)
+- Cookie categories part 1 (good, Necessary, and Functional e.g,. login details, language preferences, shopping cart)
+- Cookies categories part 2 (neutral, Performance, and Analytics )
+- Cookie categories part 3 (evil, Advertising, and Third-Party)
 - GDPR
 - You can reject them
 
