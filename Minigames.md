@@ -18,7 +18,7 @@ The user must use the simulator to decide on nontrivial files, which tells him i
 ![](https://github.com/user-attachments/assets/8641a8e0-6388-4d5b-8c20-889bc0f162cf)
 
 # Phone
-![](https://github.com/user-attachments/assets/600552ee-592a-4fc0-8d56-eb498d5679ff)
+![](https://github.com/user-attachments/assets/a8769682-3cf2-4e04-ad37-59fbbd4e1c37)
 
 # AI
 WIP
