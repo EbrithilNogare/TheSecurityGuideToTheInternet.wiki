@@ -8,6 +8,11 @@
 - Camera
   - Background Type: Solid Color
   - Background color: sync [4B4B4B]
+  - Make camera 2D when possible
+    - no shadows
+    - other optimizations
+- Lighting
+  - No skybox
 - Every Image / sprite in scene
   - Raycast Target: False (except buttons)
 - Every Image in assets:
