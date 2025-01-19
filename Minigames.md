@@ -20,11 +20,11 @@ The user must use the simulator to decide on nontrivial files, which tells him i
 # Phone
 ![](https://github.com/user-attachments/assets/a8769682-3cf2-4e04-ad37-59fbbd4e1c37)
 
-|                | Location | Camera | Microphone | Contacts | Health Data | Activity Recognition | Notifications | Calendar |
-| :------------- | :------: | :----: | :--------: | :------: | :---------: | :------------------: | :-----------: | :------: |
-| Messaging app  |          |   X    |     X      |    X     |             |                      |       X       |          |
-| Navigation app |    X     |        |            |          |             |          X           |       X       |          |
-| Fitness app    |    X     |        |            |          |      X      |          X           |       X       |          |
+|                   | Location | Camera | Microphone | Contacts | Health Data | Activity Recognition | Notifications |  Media   |
+| :---------------- | :------: | :----: | :--------: | :------: | :---------: | :------------------: | :-----------: | :------: |
+| Messaging app     |          |   X    |     X      |    X     |             |                      |       X       |          |
+| Video editing app |          |   X    |     X      |          |             |                      |               |    X     |
+| Fitness app       |    X     |        |            |          |      X      |          X           |       X       |          |
 
 # AI
 WIP
