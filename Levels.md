@@ -102,7 +102,7 @@ It's like getting a message that looks real but is actually a trap to get you to
 
 |Sketch|Final|
 |:--:|:--:|
-|![](https://github.com/user-attachments/assets/c116e48e-458c-4775-9acb-cc4c16c9e74b)||
+|![](https://github.com/user-attachments/assets/c116e48e-458c-4775-9acb-cc4c16c9e74b)|![](https://github.com/user-attachments/assets/5815bf5a-745c-4bb5-ba19-7711914b8528)|
 
 ### Quiz
 
