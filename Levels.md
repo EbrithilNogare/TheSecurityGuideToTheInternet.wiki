@@ -55,15 +55,15 @@ The user must use the simulator to decide on nontrivial files, which tells him i
 
 # 🔴 Firewall
 
-|Sketch|Final|
-|:--:|:--:|
-|![](https://github.com/user-attachments/assets/795e1a29-f66b-4b54-bf77-1004c42d18d1)||
+![](https://github.com/user-attachments/assets/795e1a29-f66b-4b54-bf77-1004c42d18d1)
 
 ### Presentation
 
 ### Minigame
 
-![](https://github.com/user-attachments/assets/dbb59bab-571a-4769-a5f0-a8779e4bbb30)
+|Sketch|Final|
+|:--:|:--:|
+|![](https://github.com/user-attachments/assets/dbb59bab-571a-4769-a5f0-a8779e4bbb30)||
 
 ### Quiz
 
