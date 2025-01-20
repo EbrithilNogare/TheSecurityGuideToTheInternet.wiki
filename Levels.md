@@ -20,6 +20,13 @@ But just after hour of playing his computer locks and demand payment to unblock 
 - Run antivirus (minigame)
 - Optionally: remove programs identified as virus (action)
 
+### Minigame
+
+In this minigame, the player must filter all files to a stack of safe ones and those marked as malware.  
+The user must use the simulator to decide on nontrivial files, which tells him if the file is safe.
+
+![](https://github.com/user-attachments/assets/274cbac9-35de-40e8-bb17-f27c805760d9)
+
 ### Quiz
 
 - What is malware?
@@ -48,11 +55,11 @@ But just after hour of playing his computer locks and demand payment to unblock 
 
 ![](https://github.com/user-attachments/assets/795e1a29-f66b-4b54-bf77-1004c42d18d1)
 
-### Description
+### Presentation
 
-### Story
+### Minigame
 
-### Tasks
+![](https://github.com/user-attachments/assets/dbb59bab-571a-4769-a5f0-a8779e4bbb30)
 
 ### Quiz
 
@@ -87,19 +94,9 @@ But just after hour of playing his computer locks and demand payment to unblock 
 By pretending to be someone you trust, often through fake emails or websites.
 It's like getting a message that looks real but is actually a trap to get you to share your private info.
 
-### Story
+### Minigame
 
-Boy gets a message from a friend who wants to show you a video.
-After clicking the video link, you get into the login page of a known streaming platform.
-Boy, fill in the name and password and get to see the video.
-Tomorrow, you realize you don't have access to that streaming platform anymore.
-And somebody used the credit card you saved there.
-
-### Tasks
-
-- Detect what is wrong with a page (wrong URL, minigame)
-- Advice the friend to change the password
-- Optionally: Check if nobody logs into your account
+![](https://github.com/user-attachments/assets/c116e48e-458c-4775-9acb-cc4c16c9e74b)
 
 ### Quiz
 
@@ -147,7 +144,10 @@ And somebody used the credit card you saved there.
 - You can reject them
 
 ### Minigame
+
 Cooking cookies, where ingredients are pieces of information differencing by category
+
+![](https://github.com/user-attachments/assets/8641a8e0-6388-4d5b-8c20-889bc0f162cf)
 
 ### Quiz
 
@@ -186,6 +186,14 @@ Cooking cookies, where ingredients are pieces of information differencing by cat
 
 ### Minigame
 
+|                   | Location | Camera | Microphone | Contacts | Health Data | Activity Recognition | Notifications |  Media   |
+| :---------------- | :------: | :----: | :--------: | :------: | :---------: | :------------------: | :-----------: | :------: |
+| Messaging app     |          |   X    |     X      |    X     |             |                      |       X       |          |
+| Video editing app |          |   X    |     X      |          |             |                      |               |    X     |
+| Fitness app       |    X     |        |            |          |      X      |          X           |       X       |          |
+
+![](https://github.com/user-attachments/assets/a8769682-3cf2-4e04-ad37-59fbbd4e1c37)
+
 ### Quiz
 
 - Which permission is reasonable for a flashlight app to request?
@@ -217,19 +225,18 @@ Cooking cookies, where ingredients are pieces of information differencing by cat
 ### Description
 
 The topic is AI as artificial intelligence, meaning LLMs as GPT or Gemini
+Let the theme be a parrot, as AI is not thinking but more repeating known sentences
 
-Let the theme be parrot, as AI is not thinking, but more repeating known sentences
+### Presentation
 
-The presentation must cover:
 - What is AI? (simple AI as thermostat vs LLM (GAI))
-- How is AI learning (do not use "smart black box", but present it exactly)
+- How is AI learning (do not use "smart black box," but present it exactly)
 - Correctness of AI output
 - Sharing personal details dangers
 
+### Minigame
 
-### Story
-
-### Tasks
+WIP
 
 ### Quiz
 
@@ -261,11 +268,11 @@ The presentation must cover:
 
 ### Description
 
-### Story
-
-### Tasks
+### Minigame
 
 - minigame idea: The user will have to type the password but can't type, when others are looking
+
+![](https://github.com/user-attachments/assets/6c4afd72-3ebb-418d-bec0-a6f138d9e45d)
 
 ### Quiz
 
@@ -297,9 +304,9 @@ The presentation must cover:
 
 ### Description
 
-### Story
+### Minigame
 
-### Tasks
+![](https://github.com/user-attachments/assets/3d5b0b93-8e3a-4516-ab57-d21927a92da8)
 
 ### Quiz
 
