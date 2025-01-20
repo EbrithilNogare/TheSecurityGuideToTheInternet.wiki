@@ -216,6 +216,23 @@ Cooking cookies, where ingredients are pieces of information differencing by cat
 
 ### Description
 
+The topic is AI as artificial intelligence, meaning LLMs as GPT or Gemini
+
+Can you:
+- think about theme that suits AI and is kids friendly and easy to draw in flat design
+- create plan about main information to tell / educate
+  - there will be mainly information correctness and not including personal information into AI
+- create presentation slide by slide with title, context and images / animation ideas
+
+Let the theme be parrot, as AI is not thinking, but more repeating known sentences
+
+The presentation must cover:
+- What is AI? (simple AI as thermostat vs LLM (GAI))
+- How is AI learning (do not use "smart black box", but present it exactly)
+- Correctness of AI output
+- Sharing personal details dangers
+
+
 ### Story
 
 ### Tasks
