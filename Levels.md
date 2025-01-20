@@ -55,7 +55,9 @@ The user must use the simulator to decide on nontrivial files, which tells him i
 
 # 🔴 Firewall
 
-![](https://github.com/user-attachments/assets/795e1a29-f66b-4b54-bf77-1004c42d18d1)
+|Sketch|Final|
+|:--:|:--:|
+|![](https://github.com/user-attachments/assets/795e1a29-f66b-4b54-bf77-1004c42d18d1)||
 
 ### Presentation
 
@@ -98,7 +100,9 @@ It's like getting a message that looks real but is actually a trap to get you to
 
 ### Minigame
 
-![](https://github.com/user-attachments/assets/c116e48e-458c-4775-9acb-cc4c16c9e74b)
+|Sketch|Final|
+|:--:|:--:|
+|![](https://github.com/user-attachments/assets/c116e48e-458c-4775-9acb-cc4c16c9e74b)||
 
 ### Quiz
 
@@ -149,7 +153,9 @@ It's like getting a message that looks real but is actually a trap to get you to
 
 Cooking cookies, where ingredients are pieces of information differencing by category
 
-![](https://github.com/user-attachments/assets/8641a8e0-6388-4d5b-8c20-889bc0f162cf)
+|Sketch|Final|
+|:--:|:--:|
+|![](https://github.com/user-attachments/assets/8641a8e0-6388-4d5b-8c20-889bc0f162cf)||
 
 ### Quiz
 
@@ -194,7 +200,9 @@ Cooking cookies, where ingredients are pieces of information differencing by cat
 | Video editing app |          |   X    |     X      |          |             |                      |               |    X     |
 | Fitness app       |    X     |        |            |          |      X      |          X           |       X       |          |
 
-![](https://github.com/user-attachments/assets/a8769682-3cf2-4e04-ad37-59fbbd4e1c37)
+|Sketch|Final|
+|:--:|:--:|
+|![](https://github.com/user-attachments/assets/a8769682-3cf2-4e04-ad37-59fbbd4e1c37)||
 
 ### Quiz
 
@@ -238,7 +246,9 @@ Let the theme be a parrot, as AI is not thinking but more repeating known senten
 
 ### Minigame
 
-WIP
+|Sketch|Final|
+|:--:|:--:|
+|WIP|WIP|
 
 ### Quiz
 
@@ -274,7 +284,9 @@ WIP
 
 - minigame idea: The user will have to type the password but can't type, when others are looking
 
-![](https://github.com/user-attachments/assets/6c4afd72-3ebb-418d-bec0-a6f138d9e45d)
+|Sketch|Final|
+|:--:|:--:|
+|![](https://github.com/user-attachments/assets/6c4afd72-3ebb-418d-bec0-a6f138d9e45d)||
 
 ### Quiz
 
@@ -308,7 +320,9 @@ WIP
 
 ### Minigame
 
-![](https://github.com/user-attachments/assets/3d5b0b93-8e3a-4516-ab57-d21927a92da8)
+|Sketch|Final|
+|:--:|:--:|
+|![](https://github.com/user-attachments/assets/3d5b0b93-8e3a-4516-ab57-d21927a92da8)||
 
 ### Quiz
 
