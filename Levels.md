@@ -25,7 +25,9 @@ But just after hour of playing his computer locks and demand payment to unblock 
 In this minigame, the player must filter all files to a stack of safe ones and those marked as malware.  
 The user must use the simulator to decide on nontrivial files, which tells him if the file is safe.
 
-![](https://github.com/user-attachments/assets/274cbac9-35de-40e8-bb17-f27c805760d9)
+|Sketch|Final|
+|:--:|:--:|
+|![image](https://github.com/user-attachments/assets/451a1b30-4bf2-46cb-a5e0-9cbbf9f25f51)|![](https://github.com/user-attachments/assets/274cbac9-35de-40e8-bb17-f27c805760d9)|
 
 ### Quiz
 
