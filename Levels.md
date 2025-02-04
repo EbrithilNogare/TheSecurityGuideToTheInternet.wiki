@@ -25,33 +25,32 @@ But just after hour of playing his computer locks and demand payment to unblock 
 In this minigame, the player must filter all files to a stack of safe ones and those marked as malware.  
 The user must use the simulator to decide on nontrivial files, which tells him if the file is safe.
 
-|Sketch|Final|
-|:--:|:--:|
-|![](https://github.com/user-attachments/assets/451a1b30-4bf2-46cb-a5e0-9cbbf9f25f51)|![](https://github.com/user-attachments/assets/274cbac9-35de-40e8-bb17-f27c805760d9)|
+|                                        Sketch                                        |                                        Final                                         |
+| :----------------------------------------------------------------------------------: | :----------------------------------------------------------------------------------: |
+| ![](https://github.com/user-attachments/assets/451a1b30-4bf2-46cb-a5e0-9cbbf9f25f51) | ![](https://github.com/user-attachments/assets/274cbac9-35de-40e8-bb17-f27c805760d9) |
 
 ### Quiz
 
 - What is malware?
   - Software designed to protect your computer
-  - Malicious software intended to harm or exploit systems
+  - Malicious software intended to harm or exploit computer
   - An antivirus program
-- Which of these behaviors might indicate a malware infection?  
-  - Your computer automatically updates without permission  
-  - Unusual pop-ups, slower performance, or unauthorized changes  
-  - Your internet connection becomes faster than usual
-- How can malware typically enter your system?  
-  - Through legitimate updates from trusted sources
-  - By using a strong password for your device    
-  - By downloading attachments or software from unverified sources  
-- Which of the following is an effective way to defend against malware?  
-  - Ignoring pop-ups and antivirus notifications  
-  - Using strong passwords and avoiding unverified downloads  
-  - Frequently sharing files to ensure security  
-- What does antivirus software do to protect your system?  
-  - It scans, detects, and removes harmful software  
-  - It makes your computer immune to all viruses permanently  
-  - It automatically blocks all websites to keep you safe  
-
+- Which of these behaviors might indicate a malware infection?
+  - Your computer automatically updates without permission
+  - Add pop-ups, slower performance, or unauthorized changes
+  - The internet connection becomes faster than usual
+- How does malware usually get onto your computer?
+  - Through updates from trusted sources
+  - Using a weak password to log in to your computer
+  - By downloading email attachments or software from unverified sources
+- Which of the following is an effective way to defend against malware?
+  - Ignoring pop-ups and antivirus notifications
+  - Using strong passwords and avoiding unverified downloads
+  - Frequently sharing usage reports
+- What does antivirus software do to protect your system?
+  - It scans, detects, and removes harmful software
+  - It makes your computer immune to all viruses permanently
+  - It automatically blocks all websites to keep you safe
 
 # 🔴 Firewall
 
@@ -61,9 +60,9 @@ The user must use the simulator to decide on nontrivial files, which tells him i
 
 ### Minigame
 
-|Sketch|Final|
-|:--:|:--:|
-|![](https://github.com/user-attachments/assets/dbb59bab-571a-4769-a5f0-a8779e4bbb30)||
+|                                        Sketch                                        | Final |
+| :----------------------------------------------------------------------------------: | :---: |
+| ![](https://github.com/user-attachments/assets/dbb59bab-571a-4769-a5f0-a8779e4bbb30) |       |
 
 ### Quiz
 
@@ -71,12 +70,12 @@ The user must use the simulator to decide on nontrivial files, which tells him i
   - To speed up internet browsing
   - To monitor and control incoming and outgoing network traffic
   - To increase the storage capacity of your device
-- Which type of firewall inspects data packets and allows or blocks them based on rules?
+- Which type of firewall inspects data packets and allows or blocks
   - Physical firewall
   - Packet filtering firewall
   - Network extender
 - What does a firewall protect your system from?
-  - Unauthorized access or cyber threats
+  - Unauthorized access to a device
   - Overheating and physical damage
   - Low Wi-Fi signal strength
 - Which of the following is a limitation of a firewall?
@@ -86,7 +85,6 @@ The user must use the simulator to decide on nontrivial files, which tells him i
 - Which image shows a firewall in action?
   - IMG Wall between computer and internet
   - IMG Rentgen scanning the packets for viruses
-
 
 # 🟢 Phishing
 
@@ -100,9 +98,9 @@ It's like getting a message that looks real but is actually a trap to get you to
 
 ### Minigame
 
-|Sketch|Final|
-|:--:|:--:|
-|![](https://github.com/user-attachments/assets/c116e48e-458c-4775-9acb-cc4c16c9e74b)|![](https://github.com/user-attachments/assets/5815bf5a-745c-4bb5-ba19-7711914b8528)|
+|                                        Sketch                                        |                                        Final                                         |
+| :----------------------------------------------------------------------------------: | :----------------------------------------------------------------------------------: |
+| ![](https://github.com/user-attachments/assets/c116e48e-458c-4775-9acb-cc4c16c9e74b) | ![](https://github.com/user-attachments/assets/5815bf5a-745c-4bb5-ba19-7711914b8528) |
 
 ### Quiz
 
@@ -126,7 +124,6 @@ It's like getting a message that looks real but is actually a trap to get you to
   - www.facebook.com/add-credit-card
   - www.faceb00k.com/login
   - www.app.en.facebook.com/pay
-
 
 # 🟢 Cookies
 
@@ -153,9 +150,9 @@ It's like getting a message that looks real but is actually a trap to get you to
 
 Cooking cookies, where ingredients are pieces of information differencing by category
 
-|Sketch|Final|
-|:--:|:--:|
-|![](https://github.com/user-attachments/assets/8641a8e0-6388-4d5b-8c20-889bc0f162cf)||
+|                                        Sketch                                        | Final |
+| :----------------------------------------------------------------------------------: | :---: |
+| ![](https://github.com/user-attachments/assets/8641a8e0-6388-4d5b-8c20-889bc0f162cf) |       |
 
 ### Quiz
 
@@ -180,7 +177,6 @@ Cooking cookies, where ingredients are pieces of information differencing by cat
   - Clear your device's cache memory
   - Restart your computer regularly
 
-
 # 🟡 Phone security
 
 ![](https://github.com/user-attachments/assets/ab157c5c-c28a-4cc5-89a2-de7e0d33fedc)
@@ -188,21 +184,21 @@ Cooking cookies, where ingredients are pieces of information differencing by cat
 ### Presentation
 
 - Free Wi-Fi and HTTP combination can lead to attackers seeing your browsing
-- Dont accept Bluetooth requests that you did not initialize as they may lead to attackers control your phone 
+- Dont accept Bluetooth requests that you did not initialize as they may lead to attackers control your phone
 - Spyware and Stalkerware, the apps that are watching you by permissions they get, but don't need
 - App Store Integrity as a warning, that even on the Store may be seen viruses masked as free games, and user may get hacked even without granting permissions, so read reviews and validate that the game has some reputation (download count, company developer or suspicious free price on standard non-free game or clone of it)
 
 ### Minigame
 
-|                   | Location | Camera | Microphone | Contacts | Health Data | Activity Recognition | Notifications |  Media   |
-| :---------------- | :------: | :----: | :--------: | :------: | :---------: | :------------------: | :-----------: | :------: |
-| Messaging app     |          |   X    |     X      |    X     |             |                      |       X       |          |
-| Video editing app |          |   X    |     X      |          |             |                      |               |    X     |
-| Fitness app       |    X     |        |            |          |      X      |          X           |       X       |          |
+|                   | Location | Camera | Microphone | Contacts | Health Data | Activity Recognition | Notifications | Media |
+| :---------------- | :------: | :----: | :--------: | :------: | :---------: | :------------------: | :-----------: | :---: |
+| Messaging app     |          |   X    |     X      |    X     |             |                      |       X       |       |
+| Video editing app |          |   X    |     X      |          |             |                      |               |   X   |
+| Fitness app       |    X     |        |            |          |      X      |          X           |       X       |       |
 
-|Sketch|Final|
-|:--:|:--:|
-|![](https://github.com/user-attachments/assets/a8769682-3cf2-4e04-ad37-59fbbd4e1c37)||
+|                                        Sketch                                        | Final |
+| :----------------------------------------------------------------------------------: | :---: |
+| ![](https://github.com/user-attachments/assets/a8769682-3cf2-4e04-ad37-59fbbd4e1c37) |       |
 
 ### Quiz
 
@@ -227,7 +223,6 @@ Cooking cookies, where ingredients are pieces of information differencing by cat
   - The app’s color scheme and design
   - Whether your friends also use the app
 
-
 # 🟣 AI
 
 ![round button](https://github.com/user-attachments/assets/fae788fa-ff2d-4ed9-808a-50b0c359cbaf)
@@ -246,9 +241,9 @@ Let the theme be a parrot, as AI is not thinking but more repeating known senten
 
 ### Minigame
 
-|Sketch|Final|
-|:--:|:--:|
-|WIP|WIP|
+| Sketch | Final |
+| :----: | :---: |
+|  WIP   |  WIP  |
 
 ### Quiz
 
@@ -273,7 +268,6 @@ Let the theme be a parrot, as AI is not thinking but more repeating known senten
   - AI systems are always biased against users
   - AI systems cannot generate any useful information
 
-
 # 🔵 Passwords
 
 ![](https://github.com/user-attachments/assets/8403605b-a283-4167-9e07-d5ef13c15137)
@@ -284,9 +278,9 @@ Let the theme be a parrot, as AI is not thinking but more repeating known senten
 
 - minigame idea: The user will have to type the password but can't type, when others are looking
 
-|Sketch|Final|
-|:--:|:--:|
-|![](https://github.com/user-attachments/assets/6c4afd72-3ebb-418d-bec0-a6f138d9e45d)||
+|                                        Sketch                                        | Final |
+| :----------------------------------------------------------------------------------: | :---: |
+| ![](https://github.com/user-attachments/assets/6c4afd72-3ebb-418d-bec0-a6f138d9e45d) |       |
 
 ### Quiz
 
@@ -311,7 +305,6 @@ Let the theme be a parrot, as AI is not thinking but more repeating known senten
   - A breach of one account could expose all other accounts
   - It makes your accounts harder to access from different devices
 
-
 # 🔵 2FA
 
 ![](https://github.com/user-attachments/assets/0a9fc4df-8aef-4a8b-9992-f48d068542e1)
@@ -320,9 +313,9 @@ Let the theme be a parrot, as AI is not thinking but more repeating known senten
 
 ### Minigame
 
-|Sketch|Final|
-|:--:|:--:|
-|![](https://github.com/user-attachments/assets/3d5b0b93-8e3a-4516-ab57-d21927a92da8)||
+|                                        Sketch                                        | Final |
+| :----------------------------------------------------------------------------------: | :---: |
+| ![](https://github.com/user-attachments/assets/3d5b0b93-8e3a-4516-ab57-d21927a92da8) |       |
 
 ### Quiz
 
