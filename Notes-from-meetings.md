@@ -1,4 +1,26 @@
+## 4.2.2025
+
+- Info pro testovani deti
+  - Pocet deti
+  - Vek
+  - Co potrebuji za pomucky (PC / mobil)
+  - Na jak dlouho to testovani je
+- Zvolit zda je kviz hned, nebo na konci
+- Udelat velky kviz tak, ze si hrac muze zvolit co bude testovat
+- Testovani bude:
+  - Individualni: 2x konec Brezena
+  - Velke:
+    - Zacatek Dubna: Gympl
+    - Konec Dubna: Zakladka
+- Sebrat od testeru:
+  - Jmeno
+  - Vek
+  - Pohlavi
+  - Kraj
+- Poslat Anickam kviz, aby se probrali otazky a pak se uz nemenili
+
 ## 23.7.2024
+
 - Progress
 - Brom's requirements for SIS
 
