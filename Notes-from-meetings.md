@@ -1,3 +1,18 @@
+## 18.2.2025
+
+Info pro testovani:
+- 10 - 20 deti
+- 11 - 15 let (6. - 9. trida)
+- Kazdy bude potrebovat vlastni mobilni telefon (pouze Android), nebo tablet, nebo pocitac (s vypnutym ADblockerem)
+- 45 minut
+  - uvod (5 minut)
+  - kviz (30s * 5 otazek * 4 levely = 10 minut)
+  - hra samotna (7 minut na level * 4 levely = 28 minut)
+    - prezentace 2m
+    - minihra 2m
+    - kviz 2m
+  - zaver (2 minuty)
+
 ## 4.2.2025
 
 - Info pro testovani deti
