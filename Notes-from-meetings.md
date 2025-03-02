@@ -1,3 +1,7 @@
+## 4.3.2025
+
+Poprosit Anicky o kontrolu kvizu i fakt v prezentaci.
+
 ## 18.2.2025
 
 Info pro testovani:
