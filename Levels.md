@@ -70,7 +70,7 @@ The user must use the simulator to decide on nontrivial files, which tells him i
   - To speed up internet browsing
   - To monitor and control incoming and outgoing network traffic
   - To increase the storage capacity of your device
-- Which type of firewall inspects data packets and allows or blocks
+- Which type of firewall inspects data packets and allows or blocks them based on rules?
   - Physical firewall
   - Packet filtering firewall
   - Network extender
@@ -164,7 +164,7 @@ Cooking cookies, where ingredients are pieces of information differencing by cat
   - Enhancing website functionality and saving user preferences
   - Removing viruses from your computer
   - Displaying offline advertisements
-- What type of cookies are used to remember login details across sessions?
+- What type of cookies are used to remember shopping cart content?
   - Temporary cookies
   - Persistent cookies
   - Advertising cookies
@@ -207,9 +207,9 @@ Cooking cookies, where ingredients are pieces of information differencing by cat
   - Microphone access
   - Contact list access
 - What should you do if an app asks for permissions unrelated to its function?
-  - Grant the permissions immediately
+  - Permissions must be enabled for the application to function properly
   - Deny the permissions and uninstall the app if permissions are too suspicious
-  - Ignore the request and keep using the app
+  - Deny the permissions and keep using the app
 - Why might a social media app request access to your location?
   - To enhance ad targeting or provide location-based features
   - To enhance internet signal and speed up browsing
@@ -220,7 +220,7 @@ Cooking cookies, where ingredients are pieces of information differencing by cat
   - Internet access
 - What do you think you should check before granting app permissions?
   - The app's developer, reviews, and the necessity of the permission
-  - The app’s color scheme and design
+  - The amount of ads in the app and its icon
   - Whether your friends also use the app
 
 # 🟣 AI
@@ -254,14 +254,14 @@ Let the theme be a parrot, as AI is not thinking but more repeating known senten
 - Why is it important not to share personal or sensitive information with AI systems?
   - Because the AI might use it for future responses
   - Because it slows down the AI's performance
-  - Because the AI will forget the information immediately
+  - Because AI will exploit them to its advantage
 - Which of the following is an example of inappropriate information to share with an AI?
   - Your favorite hobby
   - Your full credit card number
-  - A question about history
+  - Essay on how AI is bad
 - What should you do if an AI gives you financial or medical advice?
-  - Follow it without any hesitation
-  - Cross-check the advice with a qualified professional
+  - Trust it and apply it as soon as possible
+  - Check with a qualified professional before using the advice
   - Share the advice with others as reliable
 - Why should you avoid trusting AI-generated information blindly?
   - AI systems can sometimes hallucinate or provide inaccurate data
@@ -287,7 +287,7 @@ Let the theme be a parrot, as AI is not thinking but more repeating known senten
 - What is the primary purpose of a password manager?
   - To create and store strong, unique passwords securely
   - To guess passwords for forgotten accounts
-  - To share passwords with other users easily
+  - To share your passwords with other users easily
 - Which of the following is an example of a weak password?
   - ilovepizza
   - Z7#dG$k2!P
@@ -296,10 +296,10 @@ Let the theme be a parrot, as AI is not thinking but more repeating known senten
   - Change it immediately to a strong, unique password
   - Ignore it if the account seems fine
   - Change it to the same password with slight modifications
-- How are passwords typically stored by secure systems?
-  - As plain text in a database
-  - Encrypted or hashed with secure algorithms
-  - In a locked file on the user’s device
+- How are passwords typically stored by web applications?
+  - As readable text in the website's database
+  - As encrypted text in the website's database
+  - In an encrypted file on the user's device
 - What is one major risk of reusing the same password for multiple accounts?
   - It makes it easier to remember a password
   - A breach of one account could expose all other accounts
@@ -329,12 +329,12 @@ Let the theme be a parrot, as AI is not thinking but more repeating known senten
   - Remembering the second password aside from the first
 - What happens if you lose access to your second factor (e.g., your phone)?
   - You are permanently locked out of your account
-  - You can use backup codes or alternative recovery options
-  - You can log in without any verification
+  - You can use backup codes or alternaative recovery options
+  - You can log in with just your password, 2FA is optional
 - Which of the following is NOT true about phishing websites and 2FA?
-  - SSO is more secure because it does not use text code that can be reposted
+  - SSO (single sign on) is more secure because it does not use text code that can be stolen
   - Users must verify the location to ensure the authenticity of the website
   - Authentication apps only work when connected to the internet
-- Which image below represents a proper implementation of 2FA?
+- Which of the forms below uses 2FA?
   - IMG with the field for password only
   - IMG with the field for password and the field for single-use code
