@@ -150,11 +150,12 @@ It's like getting a message that looks real but is actually a trap to get you to
 
 Cooking cookies, where ingredients are pieces of information differencing by category
 
-||||||
-|-------------	|----------------------------	|----------------------------	|----------------------	|------------------	|
-| Functional  	| Login details              	| Language                   	| Shopping cart        	| Cookie consent   	|
-| Analytics   	| Time on page               	| Number of products clicked 	| Location             	| Errors displayed 	|
-| Third-party 	| Favorite shopping category 	| Ad clicked                 	| Social media profile 	| Probable gender  	|
+|               | Functional                  | Analytics                   | Third-party                |
+|-------------  |----------------------------|-----------------------------|----------------------------|
+| Login details | Language                    | Shopping cart               | Cookie consent            |
+| Time on page  | Number of products clicked  | Location                    | Errors displayed          |
+| Favorite shopping category | Ad clicked     | Social media profile        | Probable gender           |
+
 
 |                                        Sketch                                        | Final |
 | :----------------------------------------------------------------------------------: | :---: |
