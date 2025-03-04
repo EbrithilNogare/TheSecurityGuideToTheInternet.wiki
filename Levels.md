@@ -151,7 +151,7 @@ It's like getting a message that looks real but is actually a trap to get you to
 Cooking cookies, where ingredients are pieces of information differencing by category
 
 | Functional     | Analytics                  | Third-party                 |
-|----------------|----------------------------|-----------------------------|
+|:--------------:|:--------------------------:|:---------------------------:|
 | Login details  | Time on page               | Favorite shopping category  |
 | Language       | Number of products clicked | Ad clicked                  |
 | Shopping cart  | Location                   | Social media profile        |
