@@ -153,8 +153,8 @@ Cooking cookies, where ingredients are pieces of information differencing by cat
 | Necessary & Functional | Performance  & Analytics   | Advertising & Third-party   |
 |:----------------------:|:--------------------------:|:---------------------------:|
 | Login details          | Time on page               | Favorite shopping category  |
-| Language               | Number of products clicked | Ad clicked                  |
-| Shopping cart          | Location                   | Social media profile        |
+| Language               | Number of products clicked | Recent ads clicked          |
+| Shopping cart          | User  identification  (ID) | Social media profile        |
 | Cookie consent         | Errors displayed           | Probable gender             |
 
 |                                        Sketch                                        | Final |
