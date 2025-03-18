@@ -1,3 +1,7 @@
+## 20.3.2025
+
+Projit prezentace s Anickama, aby se mohli prelozit
+
 ## 4.3.2025
 
 Poprosit Anicky o kontrolu kvizu i fakt v prezentaci.
