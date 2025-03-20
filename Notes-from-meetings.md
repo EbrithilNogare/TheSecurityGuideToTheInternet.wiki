@@ -1,3 +1,9 @@
+## 1.4.2025
+
+TODO:
+- kdy bude testovani?
+- kdy bude seminar?
+
 ## 20.3.2025
 
 - Anicky si [rojdou prezentace, aby se mohli prelozit.
@@ -6,10 +12,13 @@
 - Poslat hru synovi Forstovy (pres Anicku)
   - Zavolat si a delat si poznamky zatimco si hraje (nebo to natacet)
 - Ziskat tablety od Peti
+- Pripravit si veci na didakticky seminar
 
 ## 4.3.2025
 
-Poprosit Anicky o kontrolu kvizu i fakt v prezentaci.
+TODO: Poprosit Anicky o kontrolu kvizu i fakt v prezentaci.
+
+- Kviz mi otestuje Brom a pak Seminar informatiky
 
 ## 18.2.2025
 
