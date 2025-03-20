@@ -248,9 +248,9 @@ Let the theme be a parrot, as AI is not thinking but more repeating known senten
 
 ### Minigame
 
-| Sketch | Final |
-| :----: | :---: |
-|  WIP   |  WIP  |
+| Sketch || Final |
+| :----: | :----: | :---: |
+|  ![](https://github.com/user-attachments/assets/68e115f0-4d22-4b5c-bd18-80c170a8bb7c)|![](https://github.com/user-attachments/assets/58ee3517-ad5b-465d-a571-29cf831de11e)  |  WIP  |
 
 ### Quiz
 
