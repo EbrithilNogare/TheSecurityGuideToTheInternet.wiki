@@ -1,6 +1,6 @@
 ## 20.3.2025
 
-TODO: Projit prezentace s Anickama, aby se mohli prelozit
+- Anicky si [rojdou prezentace, aby se mohli prelozit.
 
 - Finish hry na test
 - Poslat hru synovi Forstovy (pres Anicku)
