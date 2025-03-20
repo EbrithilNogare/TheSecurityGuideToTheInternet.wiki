@@ -5,6 +5,7 @@
 - Finish hry na test
 - Poslat hru synovi Forstovy (pres Anicku)
   - Zavolat si a delat si poznamky zatimco si hraje (nebo to natacet)
+- Ziskat tablety od Peti
 
 ## 4.3.2025
 
