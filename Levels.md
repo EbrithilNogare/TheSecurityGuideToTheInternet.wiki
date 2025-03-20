@@ -159,7 +159,7 @@ Cooking cookies, where ingredients are pieces of information differencing by cat
 
 |                                        Sketch                                        | Final |
 | :----------------------------------------------------------------------------------: | :---: |
-| ![](https://github.com/user-attachments/assets/8641a8e0-6388-4d5b-8c20-889bc0f162cf) |       |
+| ![](https://github.com/user-attachments/assets/8641a8e0-6388-4d5b-8c20-889bc0f162cf) |![](https://github.com/user-attachments/assets/9af32b5a-6c61-4180-b656-106fd724b3d0)|
 
 ### Quiz
 
@@ -205,7 +205,7 @@ Cooking cookies, where ingredients are pieces of information differencing by cat
 
 |                                        Sketch                                        | Final |
 | :----------------------------------------------------------------------------------: | :---: |
-| ![](https://github.com/user-attachments/assets/a8769682-3cf2-4e04-ad37-59fbbd4e1c37) |       |
+| ![](https://github.com/user-attachments/assets/a8769682-3cf2-4e04-ad37-59fbbd4e1c37) |![](https://github.com/user-attachments/assets/d2fd5869-4caa-481a-9875-becb5420d4a6)|
 
 ### Quiz
 
