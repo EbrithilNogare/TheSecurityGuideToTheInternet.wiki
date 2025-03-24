@@ -12,10 +12,7 @@
   - Jak se cítili?  
   - Co je bavilo?  
   - Co bylo obtížné nebo nejasné?  
-  - Co by změnili?  
-- Postřehy  
-  - Zaznamenat spontánní komentáře  
-  - Všímat si neverbální komunikace (úsměvy, frustrace, nadšení)  
+  - Co by změnili?
 
 ## Co monitorovat  
 
