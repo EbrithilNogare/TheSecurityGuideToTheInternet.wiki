@@ -6,13 +6,13 @@
 - Vysvětlit průběh  
   - Vyplnit údaje a souhlas  
   - Kvíz (před hrou)  
-  - První 4 levely  
+  - První 4 levely
+- **HRA** samotna  
 - Otázky  
   - Jak se cítili?  
   - Co je bavilo?  
   - Co bylo obtížné nebo nejasné?  
   - Co by změnili?  
-- Start  
 - Postřehy  
   - Zaznamenat spontánní komentáře  
   - Všímat si neverbální komunikace (úsměvy, frustrace, nadšení)  
