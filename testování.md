@@ -1,0 +1,10 @@
+- vybrat souhlasy 
+- poděkovat za účast
+  - na vědeckém projektu 
+- vysvětlit průběh
+  - vyplnit údaje a souhlas
+  - kvíz
+  - první 4 levely
+- otázky
+- start
+- postřehy 
