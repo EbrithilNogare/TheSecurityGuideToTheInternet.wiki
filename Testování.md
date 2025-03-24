@@ -7,6 +7,8 @@
   - Vyplnit údaje a souhlas  
   - Kvíz (před hrou)  
   - První 4 levely
+- Zveřejnit URL
+- Nastavení -> Osobní údaje
 - **HRA** samotna  
 - Otázky  
   - Jak se cítili?  
