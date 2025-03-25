@@ -44,42 +44,41 @@
 
 # Vysledky 1. individualniho testovani
 
-prava na svitilnu udelat tezsi
-casto vylucovaci metoda
-vetsi souvislost prezentace a kvizu
-ne moc ne malo grafiky
-vic informaci(kldne volitelne)
-- ukazky malwaru a jeho chovani
-spojit malware pripony souboru se slajdem predem
-jednoduchy slovnik (makro - malware)
-tutorialy zobrazit vzdy (alespon jednou)
-antivirus udelat 2X kdyz odevzda spravne na prvni pokus
-kategorie cookies - sledovani chybovych sazeb
-obrazky jsou vnimany drive nez text
-pravdepodobne pohlavi -> pravdepodobny vek
-barevny bloky edukacnich tipu dat nahoru (vetsinou, treba cookies)
-tykani je lepsi
-gdpr -> pridat, ze se jedna o zakon
-cookie banner prilepit na spodek obrazovky
-shrnuti pro lepsi vysledky testu
-pridat interaktivni prvky a mit zpetnou vazbu
-pridat clickout na tutorialu
-cooking minihra zvyraznit ze budou 3 misky a jsme na prvni
-cooking vybrat si misku (ukazat co bylo v predchozi cookie) ... mozna
-cooking pridat trackovani co do ceho dali
-rozdeleni cookies na jednom slidu vs 3 slidech je matouci
-- hlavne pozitivni cookies
-  - horni blok zahodit a nhradit ho spodnim
-phones prezentace - pribeh udelat kontinualni
-- smazat to HTTPS, je toho moc
-- animace maleho vozu nefunguje
-- animaci spustit na kliknuti / dokola
-phones panacek svitilna nema svitilnu na prilbe
-phones minihra pridat titulek ... vyber si kterou aplikaci sestavis
-rozpoznani aktivity -> pridat fyzicke
-phones pridat button
-aplikace posilani zprav -> lepsi prava a nazev
-trava je zelena je matouci
-konverzace je moc rychla, staci zpomalit
-konverzacni animace udelat lepe
-
+- prava na svitilnu udelat tezsi
+- casto vylucovaci metoda
+- vetsi souvislost prezentace a kvizu
+- ne moc ne malo grafiky
+- vic informaci(kldne volitelne)
+  - ukazky malwaru a jeho chovani
+- spojit malware pripony souboru se slajdem predem
+- jednoduchy slovnik (makro - malware)
+- tutorialy zobrazit vzdy (alespon jednou)
+- antivirus udelat 2X kdyz odevzda spravne na prvni pokus
+- kategorie cookies - sledovani chybovych sazeb
+- obrazky jsou vnimany drive nez text
+- pravdepodobne pohlavi -> pravdepodobny vek
+- barevny bloky edukacnich tipu dat nahoru (vetsinou, treba cookies)
+- tykani je lepsi
+- gdpr -> pridat, ze se jedna o zakon
+- cookie banner prilepit na spodek obrazovky
+- shrnuti pro lepsi vysledky testu
+- pridat interaktivni prvky a mit zpetnou vazbu
+- pridat clickout na tutorialu
+- cooking minihra zvyraznit ze budou 3 misky a jsme na prvni
+- cooking vybrat si misku (ukazat co bylo v predchozi cookie) ... mozna
+- cooking pridat trackovani co do ceho dali
+- rozdeleni cookies na jednom slidu vs 3 slidech je matouci
+  - hlavne pozitivni cookies
+    - horni blok zahodit a nhradit ho spodnim
+- phones prezentace - pribeh udelat kontinualni
+  - smazat to HTTPS, je toho moc
+  - animace maleho vozu nefunguje
+  - animaci spustit na kliknuti / dokola
+- phones panacek svitilna nema svitilnu na prilbe
+- phones minihra pridat titulek ... vyber si kterou aplikaci sestavis
+- rozpoznani aktivity -> pridat fyzicke
+- phones pridat button
+- aplikace posilani zprav -> lepsi prava a nazev
+- trava je zelena je matouci
+- konverzace je moc rychla, staci zpomalit
+- konverzacni animace udelat lepe
