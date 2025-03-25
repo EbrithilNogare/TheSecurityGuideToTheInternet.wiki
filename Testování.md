@@ -13,17 +13,16 @@
 - Otázky  
   - Jak se cítili?  
   - Co je bavilo?  
+  - Co je zaujalo / prekvalipo nejvice
   - Co bylo obtížné nebo nejasné?  
   - Co by změnili?
 
 ## Co monitorovat  
 
-- Kvíz (před + po)  
-- Časy v minihrách  
-- Počet pokusů na splnění levelu  
-- Počet chyb a jejich typy  
-- Rychlost reakcí  
-- Jak často dítě žádá o pomoc  
+- Kvíz skore (před + po)  
+- Časy v minihrách
+- Co delaji v minihrach spatne
+- Rychlost pochopeni minihry
 
 ## Co sledovat  
 
@@ -40,7 +39,47 @@
 
 - Povzbuzovat děti, ale nezasahovat, pokud to není nutné  
 - Zajistit klidné a pohodlné prostředí  
-- Nabídnout krátkou přestávku při známkách únavy nebo frustrace  
-- Zapisovat poznámky v průběhu i po skončení testování  
-- Anonymizovat všechna data  
 - Po ukončení poděkovat za účast a sdílet základní informace o dalším průběhu projektu
+
+
+# Vysledky 1. individualniho testovani
+
+prava na svitilnu udelat tezsi
+casto vylucovaci metoda
+vetsi souvislost prezentace a kvizu
+ne moc ne malo grafiky
+vic informaci(kldne volitelne)
+- ukazky malwaru a jeho chovani
+spojit malware pripony souboru se slajdem predem
+jednoduchy slovnik (makro - malware)
+tutorialy zobrazit vzdy (alespon jednou)
+antivirus udelat 2X kdyz odevzda spravne na prvni pokus
+kategorie cookies - sledovani chybovych sazeb
+obrazky jsou vnimany drive nez text
+pravdepodobne pohlavi -> pravdepodobny vek
+barevny bloky edukacnich tipu dat nahoru (vetsinou, treba cookies)
+tykani je lepsi
+gdpr -> pridat, ze se jedna o zakon
+cookie banner prilepit na spodek obrazovky
+shrnuti pro lepsi vysledky testu
+pridat interaktivni prvky a mit zpetnou vazbu
+pridat clickout na tutorialu
+cooking minihra zvyraznit ze budou 3 misky a jsme na prvni
+cooking vybrat si misku (ukazat co bylo v predchozi cookie) ... mozna
+cooking pridat trackovani co do ceho dali
+rozdeleni cookies na jednom slidu vs 3 slidech je matouci
+- hlavne pozitivni cookies
+  - horni blok zahodit a nhradit ho spodnim
+phones prezentace - pribeh udelat kontinualni
+- smazat to HTTPS, je toho moc
+- animace maleho vozu nefunguje
+- animaci spustit na kliknuti / dokola
+phones panacek svitilna nema svitilnu na prilbe
+phones minihra pridat titulek ... vyber si kterou aplikaci sestavis
+rozpoznani aktivity -> pridat fyzicke
+phones pridat button
+aplikace posilani zprav -> lepsi prava a nazev
+trava je zelena je matouci
+konverzace je moc rychla, staci zpomalit
+konverzacni animace udelat lepe
+
