@@ -320,9 +320,9 @@ Let the theme be a parrot, as AI is not thinking but more repeating known senten
 
 ### Minigame
 
-|                                        Sketch                                        | Final |
-| :----------------------------------------------------------------------------------: | :---: |
-| ![](https://github.com/user-attachments/assets/3d5b0b93-8e3a-4516-ab57-d21927a92da8) |       |
+|                                        Sketch                                             | Final |
+| :---------------------------------------------------------------------------------------: | :---: |
+| ![image](https://github.com/user-attachments/assets/0a8876a0-53cc-41ca-b6a7-a68d19e1a2dc) |       |
 
 ### Quiz
 
