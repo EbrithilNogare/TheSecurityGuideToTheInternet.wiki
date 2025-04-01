@@ -5,7 +5,7 @@ TODO:
 ## 1.4.2025
 
 Shrnuto testovani
-- vcetne vystupu #74
+- vcetne vystupu [#74](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/issues/74)
 
 TODO:
 - kdy bude testovani?
