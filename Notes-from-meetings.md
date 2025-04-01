@@ -9,6 +9,7 @@ TODO:
   - vcetne vystupu [#74](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/issues/74)
 - testovani bude 8.4. a dalsi nekdy na konci dubna
 - seminar kde mam prezentovat bude cca 8.4.
+- poznamenano ze byla redukovana minihra malware na ciste 2D (dat to pak do textu diplomky)
 
 TODO:
 
