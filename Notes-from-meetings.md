@@ -1,15 +1,17 @@
 ## 15.4.2025
 
 TODO:
+- probrat jak dopadlo testovani
 
 ## 1.4.2025
 
-Shrnuto testovani
-- vcetne vystupu [#74](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/issues/74)
+- Shrnuto testovani
+  - vcetne vystupu [#74](https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/issues/74)
+- testovani bude 8.4. a dalsi nekdy na konci dubna
+- seminar kde mam prezentovat bude cca 8.4.
 
 TODO:
-- kdy bude testovani?
-- kdy bude seminar?
+
 - pozadat o novy informovany souhlas
   - odeslat souhlas rodicum kvuli testovani
 
