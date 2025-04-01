@@ -1,12 +1,21 @@
+## 15.4.2025
+
+TODO:
+
 ## 1.4.2025
+
+Shrnout testovani
+- vcetne vystupu
 
 TODO:
 - kdy bude testovani?
 - kdy bude seminar?
+- pozadat o novy informovany souhlas
+  - odeslat souhlas rodicum kvuli testovani
 
 ## 20.3.2025
 
-- Anicky si [rojdou prezentace, aby se mohli prelozit.
+- Anicky si projdou prezentace, aby se mohli prelozit.
 
 - Finish hry na test
 - Poslat hru synovi Forstovy (pres Anicku)
