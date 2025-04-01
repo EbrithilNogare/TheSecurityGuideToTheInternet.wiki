@@ -4,8 +4,8 @@ TODO:
 
 ## 1.4.2025
 
-Shrnout testovani
-- vcetne vystupu
+Shrnuto testovani
+- vcetne vystupu #74
 
 TODO:
 - kdy bude testovani?
