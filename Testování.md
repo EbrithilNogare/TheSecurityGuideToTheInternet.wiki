@@ -7,8 +7,9 @@
   - Vyplnit údaje a souhlas  
   - Kvíz (před hrou)  
   - První 4 levely
+  - Pokud se zaseknou, tak reload stranky (F5 nebo Ctrl+r)
 - Zveřejnit URL
-- Nastavení -> Osobní údaje
+- Nastavení -> Osobní údaje + Souhlas !!!
 - **HRA** samotna  
 - Otázky  
   - Jak se cítili?  
