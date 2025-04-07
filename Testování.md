@@ -1,16 +1,22 @@
 ## Timeline
 
 - Predem
+  - Rano tam bude vratna (mozna se budeme muset zapsat na vratnici)
   - Predstavit se ucitelce
     - Podekovat ze nam to umoznila
     - Zopakovat ze testujeme hru, ne deti
   - Zeptat se na souhlasy (zda jsou vsechny)
   - Zeptat se, zda jsou komunikativni, nebo introvertni
 - Predstavit se
-  - Celym jmenem
-  - Zminit fakultu
+  - Celym jmenem (David Napravnik)
+  - Zminit fakultu (Sme z Univerzity Karlovi z matematicko fyzikalni fakulty, katedry softwaru a výuky informatiky)
 - Poděkovat za účast  
-  - Na vědeckém projektu  
+  - Na vědeckém projektu
+  - zopakovat ze netestujeme jejich znalosti, ale pomahaji nam vylepsit hru
+  - Jsou prvni deti co tu hru vidi, budu rad za rady jak to vylepsit
+  - odpovedi se nikdo nedozvi (ani ucitel)
+  - varovat je ze jim mozna budu stat za zady a uklidnit je
+  - Hlavni je, aby oni byly v pohode, ja si to kdyztak zopakuju pozdeji
 - Vybrat souhlasy  
 - Vysvětlit průběh  
   - Vyplnit údaje a souhlas  (prezdivka neni realne jmeno)
