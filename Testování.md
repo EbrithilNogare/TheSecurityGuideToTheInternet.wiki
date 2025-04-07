@@ -9,7 +9,7 @@
   - Zeptat se, zda jsou komunikativni, nebo introvertni
 - Predstavit se
   - Celym jmenem (David Napravnik)
-  - Zminit fakultu (Sme z Univerzity Karlovi z matematicko fyzikalni fakulty, katedry softwaru a výuky informatiky)
+  - Zminit fakultu (Sme z Univerzity Karlovy z matematicko fyzikalni fakulty, katedry softwaru a výuky informatiky)
 - Poděkovat za účast  
   - Na vědeckém projektu
   - zopakovat ze netestujeme jejich znalosti, ale pomahaji nam vylepsit hru
