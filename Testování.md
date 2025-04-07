@@ -4,7 +4,7 @@
   - Na vědeckém projektu  
 - Vybrat souhlasy  
 - Vysvětlit průběh  
-  - Vyplnit údaje a souhlas  
+  - Vyplnit údaje a souhlas  (prezdivka neni realne jmeno)
   - Kvíz (před hrou)  
   - První 4 levely
   - Pokud se zaseknou, nebo neco nebude fungovat, nebo budou mit pripominky, tak se prihlasit
