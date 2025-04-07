@@ -1,16 +1,18 @@
 ## Timeline
 
-- Vybrat souhlasy  
 - Poděkovat za účast  
   - Na vědeckém projektu  
+- Vybrat souhlasy  
 - Vysvětlit průběh  
   - Vyplnit údaje a souhlas  
   - Kvíz (před hrou)  
   - První 4 levely
-  - Pokud se zaseknou, tak reload stranky (F5 nebo Ctrl+r)
+  - Pokud se zaseknou, nebo neco nebude fungovat, nebo budou mit pripominky, tak se prihlasit
+  - na konci dostane nejlepsi skore v kvizu lepsi cenu
 - Zveřejnit URL
 - Nastavení -> Osobní údaje + Souhlas !!!
 - **HRA** samotna  
+- Zobrazit [New Relic](https://onenr.io/07jb38Yp8Qy)
 - Otázky  
   - Jak se cítili?  
   - Co je bavilo?  
