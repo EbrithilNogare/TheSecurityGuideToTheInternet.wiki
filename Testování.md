@@ -6,6 +6,9 @@
     - Zopakovat ze testujeme hru, ne deti
   - Zeptat se na souhlasy (zda jsou vsechny)
   - Zeptat se, zda jsou komunikativni, nebo introvertni
+- Predstavit se
+  - Celym jmenem
+  - Zminit fakultu
 - Poděkovat za účast  
   - Na vědeckém projektu  
 - Vybrat souhlasy  
