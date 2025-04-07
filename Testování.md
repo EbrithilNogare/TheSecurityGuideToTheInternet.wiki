@@ -1,5 +1,11 @@
 ## Timeline
 
+- Predem
+  - Predstavit se ucitelce
+    - Podekovat ze nam to umoznila
+    - Zopakovat ze testujeme hru, ne deti
+  - Zeptat se na souhlasy (zda jsou vsechny)
+  - Zeptat se, zda jsou komunikativni, nebo introvertni
 - Poděkovat za účast  
   - Na vědeckém projektu  
 - Vybrat souhlasy  
@@ -8,17 +14,16 @@
   - Kvíz (před hrou)  
   - První 4 levely
   - Pokud se zaseknou, nebo neco nebude fungovat, nebo budou mit pripominky, tak se prihlasit
-  - na konci dostane nejlepsi skore v kvizu lepsi cenu
-- Zveřejnit URL
+- Zveřejnit URL: bit.ly/bezpecnostniPrirucka
 - Nastavení -> Osobní údaje + Souhlas !!!
 - **HRA** samotna  
-- Zobrazit [New Relic](https://onenr.io/07jb38Yp8Qy)
 - Otázky  
   - Jak se cítili?  
   - Co je bavilo?  
   - Co je zaujalo / prekvalipo nejvice
   - Co bylo obtížné nebo nejasné?  
   - Co by změnili?
+- [New Relic](https://onenr.io/07jb38Yp8Qy)
 
 ## Co monitorovat  
 
