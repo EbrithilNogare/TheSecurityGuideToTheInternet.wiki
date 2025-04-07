@@ -14,7 +14,7 @@
   - Kvíz (před hrou)  
   - První 4 levely
   - Pokud se zaseknou, nebo neco nebude fungovat, nebo budou mit pripominky, tak se prihlasit
-- Zveřejnit URL: bit.ly/bezpecnostniPrirucka
+- Zveřejnit URL: [bit.ly/bezpecnostniPrirucka](https://bit.ly/bezpecnostniPrirucka)
 - Nastavení -> Osobní údaje + Souhlas !!!
 - **HRA** samotna  
 - Otázky  
