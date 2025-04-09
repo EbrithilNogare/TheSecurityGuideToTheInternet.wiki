@@ -58,6 +58,14 @@ The user must use the simulator to decide on nontrivial files, which tells him i
 
 ### Presentation
 
+- What it does
+  - Control in/out traffic
+  - Wall between private and public networks
+- How it works
+  - Rules
+    - IP, Port ...
+- How not to turn it off
+
 ### Minigame
 
 |                                        Sketch                                        | Final |
@@ -279,7 +287,14 @@ Let the theme be a parrot, as AI is not thinking but more repeating known senten
 
 ![](https://github.com/user-attachments/assets/8403605b-a283-4167-9e07-d5ef13c15137)
 
-### Description
+### Presentation
+
+- Strong password
+  - Time to guess the password
+- Not having the same password for multiple accounts
+- Password manager
+- How are passwords kept safe
+  - Hashed with salt
 
 ### Minigame
 
@@ -316,7 +331,17 @@ Let the theme be a parrot, as AI is not thinking but more repeating known senten
 
 ![](https://github.com/user-attachments/assets/0a9fc4df-8aef-4a8b-9992-f48d068542e1)
 
-### Description
+### Presentation
+
+- Why is it good, and how it works
+  - The user needs 2 things instead of one
+- What are other methods
+  - Email
+  - SMS
+  - Biometric
+  - Authenticator Apps
+  - Hardware Keys
+  - Magic Link
 
 ### Minigame
 
@@ -336,7 +361,7 @@ Let the theme be a parrot, as AI is not thinking but more repeating known senten
   - Remembering the second password aside from the first
 - What happens if you lose access to your second factor (e.g., your phone)?
   - You are permanently locked out of your account
-  - You can use backup codes or alternaative recovery options
+  - You can use backup codes or alternative recovery options
   - You can log in with just your password, 2FA is optional
 - Which of the following is NOT true about phishing websites and 2FA?
   - SSO (single sign on) is more secure because it does not use text code that can be stolen
