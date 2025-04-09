@@ -104,13 +104,17 @@
 # 1. Testovani
 
 zlepseni:
+
 - 2 hvezdicky = max
 - ty prava u telefonu jsou fakt nejisty
+
 bugy:
+
 - flashka v cooking minihre zustane viset ve vzduchu
 - moznost v phishing minihre zahodit objekt do menu jako do kose
 - zkontrolovat ze prechod mezi sceny na button je prave jedno
 
+ostatni:
 
 - testovano na 29 zacich
 - deti boli motivovane hviezdickami
