@@ -99,3 +99,24 @@
 - trava je zelena je matouci
 - konverzace je moc rychla, staci zpomalit
 - konverzacni animace udelat lepe
+
+
+# 1. Testovani
+
+zlepseni:
+- 2 hvezdicky = max
+- ty prava u telefonu jsou fakt nejisty
+bugy:
+- flashka v cooking minihre zustane viset ve vzduchu
+- moznost v phishing minihre zahodit objekt do menu jako do kose
+- zkontrolovat ze prechod mezi sceny na button je prave jedno
+
+
+- testovano na 29 zacich
+- deti boli motivovane hviezdickami
+- hra "telefon" (prava) ich bavila
+- cookies zlozite
+- Pani ucitelke sa to pacilo
+- velke rozdiely medzi studentami (niektori boli hotovi za 20 minut)
+- niekore deti opakovali jednu hru, az pokial to nemali na vsetky 3 hviezdicky a nasledne az potom pokracovali
+- niektore deti zrusili kviz, ak dali nespravnu odpoved a zacali odzaciatku (hra im ukazuje, ktora odpoved je spravna)
