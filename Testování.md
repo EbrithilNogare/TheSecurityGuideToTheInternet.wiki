@@ -101,7 +101,7 @@
 - konverzacni animace udelat lepe
 
 
-# 1. Testovani
+# Vysledky 1. Tridniho Testovani
 
 zlepseni:
 
