@@ -291,7 +291,12 @@ Let the theme be a parrot, as AI is not thinking but more repeating known senten
 
 - Strong password
   - Time to guess the password
+    - 100 years (Bcrypt)
+      - 4 words (from 10K English dictionary)
+      - 16 random numbers
+      - 8 random chars, upper lower and symbols
 - Not having the same password for multiple accounts
+  - 
 - Password manager
 - How are passwords kept safe
   - Hashed with salt
