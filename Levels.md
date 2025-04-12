@@ -295,6 +295,7 @@ Let the theme be a parrot, as AI is not thinking but more repeating known senten
       - 4 words (from 10K English dictionary)
       - 16 random numbers
       - 8 random chars, upper lower and symbols
+  - most used password = 123456 (since 2013, for more than 10 years)
 - Not having the same password for multiple accounts
   - 
 - Password manager
