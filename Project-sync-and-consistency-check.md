@@ -10,6 +10,7 @@
   - Background color: sync [4B4B4B]
   - Make camera 2D when possible
     - no shadows
+    - culling mask
     - other optimizations
 - Lighting
   - No skybox
