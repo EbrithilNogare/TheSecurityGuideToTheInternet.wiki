@@ -382,5 +382,5 @@ Methods:
   - Users must verify the location to ensure the authenticity of the website
   - Authentication apps only work when connected to the internet
 - Which of the forms below uses 2FA?
-  - IMG with the field for password only
-  - IMG with the field for password and the field for single-use code
+  - IMG with the biometric-only auth
+  - IMG with the field for email only and note that the magic link will be in the email
