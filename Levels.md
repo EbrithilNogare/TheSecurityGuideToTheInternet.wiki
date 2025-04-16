@@ -347,6 +347,7 @@ Let the theme be a parrot, as AI is not thinking but more repeating known senten
   - Authenticator Apps
   - Hardware Keys
   - Magic Link
+- Recovery codes
 
 ### Minigame
 
