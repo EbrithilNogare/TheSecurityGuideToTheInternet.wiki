@@ -351,6 +351,14 @@ Let the theme be a parrot, as AI is not thinking but more repeating known senten
 
 ### Minigame
 
+Methods:
+  - Password (laptop)
+  - Biometric (laptop)
+  - SMS (phone)
+  - Email (laptop)
+  - Authenticator Apps (phone)
+  - Hardware Keys (laptop)
+
 |                                        Sketch                                             | Final |
 | :---------------------------------------------------------------------------------------: | :---: |
 | ![image](https://github.com/user-attachments/assets/0a8876a0-53cc-41ca-b6a7-a68d19e1a2dc) |       |
