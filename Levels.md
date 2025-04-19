@@ -60,7 +60,7 @@ The user must use the simulator to decide on nontrivial files, which tells him i
 
 - What it does
   - Control in/out traffic
-  - Wall between private and public networks
+  - A wall between private and public networks
 - How it works
   - Rules
     - IP, Port ...
