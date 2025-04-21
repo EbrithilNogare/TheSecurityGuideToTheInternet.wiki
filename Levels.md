@@ -70,7 +70,7 @@ The user must use the simulator to decide on nontrivial files, which tells him i
 
 |                                        Sketch                                        | Final |
 | :----------------------------------------------------------------------------------: | :---: |
-| ![](https://github.com/user-attachments/assets/dbb59bab-571a-4769-a5f0-a8779e4bbb30) | ![image](https://github.com/user-attachments/assets/f07483d7-3093-4164-b5dc-0f91b2a8bba5) |
+| ![](https://github.com/user-attachments/assets/dbb59bab-571a-4769-a5f0-a8779e4bbb30) | ![image](https://github.com/user-attachments/assets/5d74937c-da2a-41c4-b7a2-65458e6b1982) |
 
 ### Quiz
 
