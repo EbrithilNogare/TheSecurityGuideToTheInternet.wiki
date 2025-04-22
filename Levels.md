@@ -307,7 +307,7 @@ Let the theme be a parrot, as AI is not thinking but more repeating known senten
 
 |                                        Sketch                                        | Final |
 | :----------------------------------------------------------------------------------: | :---: |
-| ![](https://github.com/user-attachments/assets/6c4afd72-3ebb-418d-bec0-a6f138d9e45d) |       |
+| ![](https://github.com/user-attachments/assets/6c4afd72-3ebb-418d-bec0-a6f138d9e45d) | ![image](https://github.com/user-attachments/assets/76d02031-a43f-44f8-b7d3-e6a9de9836c3) |
 
 ### Quiz
 
@@ -361,7 +361,7 @@ Methods:
 
 |                                        Sketch                                             | Final |
 | :---------------------------------------------------------------------------------------: | :---: |
-| ![image](https://github.com/user-attachments/assets/0a8876a0-53cc-41ca-b6a7-a68d19e1a2dc) |       |
+| ![image](https://github.com/user-attachments/assets/0a8876a0-53cc-41ca-b6a7-a68d19e1a2dc) | ![image](https://github.com/user-attachments/assets/1213f879-e712-48ca-9ebf-593aafd4660a) |
 
 ### Quiz
 
