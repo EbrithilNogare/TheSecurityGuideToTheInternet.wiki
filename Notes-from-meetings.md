@@ -2,9 +2,9 @@
 
 Potrebne upravy
 
-- obecne
+- [ ] obecne
   - v prezentacich dodelat tecky
-- AI
+- [ ] AI
   - Obecna AI -> zatim neni jako clovek, zatim ji nemam
   - zjistit co je to vlaste AI -> zatim tam dat ze je to program simulujici lidske premysleni
   - Zpetnovazebni, nebrat definici ale kids friendly nazev
@@ -12,29 +12,29 @@ Potrebne upravy
   - ano ale ne, udelat jako 3  odpovedi
   - kreditka: nakonec: takze nevlkadej zadne citlive udaje
   - turing: levy spodni blok, vylepsit posledni vetu, vic ve stylu vyhraje pokud je lidstejsi
-- minihra AI
+- [ ] minihra AI
   - tutorial moc siroky
   - cenzura -> ochrana, vycernit
   - tutorial: opetovne kliknuti 
   - obrazek vymenit za logo telefonu
-- passwords
+- [ ] passwords
   - silna hesla: carky pro lepsi flow cteni
   - nahodne znaky, ne osobni veci a roky narozeni
   - tva hesla na webu: nelezi -> ulozene
-- minihra passwords
+- [ ] minihra passwords
   - prihlasit button zarovnat naspod
   - nakonec pridat info, ze muzou lidi okriknout a ze je slusne vychovani, tam nekoukat
-- firewall
+- [ ] firewall
   - jak funguje: program s pravidly 
   - a co viry: vnejsi pohled -> balik jen adresu, nerozbalujeho
   - realnej priklad: z kazdodeniho zivota
-- firewall minihra
+- [ ] firewall minihra
   - zpasu na pas
-- tfa
+- [ ] tfa
   - mensi riziko, ale ne bez rizika
   - kdy ho zapnout az po predstaveni
   - fyzicke faktory: pridat sken sitnice / tvare
-- tfa minigame
+- [ ] tfa minigame
   - authentikacni -> autentizacni
 
 ## 15.4.2025
