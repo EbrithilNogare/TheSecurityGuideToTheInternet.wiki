@@ -3,7 +3,6 @@
 - v prezentacich dodelat tecky
 - Obecna AI -> zatim neni jako clovek, zatim ji nemam
 - zjistit co je to vlaste AI -> zatim tam dat ze je to program simulujici lidske premysleni
-- ![image](https://github.com/user-attachments/assets/9b47140f-32d1-4b3b-b346-2c389ec387db)
 
 - Zpetnovazebni, nebrat definici ale kids friendly nazev
 
