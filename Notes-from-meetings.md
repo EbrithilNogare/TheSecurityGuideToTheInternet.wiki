@@ -7,22 +7,22 @@ Potrebne upravy
 - AI
   - [ ] Obecna AI -> zatim neni jako clovek, zatim ji nemam
   - [ ] zjistit co je to vlaste AI -> zatim tam dat ze je to program simulujici lidske premysleni
-  - [ ] Zpetnovazebni, nebrat definici ale kids friendly nazev
-  - [ ] zmenit na: kdyz si uriznes ruku, nebude te zajimat bolavy prst
-  - [ ] ano ale ne, udelat jako 3  odpovedi
-  - [ ] kreditka: nakonec: takze nevlkadej zadne citlive udaje
-  - [ ] turing: levy spodni blok, vylepsit posledni vetu, vic ve stylu vyhraje pokud je lidstejsi
+  - [x] Zpetnovazebni, nebrat definici ale kids friendly nazev
+  - [x] zmenit na: kdyz si uriznes ruku, nebude te zajimat bolavy prst
+  - [x] ano ale ne, udelat jako 3  odpovedi
+  - [x] kreditka: nakonec: takze nevlkadej zadne citlive udaje
+  - [x] turing: levy spodni blok, vylepsit posledni vetu, vic ve stylu vyhraje pokud je lidstejsi
 - minihra AI
-  - [ ] tutorial moc siroky
-  - [ ] cenzura -> ochrana, vycernit
-  - [ ] tutorial: opetovne kliknuti 
+  - [x] tutorial moc siroky
+  - [x] cenzura -> ochrana, vycernit
+  - [x] tutorial: opetovne kliknuti 
   - [ ] obrazek vymenit za logo telefonu
 - passwords
   - [ ] silna hesla: carky pro lepsi flow cteni
   - [ ] nahodne znaky, ne osobni veci a roky narozeni
   - [ ] tva hesla na webu: nelezi -> ulozene
 - minihra passwords
-  - [ ] prihlasit button zarovnat naspod
+  - [x] prihlasit button zarovnat naspod
   - [ ] nakonec pridat info, ze muzou lidi okriknout a ze je slusne vychovani, tam nekoukat
 - firewall
   - [ ] jak funguje: program s pravidly 
@@ -31,11 +31,11 @@ Potrebne upravy
 - firewall minihra
   - [ ] zpasu na pas
 - tfa
-  - [ ] mensi riziko, ale ne bez rizika
-  - [ ] kdy ho zapnout az po predstaveni
-  - [ ] fyzicke faktory: pridat sken sitnice / tvare
+  - [x] mensi riziko, ale ne bez rizika
+  - [x] kdy ho zapnout az po predstaveni
+  - [x] fyzicke faktory: pridat sken sitnice / tvare
 - tfa minigame
-  - [ ] authentikacni -> autentizacni
+  - [x] authentikacni -> autentizacni
 
 ## 15.4.2025
 
