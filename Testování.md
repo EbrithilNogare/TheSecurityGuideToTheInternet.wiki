@@ -2,7 +2,7 @@
 
 - Predem
   - Rano tam bude vratna (mozna se budeme muset zapsat na vratnici)
-  - Predstavit se ucitelce (e v a   s o u k u p o v a)
+  - Predstavit se ucitelce
     - Podekovat ze nam to umoznila
     - Zopakovat ze testujeme hru, ne deti
   - Zeptat se na souhlasy (zda jsou vsechny)
