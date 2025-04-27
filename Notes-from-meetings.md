@@ -18,15 +18,15 @@ Potrebne upravy
   - [x] tutorial: opetovne kliknuti 
   - [ ] obrazek vymenit za logo telefonu
 - passwords
-  - [ ] silna hesla: carky pro lepsi flow cteni
+  - [x] silna hesla: carky pro lepsi flow cteni
   - [ ] nahodne znaky, ne osobni veci a roky narozeni
-  - [ ] tva hesla na webu: nelezi -> ulozene
+  - [x] tva hesla na webu: nelezi -> ulozene
 - minihra passwords
   - [x] prihlasit button zarovnat naspod
   - [ ] nakonec pridat info, ze muzou lidi okriknout a ze je slusne vychovani, tam nekoukat
 - firewall
-  - [ ] jak funguje: program s pravidly 
-  - [ ] a co viry: vnejsi pohled -> balik jen adresu, nerozbalujeho
+  - [x] jak funguje: program s pravidly 
+  - [x] a co viry: vnejsi pohled -> balik jen adresu, nerozbalujeho
   - [ ] realnej priklad: z kazdodeniho zivota
 - firewall minihra
   - [ ] zpasu na pas
