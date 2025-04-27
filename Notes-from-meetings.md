@@ -3,39 +3,39 @@
 Potrebne upravy
 
 - obecne
-  - v prezentacich dodelat tecky
+  - [ ] v prezentacich dodelat tecky
 - AI
-  - Obecna AI -> zatim neni jako clovek, zatim ji nemam
-  - zjistit co je to vlaste AI -> zatim tam dat ze je to program simulujici lidske premysleni
-  - Zpetnovazebni, nebrat definici ale kids friendly nazev
-  - zmenit na: kdyz si uriznes ruku, nebude te zajimat bolavy prst
-  - ano ale ne, udelat jako 3  odpovedi
-  - kreditka: nakonec: takze nevlkadej zadne citlive udaje
-  - turing: levy spodni blok, vylepsit posledni vetu, vic ve stylu vyhraje pokud je lidstejsi
+  - [ ] Obecna AI -> zatim neni jako clovek, zatim ji nemam
+  - [ ] zjistit co je to vlaste AI -> zatim tam dat ze je to program simulujici lidske premysleni
+  - [ ] Zpetnovazebni, nebrat definici ale kids friendly nazev
+  - [ ] zmenit na: kdyz si uriznes ruku, nebude te zajimat bolavy prst
+  - [ ] ano ale ne, udelat jako 3  odpovedi
+  - [ ] kreditka: nakonec: takze nevlkadej zadne citlive udaje
+  - [ ] turing: levy spodni blok, vylepsit posledni vetu, vic ve stylu vyhraje pokud je lidstejsi
 - minihra AI
-  - tutorial moc siroky
-  - cenzura -> ochrana, vycernit
-  - tutorial: opetovne kliknuti 
-  - obrazek vymenit za logo telefonu
+  - [ ] tutorial moc siroky
+  - [ ] cenzura -> ochrana, vycernit
+  - [ ] tutorial: opetovne kliknuti 
+  - [ ] obrazek vymenit za logo telefonu
 - passwords
-  - silna hesla: carky pro lepsi flow cteni
-  - nahodne znaky, ne osobni veci a roky narozeni
-  - tva hesla na webu: nelezi -> ulozene
+  - [ ] silna hesla: carky pro lepsi flow cteni
+  - [ ] nahodne znaky, ne osobni veci a roky narozeni
+  - [ ] tva hesla na webu: nelezi -> ulozene
 - minihra passwords
-  - prihlasit button zarovnat naspod
-  - nakonec pridat info, ze muzou lidi okriknout a ze je slusne vychovani, tam nekoukat
+  - [ ] prihlasit button zarovnat naspod
+  - [ ] nakonec pridat info, ze muzou lidi okriknout a ze je slusne vychovani, tam nekoukat
 - firewall
-  - jak funguje: program s pravidly 
-  - a co viry: vnejsi pohled -> balik jen adresu, nerozbalujeho
-  - realnej priklad: z kazdodeniho zivota
+  - [ ] jak funguje: program s pravidly 
+  - [ ] a co viry: vnejsi pohled -> balik jen adresu, nerozbalujeho
+  - [ ] realnej priklad: z kazdodeniho zivota
 - firewall minihra
-  - zpasu na pas
+  - [ ] zpasu na pas
 - tfa
-  - mensi riziko, ale ne bez rizika
-  - kdy ho zapnout az po predstaveni
-  - fyzicke faktory: pridat sken sitnice / tvare
+  - [ ] mensi riziko, ale ne bez rizika
+  - [ ] kdy ho zapnout az po predstaveni
+  - [ ] fyzicke faktory: pridat sken sitnice / tvare
 - tfa minigame
-  - authentikacni -> autentizacni
+  - [ ] authentikacni -> autentizacni
 
 ## 15.4.2025
 
