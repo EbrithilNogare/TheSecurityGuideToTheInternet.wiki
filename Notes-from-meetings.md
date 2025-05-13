@@ -1,3 +1,26 @@
+## 13.5.2025
+
+### Revize diplomky
+
+- Intro delsi, az 2-4 stranky spise neprerusovaneho textu
+- Motivace: ze to nikde neni, ze AI chybi, ze si vybiram AI
+- Zahodit background a motivation nadpisy, nechat zbytek
+- Structure, vice pohadkove ne bodove, souvisly text
+- Existing Projects do analysis
+- Existing Projects pridat predtext
+- Existing Projects vice textu u kazdeho bodu
+- Needed features: plynuly text a zvyraznit ty body, rozkecat proc na co kvuli cemu
+- Enginy: vic rozepsat
+- Krizovy odkazy jsou fajn, uvnitr diplomky
+- Footnote predelat na citace
+- nepouzivat autocite -> ale cite
+- Gameplay a vizualy udelat objemnejsi a konzistentni napric subsekcemi, prehazet vety
+  - dimenze je takovej, protoze, protoze to naco ma
+- Implementace navazat na cile (vicero veci odkazuje na cile)
+- User documentation -> i cesky jako priloha (na )
+- Posledni kapitoly do vlastniho souboru
+- CDcko i USB
+
 ## 25.4.2025
 
 Potrebne upravy
