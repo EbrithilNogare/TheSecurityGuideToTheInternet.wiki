@@ -108,33 +108,33 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
 | Chapter                                           | Section                     |
 | ------------------------------------------------- | --------------------------- |
 | 🚧Introduction                                      |                             |
-| 🚧Problem analysis                                  | ✏️Audience                    |
+| Problem analysis                                  | ✏️Audience                    |
 |                                                   | 🚧Misconceptions              |
 |                                                   | 🚧Most useful areas           |
 |                                                   | 🚧Gameplay Concept            |
 |                                                   | ✏️Game engine                 |
 |                                                   | ✏️Existing Projects           |
-| 🚧Overview of Cybersecurity Threats and Defenses 19 | ✏️Malware                     |
+| Overview of Cybersecurity Threats and Defenses 19 | ✏️Malware                     |
 |                                                   | ✏️Privacy                     |
 |                                                   | 🚧Phone                       |
 |                                                   | 🚧AI                          |
 |                                                   | 🚧Encryption                  |
-| 🚧Gameplay and visuals                              | 🚧Dimension                   |
+| Gameplay and visuals                              | 🚧Dimension                   |
 |                                                   | ✏️Controls                    |
 |                                                   | ✏️Game Loop                   |
 |                                                   | ✏️Motivation                  |
 |                                                   | ✏️Genre                       |
 |                                                   | ✏️Visuals                     |
 |                                                   | ✏️Accessibility               |
-| 🚧Implementation                                    | ✏️Localization                |
+| Implementation                                    | ✏️Localization                |
 |                                                   | ✏️TextMesh Pro                |
 |                                                   | 🚧Size optimizations          |
 |                                                   | 🚧Individual levels           |
-| 🚧Testing                                           | ✏️Preparations before testing |
+| Testing                                           | ✏️Preparations before testing |
 |                                                   | ✏️Testing                     |
 |                                                   | 🚧Testing results             |
 |                                                   | 🚧Data                        |
-| 🚧Documentation                                     | 🚧User documentaiton          |
+| Documentation                                     | 🚧User documentaiton          |
 |                                                   | 🚧Programmers documentation   |
 | 🚧Conclusion                                        |                             |
-| 🚧Attachments                                     | 🚧Dokumentace cesky           |
+| Attachments                                     | 🚧Dokumentace cesky           |
