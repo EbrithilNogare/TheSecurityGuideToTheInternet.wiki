@@ -105,36 +105,42 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
 ☑️ - first check done
 ✅ - second check done
 
-| Chapter                                           | Section                     |
-| ------------------------------------------------- | --------------------------- |
-| 🚧Introduction                                      |                             |
-| Problem analysis                                  | ✏️Audience                    |
-|                                                   | 🚧Misconceptions              |
-|                                                   | 🚧Most useful areas           |
-|                                                   | 🚧Gameplay Concept            |
-|                                                   | ✏️Game engine                 |
-|                                                   | ✏️Existing Projects           |
-| Overview of Cybersecurity Threats and Defenses 19 | ✏️Malware                     |
-|                                                   | ✏️Privacy                     |
-|                                                   | 🚧Phone                       |
-|                                                   | 🚧AI                          |
-|                                                   | 🚧Encryption                  |
-| Gameplay and visuals                              | 🚧Dimension                   |
-|                                                   | ✏️Controls                    |
-|                                                   | ✏️Game Loop                   |
-|                                                   | ✏️Motivation                  |
-|                                                   | ✏️Genre                       |
-|                                                   | ✏️Visuals                     |
-|                                                   | ✏️Accessibility               |
-| Implementation                                    | ✏️Localization                |
-|                                                   | ✏️TextMesh Pro                |
-|                                                   | 🚧Size optimizations          |
-|                                                   | 🚧Individual levels           |
-| Testing                                           | ✏️Preparations before testing |
-|                                                   | ✏️Testing                     |
-|                                                   | 🚧Testing results             |
-|                                                   | 🚧Data                        |
-| Documentation                                     | 🚧User documentaiton          |
-|                                                   | 🚧Programmers documentation   |
-| 🚧Conclusion                                        |                             |
-| Attachments                                     | 🚧Dokumentace cesky           |
+
+- 🚧Introduction
+- Problem analysis
+  - ✏️Audience
+  - 🚧Misconceptions
+  - 🚧Most useful areas
+  - 🚧Gameplay Concept
+  - ✏️Game engine
+  - ✏️Existing Projects
+- Overview of Cybersecurity Threats and Defenses 19
+  - ✏️Malware
+  - ✏️Privacy
+  - 🚧Phone
+  - 🚧AI
+  - 🚧Encryption
+- Gameplay and visuals 
+  - 🚧Dimension
+  - ✏️Controls
+  - ✏️Game Loop
+  - ✏️Motivation
+  - ✏️Genre
+  - ✏️Visuals
+  - ✏️Accessibility
+- Implementation
+  - ✏️Localization
+  - ✏️TextMesh Pro
+  - 🚧Size optimizations
+  - 🚧Individual levels
+- Testing
+  - ✏️Preparations before 
+  - ✏️Testing
+  - 🚧Testing results
+  - 🚧Data
+- Documentation
+  - 🚧User documentaiton
+  - 🚧Programmers documentation
+- 🚧Conclusion                               
+- Attachments
+  - 🚧Dokumentace cesky
