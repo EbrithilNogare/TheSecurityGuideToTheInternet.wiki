@@ -25,7 +25,7 @@
   - pridat ze dostali darek
   - pridat info, ze to delali v hodine informatiky misto vyucovani
   - odebrat nazev gymnazia
-  - pridat ISK2 a vek (upresnit co je to za tridu v mezinarodnim kontextu)
+  - pridat ISCED 2 a vek (upresnit co je to za tridu v mezinarodnim kontextu)
   - odkazat na prilohu s souhlasem
   - pridat ze mam souhlas eticke komise s cislem ...
   - 14+14 upresnit ze jsou to dve skupiny
