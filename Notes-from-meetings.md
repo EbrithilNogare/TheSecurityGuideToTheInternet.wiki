@@ -1,3 +1,43 @@
+## 27.5.2025
+
+- Introduction
+  - rozepsat background a motivation na 2 stranky, presvedcit ze situace je kriticka a teprve potom ukazat cile.
+- Podekovani
+  - pridat gymnazium
+- Prilohy:
+  - souhlasy rodicu
+- Problem analysis:
+  - Preskladat kapitoly lepe  za sebe
+- Final decision:
+  - pridat tabulku engine x potrebna featura
+- Misconceptions:
+  - lepe to zacit, proc jsou pro nas dulezite
+- Overview of cybersecurity:
+  - vylepsit uvod, vic pohadkovy
+- Citace:
+  - Odebrat vlastni zkusenosti
+  - citovat i 3 v jedne vete: politicky, penezne i ...
+- Miskoncepce presunout z thredu do horni kapitoly
+- Implementation levely:
+  - pridat obrazky
+  - otazky soupnout do prilohy
+- Testovani:
+  - pridat ze dostali darek
+  - pridat info, ze to delali v hodine informatiky misto vyucovani
+  - odebrat nazev gymnazia
+  - pridat ISK2 a vek (upresnit co je to za tridu v mezinarodnim kontextu)
+  - odkazat na prilohu s souhlasem
+  - pridat ze mam souhlas eticke komise s cislem ...
+  - 14+14 upresnit ze jsou to dve skupiny
+  - zminit ze pohlavi se neresilo, ze je to irelevantni pro tuto praci
+- Struktura Conclusion:
+  - zopakovat cile
+  - zopakovat co jsem delal
+  - zopakuju vysledky
+  - resim co to znamena
+  - finalni odstavec
+- Pridat ze AI je na gramatiku a korekturu
+
 ## 13.5.2025
 
 ### Revize diplomky
