@@ -109,9 +109,9 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
 - 🚧Introduction
 - Problem analysis
   - ✏️Audience
-  - 🚧Misconceptions
-  - 🚧Most useful areas
-  - 🚧Gameplay Concept
+  - ✏️Misconceptions
+  - ✏️Most useful areas
+  - ✏️Gameplay Concept
   - ✏️Game engine
   - ✏️Existing Projects
 - Overview of Cybersecurity Threats and Defenses 19
@@ -127,7 +127,7 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
   - ✏️Motivation
   - ✏️Genre
   - ✏️Visuals
-  - ✏️Accessibility
+  - 🚧Accessibility
 - Implementation
   - ✏️Localization
   - ✏️TextMesh Pro
