@@ -98,7 +98,7 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
 ![](https://github.com/user-attachments/assets/5d73fa58-0500-4cff-b456-7f3da9f247a0)
 
 
-# Master thesis progress
+# Master's thesis progress
 
 🚧 - in progress
 ✏️ - writing done
