@@ -108,12 +108,12 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
 
 - 🚧Introduction
 - Problem analysis
-  - ✏️Audience
-  - ✏️Misconceptions
-  - ✏️Most useful areas
-  - ✏️Gameplay Concept
-  - ✏️Game engine
-  - ✏️Existing Projects
+  - ☑️Audience
+  - ☑️Misconceptions
+  - ☑️Most useful areas
+  - ☑️Gameplay Concept
+  - ☑️Game engine
+  - ☑️Existing Projects
 - Overview of Cybersecurity Threats and Defenses 19
   - ✏️Malware
   - ✏️Privacy
