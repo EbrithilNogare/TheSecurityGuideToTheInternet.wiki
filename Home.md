@@ -132,7 +132,7 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
   - ✏️Localization
   - ✏️TextMesh Pro
   - 🚧Size optimizations
-  - 🚧Individual levels
+  - ✏️Individual levels
 - Testing
   - ✏️Preparations before 
   - ✏️Testing
