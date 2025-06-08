@@ -121,13 +121,13 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
   - 🚧AI
   - 🚧Encryption
 - Gameplay and visuals 
-  - 🚧Dimension
+  - ✏️Dimension
   - ✏️Controls
   - ✏️Game Loop
   - ✏️Motivation
   - ✏️Genre
   - ✏️Visuals
-  - 🚧Accessibility
+  - ✏️Accessibility
 - Implementation
   - ✏️Localization
   - ✏️TextMesh Pro
