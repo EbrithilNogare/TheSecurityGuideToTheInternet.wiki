@@ -128,7 +128,7 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
   - 📃Motivation
   - 📃Genre
   - 📃Visuals
-  - ✏️Accessibility
+  - 📃Accessibility
 - Implementation
   - ✏️Localization
   - ✏️TextMesh Pro
