@@ -102,6 +102,7 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
 
 🚧 - in progress
 ✏️ - writing done
+📃 - citations done
 ☑️ - first check done
 ✅ - second check done
 
@@ -117,16 +118,16 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
 - Overview of Cybersecurity Threats and Defenses 19
   - ✏️Malware
   - ✏️Privacy
-  - 🚧Phone
-  - 🚧AI
-  - 🚧Encryption
+  - ✏️Phone
+  - ✏️AI
+  - ✏️Encryption
 - Gameplay and visuals 
-  - ✏️Dimension
-  - ✏️Controls
-  - ✏️Game Loop
-  - ✏️Motivation
-  - ✏️Genre
-  - ✏️Visuals
+  - 📃Dimension
+  - 📃Controls
+  - 📃Game Loop
+  - 📃Motivation
+  - 📃Genre
+  - 📃Visuals
   - ✏️Accessibility
 - Implementation
   - ✏️Localization
