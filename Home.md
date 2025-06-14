@@ -116,7 +116,7 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
   - ☑️Existing Projects
 - Overview of Cybersecurity Threats and Defenses 19
   - 📃Malware
-  - 🚧Privacy
+  - 📃Privacy
   - 📃Phone
   - 📃AI
   - 📃Encryption
