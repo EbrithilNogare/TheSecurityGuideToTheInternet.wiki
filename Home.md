@@ -129,10 +129,10 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
   - 📃Visuals
   - 📃Accessibility
 - Implementation
-  - ✏️Localization
-  - ✏️TextMesh Pro
-  - 🚧Size optimizations
-  - ✏️Individual levels
+  - 📃Localization
+  - 📃TextMesh Pro
+  - 📃Size optimizations
+  - 📃Individual levels
 - Testing
   - ✏️Preparations before 
   - ✏️Testing
