@@ -134,10 +134,10 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
   - 📃Size optimizations
   - 📃Individual levels
 - Testing
-  - ✏️Preparations before 
-  - ✏️Testing
-  - 🚧Testing results
-  - 🚧Data
+  - 📃Preparations before 
+  - 📃Testing
+  - 📃Testing results
+  - 📃Data
 - Documentation
   - 🚧User documentaiton
   - 🚧Programmers documentation
