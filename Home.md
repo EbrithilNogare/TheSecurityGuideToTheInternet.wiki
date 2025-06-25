@@ -102,42 +102,44 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
 🚧 - in progress
 ✏️ - writing done
 📃 - citations done
-☑️ - first check done
-✅ - second check done
+🟨 - AA 1. check done
+🟦 - Brom 1. check done
+☑️ - AA 2. check done
+✅ - Brom 2. check done
 
 
-- 🚧Introduction
+- 🟦Introduction
 - Problem analysis
-  - ☑️Audience
-  - ☑️Misconceptions
-  - ☑️Most useful areas
-  - ☑️Gameplay Concept
-  - ☑️Game engine
-  - ☑️Existing Projects
+  - 🟨Audience
+  - 🟨Misconceptions
+  - 🟨Most useful areas
+  - 🟨Gameplay Concept
+  - 🟨Game engine
+  - 🟨Existing Projects
 - Overview of Cybersecurity Threats and Defenses 19
-  - 📃Malware
-  - 📃Privacy
-  - 📃Phone
-  - 📃AI
-  - 📃Encryption
+  - 🟨Malware
+  - 🟨Privacy
+  - 🟨Phone
+  - 🟨AI
+  - 🟨Encryption
 - Gameplay and visuals 
-  - 📃Dimension
-  - 📃Controls
-  - 📃Game Loop
-  - 📃Motivation
-  - 📃Genre
-  - 📃Visuals
-  - 📃Accessibility
+  - 🟨Dimension
+  - 🟨Controls
+  - 🟨Game Loop
+  - 🟨Motivation
+  - 🟨Genre
+  - 🟨Visuals
+  - 🟨Accessibility
 - Implementation
-  - 📃Localization
-  - 📃TextMesh Pro
-  - 📃Size optimizations
-  - 📃Individual levels
+  - 🟨Localization
+  - 🟨TextMesh Pro
+  - 🟨Size optimizations
+  - 🟨Individual levels
 - Testing
-  - 📃Preparations before 
-  - 📃Testing
-  - 📃Testing results
-  - 📃Data
+  - 🟨Preparations before 
+  - 🟨Testing
+  - 🟨Testing results
+  - 🟨Data
 - Documentation
   - 📃User documentation
   - 📃Programmers documentation
