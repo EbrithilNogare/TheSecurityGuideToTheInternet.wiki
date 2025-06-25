@@ -139,8 +139,8 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
   - 📃Testing results
   - 📃Data
 - Documentation
-  - 🚧User documentaiton
-  - 🚧Programmers documentation
-- 🚧Conclusion                               
+  - 📃User documentation
+  - 📃Programmers documentation
+- 📃Conclusion                               
 - Attachments
   - 🚧Dokumentace cesky
