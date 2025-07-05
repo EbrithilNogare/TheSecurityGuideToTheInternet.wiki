@@ -109,7 +109,7 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
 
 
 - 🟦Introduction
-- Problem analysis
+- Empirical Background
   - 🟨Audience
   - 🟨Misconceptions
   - 🟨Most useful areas
