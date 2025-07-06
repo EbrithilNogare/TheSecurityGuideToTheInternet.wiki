@@ -110,34 +110,37 @@ Git repository: https://github.com/EbrithilNogare/TheSecurityGuideToTheInternet/
 
 - 🟦Introduction
 - Empirical Background
-  - 🟨Audience
+  - 🟦Audience
   - 🟨Misconceptions
   - 🟨Most useful areas
   - 🟨Gameplay Concept
-  - 🟨Game engine
-  - 🟨Existing Projects
+  - 🟦Game engine
+  - 🟦Existing Projects
 - Overview of Cybersecurity Threats and Defenses 19
   - 🟨Malware
-  - 🟨Privacy
-  - 🟨Phone
-  - 🟨AI
-  - 🟨Encryption
+  - 🟦Privacy
+  - 🟦Phone
+  - 🟦AI
+  - 🟦Encryption
 - Gameplay and visuals 
-  - 🟨Dimension
-  - 🟨Controls
-  - 🟨Game Loop
-  - 🟨Motivation
-  - 🟨Genre
-  - 🟨Visuals
-  - 🟨Accessibility
+  - 🟦Dimension
+  - 🟦Controls
+  - 🟦Game Loop
+  - 🟦Motivation
+  - 🟦Genre
+  - 🟦Visuals
+  - 🟦Accessibility
 - Implementation
-  - 🟨Localization
-  - 🟨TextMesh Pro
-  - 🟨Size optimizations
-  - 🟨Individual levels
+  - 🟦Localization
+  - 🟦TextMesh Pro
+  - 🟦Size optimizations
+  - 🟦Individual levels
 - Testing
-  - 🟨Preparations before 
-  - 🟨Testing
+  - 🟦Preparations before 
+  - 🟦Testing in schools
+  - 🟨Individual testing
+  - 🟨First group testing
+  - 🟨Second group testing
   - 🟨Testing results
   - 🟨Data
 - Documentation
